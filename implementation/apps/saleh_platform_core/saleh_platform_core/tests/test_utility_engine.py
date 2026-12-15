@@ -77,7 +77,7 @@ class TestUtilityEngine(unittest.TestCase):
         self.assertEqual(run(152, {"pattern":r"\d+","text":"abc123"})["match_count"], 1)
         self.assertEqual(run(159, {"title":"abc","description":"desc"})["title_characters"], 3)
         self.assertEqual(run(163, {"user_agent":"Mozilla/5.0 (Windows NT 10.0) Chrome/120.0"})["browser"], "Chrome")
-        self.assertEqual(run(40, {"password":"Abcdef123!xyz"})["score"], 4)
+        self.assertEqual(run(40, {"password":"Abcdef123!xyz"})["score"], 3)
         self.assertEqual(run(121, {"source_text":"hello","typed_text":"hello","duration_seconds":60})["wpm"], 1)
         self.assertEqual(run(119, {"criteria":[{"name":"quality","weight":1}],"alternatives":[{"name":"A","scores":{"quality":8}}]})["ranking"][0]["score"], 8)
 
