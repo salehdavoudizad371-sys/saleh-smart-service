@@ -1,0 +1,23 @@
+import csv
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+registry = ROOT / "apps" / "saleh_platform_core" / "saleh_platform_core" / "data" / "tools.csv"
+coverage = ROOT / "UTILITY-ENGINE-COVERAGE-211.csv"
+
+with registry.open(encoding="utf-8-sig", newline="") as stream:
+    rows = list(csv.DictReader(stream))
+assert len(rows) == 211, f"expected 211 registry rows, got {len(rows)}"
+ids = [row["requirement_id"] for row in rows]
+assert len(ids) == len(set(ids)), "duplicate requirement IDs"
+assert all(item.startswith("SC-UTIL-") for item in ids), "out-of-scope requirement ID"
+assert all(row["enabled"].lower() == "false" for row in rows), "utility unexpectedly enabled"
+assert all(row["runtime_verified"].lower() == "false" for row in rows), "runtime acceptance unexpectedly asserted"
+
+with coverage.open(encoding="utf-8-sig", newline="") as stream:
+    coverage_rows = list(csv.DictReader(stream))
+assert len(coverage_rows) == 211, f"expected 211 coverage rows, got {len(coverage_rows)}"
+assert {row["requirement_id"] for row in rows} == {row["requirement_id"] for row in coverage_rows}
+mapped = sum(row["isolated_engine_function_present"].lower() == "true" for row in coverage_rows)
+assert mapped == 30, f"expected 30 mapped engine functions, got {mapped}"
+print(f"PASS: {len(rows)} utility requirements; {mapped} mapped functions; all disabled and not runtime-verified.")
