@@ -21,6 +21,8 @@ jobs:
           python-version: "3.11"
       - name: Validate 211-row utility registry and coverage
         run: python implementation/scripts/validate_utility_registry.py
+      - name: Compile Python apps
+        run: python -m compileall -q implementation/apps/saleh_platform_core implementation/apps/saleh_tools
       - name: Run isolated utility engine tests
         env:
           PYTHONPATH: implementation/apps/saleh_platform_core
