@@ -1,17 +1,23 @@
 # SALEH Smart Service — Tools & Capabilities
 
-This repository currently publishes the **211-tool capability registry** from the current baseline dated 2026-12-10 (R1).
+This public repository contains the current 211-row utility registry and a recovered, utility-only Frappe implementation subset.
 
-## Scope
-- Includes all 211 utility/tool capability records and their identifiers, titles, target engine, development declarations, evidence scope, and acceptance/release status.
-- Excludes the 632-service catalogue and service records.
-- Does not include credentials, tokens, or secrets.
+## Published
+- `registry/SALEH-TOOLS-211-CURRENT-20261210-R1.csv` — current 211-tool registry.
+- `implementation/apps/saleh_platform_core/` — utility metadata, guarded API, utility engine, DocTypes, and idempotent seed installer.
+- `implementation/apps/saleh_tools/` — utility portal surface, Frappe app metadata, and seed integration.
+- `implementation/INSTALLATION.md` — local installation and seeding instructions.
+- `implementation/RECOVERED-PACKAGE-SCOPE.md` — exact recovery and verification boundaries.
 
-## Important status interpretation
-The R1 registry records owner-declared development completion for the 211 requirements. It does **not** claim independent end-to-end runtime verification or Frappe site acceptance. Runtime and site acceptance remain marked as not verified where the source says so. Existing implementations are to be reused; do not reactivate historical backlog or redevelop without a specific evidenced gap.
+## Scope boundary
+- The separate 632 internet-service domain is excluded.
+- No service catalogue, service candidate records, service APIs, service DocTypes, or service seed logic are published here.
+- Credentials, tokens, and secrets are excluded.
+- The old repository `saleh-full-4` is not part of this publication.
 
-## Published artifact
-- `registry/SALEH-TOOLS-211-CURRENT-20261210-R1.csv` — full 211-row source registry.
+## Runtime status — read before installation
+The recovered package baseline is SRE001-FRAPPE-APPSET 0.2.3 (2026-12-07), not the current F-drive Next.js portal source.
 
-## Publication boundary
-This is the tool/capability inventory publication step. It is not a substitute for the executable application source code. Runtime modules and the remaining non-service application capabilities will be added from the current F-drive source package when that source is available for direct transfer.
+The recovered utility engine maps 30 requirement IDs. The other 181 requirements are not implemented in this recovered engine. All 211 records are seeded disabled and not runtime-verified. Historical QA labels are retained as metadata only; they do not imply current runtime acceptance.
+
+This repository publication does not claim that Frappe has been installed on the target site, that the 211 tools are enabled, or that production acceptance/deployment has occurred. Follow the installation guide only in a controlled local environment and perform the required runtime QA before activation.
