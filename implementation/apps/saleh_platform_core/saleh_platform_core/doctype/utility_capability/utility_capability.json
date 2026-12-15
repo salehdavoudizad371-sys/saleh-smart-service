@@ -1,0 +1,26 @@
+{
+  "doctype": "DocType",
+  "name": "Utility Capability",
+  "module": "Platform Core",
+  "custom": 0,
+  "autoname": "field:requirement_id",
+  "engine": "InnoDB",
+  "istable": 0,
+  "issingle": 0,
+  "editable_grid": 0,
+  "track_changes": 1,
+  "allow_rename": 0,
+  "field_order": ["requirement_id", "title", "engine_scope", "prior_qa_status", "implementation_status", "enabled", "runtime_verified", "risk_class", "implementation_notes"],
+  "fields": [
+    {"fieldname": "requirement_id", "label": "شناسه نیازمندی", "fieldtype": "Data", "reqd": 1, "unique": 1, "in_list_view": 1},
+    {"fieldname": "title", "label": "شرح قابلیت موردنیاز", "fieldtype": "Data", "reqd": 1, "in_list_view": 1},
+    {"fieldname": "engine_scope", "label": "دامنه موتور مشترک", "fieldtype": "Data"},
+    {"fieldname": "prior_qa_status", "label": "وضعیت QA قبلی", "fieldtype": "Select", "options": "PENDING_IMPLEMENTATION\nPARTIAL_QA\nIMPLEMENTED_QA"},
+    {"fieldname": "implementation_status", "label": "وضعیت پیاده‌سازی پروژه سوم", "fieldtype": "Select", "options": "REQUIREMENT_ONLY\nUNIT_TESTED\nPARTIAL\nRUNTIME_VERIFIED\nBLOCKED", "default": "REQUIREMENT_ONLY"},
+    {"fieldname": "enabled", "label": "فعال", "fieldtype": "Check", "default": "0"},
+    {"fieldname": "runtime_verified", "label": "تأیید اجرایی", "fieldtype": "Check", "default": "0"},
+    {"fieldname": "risk_class", "label": "طبقه ریسک", "fieldtype": "Select", "options": "LOW\nMEDIUM\nHIGH\nSENSITIVE", "default": "MEDIUM"},
+    {"fieldname": "implementation_notes", "label": "یادداشت پیاده‌سازی", "fieldtype": "Small Text"}
+  ],
+  "permissions": [{"role": "System Manager", "read":  1, "write": 1, "create": 1, "delete": 1, "report": 1, "export": 1, "share": 0}]
+}
