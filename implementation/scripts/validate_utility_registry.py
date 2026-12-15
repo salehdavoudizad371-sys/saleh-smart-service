@@ -28,11 +28,11 @@ assert len(coverage_rows) == 211, f"expected 211 coverage rows, got {len(coverag
 assert {row["requirement_id"] for row in rows} == {row["requirement_id"] for row in coverage_rows}
 assert {int(row["engine_index"]) for row in coverage_rows} == set(indices)
 mapped = sum(row["isolated_engine_function_present"].lower() == "true" for row in coverage_rows)
-assert mapped == 43, f"expected 43 mapped engine functions, got {mapped}"
+assert mapped == 53, f"expected 53 mapped engine functions, got {mapped}"
 qa_counts = {}
 for row in coverage_rows:
     qa_counts[row["isolated_engine_qa_class"]] = qa_counts.get(row["isolated_engine_qa_class"], 0) + 1
-assert qa_counts == {"FULL_QA": 38, "PARTIAL_QA": 5, "NOT_IMPLEMENTED": 168}, qa_counts
+assert qa_counts == {"FULL_QA": 48, "PARTIAL_QA": 5, "NOT_IMPLEMENTED": 158}, qa_counts
 
 with history.open(encoding="utf-8-sig", newline="") as stream:
     history_rows = list(csv.DictReader(stream))
@@ -41,7 +41,7 @@ assert {row["requirement_id"] for row in history_rows} == set(ids), "QA history 
 history_counts = {}
 for row in history_rows:
     history_counts[row["qa_implementation"]] = history_counts.get(row["qa_implementation"], 0) + 1
-assert history_counts == {"IMPLEMENTED_QA": 38, "PARTIAL_QA": 5, "PENDING_IMPLEMENTATION": 168}, history_counts
+assert history_counts == {"IMPLEMENTED_QA": 48, "PARTIAL_QA": 5, "PENDING_IMPLEMENTATION": 158}, history_counts
 
 import json
 with capability_schema.open(encoding="utf-8") as stream:
@@ -56,4 +56,4 @@ catalog_template = catalog_html.read_text(encoding="utf-8")
 assert "limit_page_length=211" in catalog_source
 assert "filters=" not in catalog_source, "public catalog must not hide unaccepted requirements"
 assert "tool.runtime_verified" in catalog_template and "tool.enabled" in catalog_template
-print(f"PASS: {len(rows)} tool records; {mapped} mapped functions; exact 38/5/168 QA history; schemas valid; all disabled and not runtime-verified.")
+print(f"PASS: {len(rows)} tool records; {mapped} mapped functions; exact 48/5/158 QA history; schemas valid; all disabled and not runtime-verified.")
