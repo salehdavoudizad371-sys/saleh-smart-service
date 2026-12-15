@@ -250,7 +250,103 @@ def reconcile(p):
 
 # Exact or bounded functions. A bounded function must not be marked full requirement coverage.
 # id: (function, example, scope)
+
+def password_strength(p):
+    s=t(p,'password')
+    if not s: raise ValueError('رمز خالی است')
+    classes=sum(bool(re.search(x,s)) for x in (r'[a-z]',r'[A-Z]',r'\\d',r'[^A-Za-z0-9]'))
+    score=min(4,int(len(s)>=8)+int(len(s)>=12)+int(len(s)>=16)+int(classes>=3))
+    return {'score':score,'label':('very_weak','weak','moderate','strong','very_strong')[score],'length':len(s),'character_classes':classes,'has_common_sequence':bool(re.search(r'(.)\\1{2,}|1234|abcd|qwerty',s,re.I)),'note':'برآورد محلی و تقریبی؛ جایگزین ممیزی امنیتی نیست.'}
+
+def expense_summary(p):
+    rows=p['expenses']
+    if not isinstance(rows,list) or not 1<=len(rows)<=10000: raise ValueError('فهرست هزینه نامعتبر')
+    total=Decimal('0'); groups={}
+    for row in rows:
+        category=row.get('category','بدون دسته')
+        if not isinstance(category,str) or not category.strip() or len(category)>100: raise ValueError('دسته نامعتبر')
+        amount=number(row['amount'])
+        if amount<0: raise ValueError('هزینه منفی مجاز نیست')
+        total+=amount; groups[category]=groups.get(category,Decimal('0'))+amount
+    return {'total':total,'count':len(rows),'by_category':groups,'average':total/len(rows)}
+
+def eisenhower(p):
+    u=p['urgent']; i=p['important']
+    if not isinstance(u,bool) or not isinstance(i,bool): raise ValueError('دو ورودی باید بولی باشند')
+    return {'quadrant':'DO_NOW' if u and i else 'SCHEDULE' if i else 'DELEGATE' if u else 'ELIMINATE','urgent':u,'important':i}
+
+def decision_matrix(p):
+    cs=p['criteria']; alts=p['alternatives']
+    if not isinstance(cs,list) or not 1<=len(cs)<=50 or not isinstance(alts,list) or not 1<=len(alts)<=100: raise ValueError('ابعاد ماتریس نامعتبر')
+    names=[c['name'] for c in cs]; weights=[number(c['weight']) for c in cs]
+    if any(not isinstance(n,str) or not n.strip() for n in names) or len(set(names))!=len(names) or any(w<0 for w in weights) or sum(weights)<=0: raise ValueError('معیار یا وزن نامعتبر')
+    out=[]; seen=set()
+    for a in alts:
+        name=a['name']; scores=a['scores']
+        if not isinstance(name,str) or not name.strip() or name in seen or not isinstance(scores,dict) or set(scores)!=set(names): raise ValueError('گزینه یا امتیازها نامعتبرند')
+        seen.add(name); vals=[number(scores[n]) for n in names]
+        if any(v<0 or v>10 for v in vals): raise ValueError('امتیاز باید بین صفر و ده باشد')
+        out.append({'name':name,'score':sum(w*v for w,v in zip(weights,vals))/sum(weights)})
+    return {'ranking':sorted(out,key=lambda x:(-x['score'],x['name'])),'scale':'0..10'}
+
+def typing_test(p):
+    src=t(p,'source_text'); typed=t(p,'typed_text'); sec=number(p['duration_seconds'])
+    if sec<=0: raise ValueError('مدت آزمون باید مثبت باشد')
+    correct=sum(a==b for a,b in zip(src,typed)); total=max(len(src),len(typed))
+    return {'characters_typed':len(typed),'correct_characters':correct,'errors':total-correct,'accuracy_percent':correct/total*100 if total else 100,'wpm':len(typed)/5/(sec/60)}
+
+def language_scores(p):
+    if p['exam']=='IELTS':
+        a=[number(x) for x in p['sections']]
+        if len(a)!=4 or any(x<0 or x>9 or x*2!=int(x*2) for x in a): raise ValueError('چهار نمره IELTS با گام نیم لازم است')
+        avg=sum(a)/4
+        return {'average':avg,'overall_band':Decimal(str(round(float(avg)*2)/2))}
+    if p['exam']=='TOEFL':
+        a=[integer(x,0,30) for x in p['sections']]
+        if len(a)!=4: raise ValueError('چهار نمره TOEFL لازم است')
+        return {'total':sum(a),'maximum':120}
+    raise ValueError('آزمون پشتیبانی نمی‌شود')
+
+def slug(p):
+    s=t(p).lower().strip()
+    return re.sub(r'-+','-',re.sub(r'[^a-z0-9\\s-]','',s).replace('_',' ').replace(' ','-')).strip('-')
+
+def regex_test(p):
+    pattern=t(p,'pattern'); source=t(p,'text')
+    if len(pattern)>1000: raise ValueError('عبارت منظم بیش از حد طولانی است')
+    flags=(re.IGNORECASE if p.get('ignore_case',False) else 0)|(re.MULTILINE if p.get('multiline',False) else 0)
+    rx=re.compile(pattern,flags)
+    matches=[{'match':m.group(0),'start':m.start(),'end':m.end(),'groups':m.groups()} for m in list(rx.finditer(source))[:1000]]
+    return {'valid':True,'match_count':len(matches),'matches':matches,'truncated':len(matches)==1000}
+
+def seo_meta(p):
+    title=t(p,'title').strip(); desc=t(p,'description').strip()
+    if not title or not desc or len(title)>300 or len(desc)>2000: raise ValueError('عنوان یا توضیحات نامعتبر است')
+    return {'title':title,'description':desc,'title_characters':len(title),'description_characters':len(desc),'title_recommended':30<=len(title)<=60,'description_recommended':120<=len(desc)<=160}
+
+def parse_user_agent(p):
+    s=t(p,'user_agent'); browser='Unknown'; version=None
+    for name,pat in (('Edge',r'Edg/([0-9.]+)'),('Opera',r'OPR/([0-9.]+)'),('Chrome',r'Chrome/([0-9.]+)'),('Firefox',r'Firefox/([0-9.]+)'),('Safari',r'Version/([0-9.]+).*Safari')):
+        m=re.search(pat,s)
+        if m: browser=name; version=m.group(1); break
+    os_name=next((name for token,name in (('Windows','Windows'),('Android','Android'),('iPhone','iOS'),('iPad','iPadOS'),('Mac OS X','macOS'),('Linux','Linux')) if token in s),'Unknown')
+    device='Tablet' if 'iPad' in s else 'Mobile' if re.search(r'Mobile|Android|iPhone',s,re.I) else 'Desktop'
+    return {'browser':browser,'browser_version':version,'operating_system':os_name,'device_class':device,'note':'تشخیص مبتنی بر الگوهای User-Agent است و ممکن است دقیق نباشد.'}
+
+
 TOOLS={
+
+40:(password_strength,{'password':'Example-Password-2026!'},'IMPLEMENTED_QA'),
+104:(expense_summary,{'expenses':[{'category':'office','amount':100},{'category':'travel','amount':50}]},'IMPLEMENTED_QA'),
+118:(eisenhower,{'urgent':True,'important':True},'IMPLEMENTED_QA'),
+119:(decision_matrix,{'criteria':[{'name':'cost','weight':2},{'name':'quality','weight':3}],'alternatives':[{'name':'A','scores':{'cost':8,'quality':7}},{'name':'B','scores':{'cost':6,'quality':9}}]},'IMPLEMENTED_QA'),
+121:(typing_test,{'source_text':'hello world','typed_text':'hello world','duration_seconds':30},'IMPLEMENTED_QA'),
+123:(language_scores,{'exam':'IELTS','sections':[7,7.5,8,7]},'IMPLEMENTED_QA'),
+129:(slug,{'text':'Hello World 2026'},'IMPLEMENTED_QA'),
+152:(regex_test,{'pattern':r'\\d+','text':'Order 123'},'IMPLEMENTED_QA'),
+159:(seo_meta,{'title':'Example title for a website','description':'A useful description for search engines and visitors.'},'IMPLEMENTED_QA'),
+163:(parse_user_agent,{'user_agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0 Safari/537.36'},'IMPLEMENTED_QA'),
+
 
 52:(loan,{'principal':100000,'annual_rate_percent':12,'months':12},'IMPLEMENTED_QA'),
 54:(rent_convert,{'deposit':100000000,'monthly_rent':1000000,'monthly_rate_percent':3},'IMPLEMENTED_QA'),
