@@ -33,13 +33,22 @@ def run_utility(requirement_id, payload):
     doc = frappe.get_doc("Utility Capability", requirement_id)
     if not doc.enabled or not doc.runtime_verified or doc.implementation_status != "RUNTIME_VERIFIED":
         frappe.throw(_("This utility has not passed runtime acceptance"), frappe.PermissionError)
+
+    # The recovered engine maps only SC-UTIL numeric IDs. SC-WEB and other
+    # requirement families must never fall through to a coincident numeric ID.
+    if not requirement_id.startswith("SC-UTIL-"):
+        frappe.throw(_("No isolated runtime implementation exists for this requirement family"), frappe.ValidationError)
+    suffix = requirement_id.rsplit("-", 1)[-1]
+    if not suffix.isdigit():
+        frappe.throw(_("Invalid utility requirement ID"), frappe.ValidationError)
+    engine_id = int(suffix)
     payload_obj = json.loads(payload) if isinstance(payload, str) else payload
     if not isinstance(payload_obj, dict):
         frappe.throw(_("Payload must be a JSON object"), frappe.ValidationError)
-    index = int(requirement_id.rsplit("-", 1)[-1])
+
     started = time.perf_counter()
     try:
-        result = run_utility_engine(index, payload_obj)
+        result = run_utility_engine(engine_id, payload_obj)
     except Exception as exc:
         frappe.log_error(title="SALEH utility execution failed", message=type(exc).__name__)
         frappe.get_doc({
@@ -52,6 +61,7 @@ def run_utility(requirement_id, payload):
             "error_code": type(exc).__name__
         }).insert(ignore_permissions=True)
         raise
+
     duration_ms = int((time.perf_counter() - started) * 1000)
     digest = hashlib.sha256(
         json.dumps(result, sort_keys=True, ensure_ascii=False, default=str).encode("utf-8")
