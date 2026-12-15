@@ -94,14 +94,14 @@ SC-UTIL-092,92,ترکیب عکس‌ها با هم چیدمان عمودی، اف
 SC-UTIL-093,93,حذف پس‌زمینه از عکس ساخت PNG شفاف برای محصول و پرتره,pending,false,NOT_IMPLEMENTED,false,false
 SC-UTIL-094,94,تبدیل HEIC به JPG مخصوص عکس‌های آیفون و HEIF,pending,false,NOT_IMPLEMENTED,false,false
 SC-UTIL-099,95,کوتاه‌کننده لینک و مدیریت؛ ساخت لینک کوتاه، QR، آمار کلیک و مدیریت مقصد,pending,false,NOT_IMPLEMENTED,false,false
-SC-OSS-CAND-001,96,ماشین‌حساب پیشرفته,engine_tested_qa_only,false,NOT_IMPLEMENTED,false,false
+SC-OSS-CAND-001,96,ماشین‌حساب پیشرفته,engine_tested_qa_only,true,FULL_QA,false,false
 SC-OSS-CAND-005,97,آمار و میانگین,engine_tested_qa_only,true,FULL_QA,false,false
 SC-OSS-CAND-006,98,محاسبات درصد,engine_tested_qa_only,true,FULL_QA,false,false
-SC-OSS-CAND-009,99,تبدیل واحدهای اندازه‌گیری,engine_tested_qa_only,false,NOT_IMPLEMENTED,false,false
-SC-OSS-CAND-010,100,محاسبات هندسی,engine_tested_qa_only,false,NOT_IMPLEMENTED,false,false
-SC-OSS-CAND-016,101,سود ساده و مرکب سپرده,engine_tested_qa_only,false,NOT_IMPLEMENTED,false,false
+SC-OSS-CAND-009,99,تبدیل واحدهای اندازه‌گیری,engine_tested_qa_only,true,FULL_QA,false,false
+SC-OSS-CAND-010,100,محاسبات هندسی,engine_tested_qa_only,true,FULL_QA,false,false
+SC-OSS-CAND-016,101,سود ساده و مرکب سپرده,engine_tested_qa_only,true,FULL_QA,false,false
 SC-OSS-CAND-017,102,محاسبه بدهی متناسب با تورم,engine_tested_qa_only,false,NOT_IMPLEMENTED,false,false
-SC-OSS-CAND-019,103,محاسبه مالیات و تخفیف,engine_tested_qa_only,false,NOT_IMPLEMENTED,false,false
+SC-OSS-CAND-019,103,محاسبه مالیات و تخفیف,engine_tested_qa_only,true,FULL_QA,false,false
 SC-OSS-CAND-021,104,ثبت و مدیریت هزینه‌ها,pending,true,FULL_QA,false,false
 SC-OSS-CAND-022,105,محاسبه حقوق، بیمه، مالیات و عیدی ۱۴۰۵,pending,false,NOT_IMPLEMENTED,false,false
 SC-OSS-CAND-023,106,فاکتورساز، پیش‌فاکتور و رسید,pending,false,NOT_IMPLEMENTED,false,false
@@ -148,7 +148,7 @@ SC-OSS-CAND-076,146,تبدیل گفتار به متن با Whisper,pending,false
 SC-OSS-CAND-077,147,تبدیل متن به گفتار فارسی با Piper,pending,false,NOT_IMPLEMENTED,false,false
 SC-OSS-CAND-078,148,تولید فرکانس و سانسور صوت,engine_tested_qa_only,false,NOT_IMPLEMENTED,false,false
 SC-UTIL-102,149,قالب‌بندی JSON,engine_tested_qa_only,true,FULL_QA,false,false
-SC-UTIL-103,150,قالب‌بندی XML,engine_tested_qa_only,false,NOT_IMPLEMENTED,false,false
+SC-UTIL-103,150,قالب‌بندی XML,engine_tested_qa_only,true,FULL_QA,false,false
 SC-UTIL-104,151,تبدیل نویسه‌های HTML,engine_tested_qa_only,true,FULL_QA,false,false
 SC-OSS-CAND-082,152,آزمون عبارات Regex,engine_tested_qa_only,true,FULL_QA,false,false
 SC-OSS-CAND-083,153,تحلیل دستورات Cron,pending,false,NOT_IMPLEMENTED,false,false
@@ -166,13 +166,13 @@ SC-UTIL-106,164,محاسبه Hash,engine_tested_qa_only,true,FULL_QA,false,false
 SC-OSS-CAND-102,165,رمزنگاری AES-256-GCM,pending,false,NOT_IMPLEMENTED,false,false
 SC-OSS-CAND-103,166,تحلیل توکن JWT,pending,false,NOT_IMPLEMENTED,false,false
 SC-OSS-CAND-104,167,تولید کلیدهای RSA و ECC,pending,false,NOT_IMPLEMENTED,false,false
-SC-OSS-CAND-106,168,تولید شناسه UUID و ULID,engine_tested_qa_only,false,NOT_IMPLEMENTED,false,false
+SC-OSS-CAND-106,168,تولید شناسه UUID و ULID,engine_tested_qa_only,true,FULL_QA,false,false
 SC-OSS-CAND-107,169,تبدیل فرمت رنگ,engine_tested_qa_only,true,PARTIAL_QA,false,false
 SC-OSS-CAND-108,170,بررسی کنتراست و دسترس‌پذیری,engine_tested_qa_only,true,FULL_QA,false,false
 SC-OSS-CAND-109,171,شبیه‌سازی کوررنگی,pending,false,NOT_IMPLEMENTED,false,false
-SC-OSS-CAND-110,172,تولید گرادیان CSS,engine_tested_qa_only,false,NOT_IMPLEMENTED,false,false
-SC-OSS-CAND-111,173,تولید سایه CSS,engine_tested_qa_only,false,NOT_IMPLEMENTED,false,false
-SC-OSS-CAND-112,174,تولید گوشه‌های گرد CSS,engine_tested_qa_only,false,NOT_IMPLEMENTED,false,false
+SC-OSS-CAND-110,172,تولید گرادیان CSS,engine_tested_qa_only,true,FULL_QA,false,false
+SC-OSS-CAND-111,173,تولید سایه CSS,engine_tested_qa_only,true,FULL_QA,false,false
+SC-OSS-CAND-112,174,تولید گوشه‌های گرد CSS,engine_tested_qa_only,true,FULL_QA,false,false
 SC-OSS-CAND-113,175,محاسبه نسبت ابعاد,engine_tested_qa_only,true,FULL_QA,false,false
 SC-OSS-CAND-114,176,تبدیل PX و REM,engine_tested_qa_only,true,FULL_QA,false,false
 SC-OSS-CAND-115,177,پیش‌نمایش SVG,engine_tested_qa_only,false,NOT_IMPLEMENTED,false,false
