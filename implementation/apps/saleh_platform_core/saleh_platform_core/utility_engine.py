@@ -345,7 +345,7 @@ TOOLS={
 121:(typing_test,{'source_text':'hello world','typed_text':'hello world','duration_seconds':30},'IMPLEMENTED_QA'),
 123:(language_scores,{'exam':'IELTS','sections':[7,7.5,8,7]},'IMPLEMENTED_QA'),
 129:(slug,{'text':'Hello World 2026'},'IMPLEMENTED_QA'),
-152:(regex_test,{'pattern':r'\\d+','text':'Order 123'},'IMPLEMENTED_QA'),
+152:(regex_test,{'pattern':r'\d+','text':'Order 123'},'IMPLEMENTED_QA'),
 159:(seo_meta,{'title':'Example title for a website','description':'A useful description for search engines and visitors.'},'IMPLEMENTED_QA'),
 163:(parse_user_agent,{'user_agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0 Safari/537.36'},'IMPLEMENTED_QA'),
 
