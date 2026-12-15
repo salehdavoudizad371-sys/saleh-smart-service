@@ -24,4 +24,8 @@ assert {row["requirement_id"] for row in rows} == {row["requirement_id"] for row
 assert {int(row["engine_index"]) for row in coverage_rows} == set(indices)
 mapped = sum(row["isolated_engine_function_present"].lower() == "true" for row in coverage_rows)
 assert mapped == 30, f"expected 30 mapped engine functions, got {mapped}"
-print(f"PASS: {len(rows)} tool records; {mapped} mapped functions; all disabled and not runtime-verified.")
+qa_counts = {}
+for row in coverage_rows:
+    qa_counts[row["isolated_engine_qa_class"]] = qa_counts.get(row["isolated_engine_qa_class"], 0) + 1
+assert qa_counts == {"FULL_QA": 25, "PARTIAL_QA": 5, "NOT_IMPLEMENTED": 181}, qa_counts
+print(f"PASS: {len(rows)} tool records; {mapped} mapped functions; 25 full QA, 5 partial QA, 181 not implemented; all disabled and not runtime-verified.")
