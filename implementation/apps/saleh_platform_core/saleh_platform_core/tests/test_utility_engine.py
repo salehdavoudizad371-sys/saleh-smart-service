@@ -44,6 +44,28 @@ class TestUtilityEngine(unittest.TestCase):
         ]})
         self.assertEqual(result, [["a.txt", "b.txt"]])
 
+
+    def test_finance_and_reconciliation_batch(self):
+        self.assertAlmostEqual(float(run(52, {"principal": 100000, "annual_rate_percent": 12, "months": 12})["monthly_payment"]), 8884.8789, places=2)
+        self.assertEqual(run(55, {"amount": 100000, "direction": "rial_to_toman"})["amount"], 10000)
+        self.assertEqual([float(x) for x in run(56, {"amount": 100, "weights": [1, 2, 1]})["shares"]], [25.0, 50.0, 25.0])
+        self.assertEqual(run(60, {"cost": 80, "selling_price": 100})["margin_percent"], 20)
+        self.assertEqual(run(63, {"cost": 1200, "salvage_value": 200, "useful_life_years": 5})["annual_depreciation"], 200)
+        result = run(65, {"left": [{"id": "a", "amount": 10}], "right": [{"id": "a", "amount": 12}]})
+        self.assertEqual(result["amount_mismatch"][0]["id"], "a")
+
+    def test_finance_utilities_reject_invalid_inputs(self):
+        invalid = [
+            (52, {"principal": -1, "annual_rate_percent": 12, "months": 12}),
+            (56, {"amount": 10, "weights": [0, 0]}),
+            (60, {"cost": 100, "selling_price": 0}),
+            (63, {"cost": 100, "salvage_value": 200, "useful_life_years": 2}),
+            (65, {"left": [{"id": "x", "amount": 1}, {"id": "x", "amount": 2}], "right": []}),
+        ]
+        for tool_id, payload in invalid:
+            with self.subTest(tool_id=tool_id), self.assertRaises((ValueError, KeyError)):
+                run(tool_id, payload)
+
     def test_unimplemented_requirement_is_rejected(self):
         with self.assertRaises(ValueError):
             run(1, {})
