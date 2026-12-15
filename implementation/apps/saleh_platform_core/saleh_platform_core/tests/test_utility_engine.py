@@ -74,7 +74,7 @@ class TestUtilityEngine(unittest.TestCase):
         self.assertEqual(run(118, {"urgent":False,"important":True})["quadrant"], "SCHEDULE")
         self.assertEqual(run(104, {"expenses":[{"category":"x","amount":2},{"category":"x","amount":3}]})["total"], 5)
         self.assertEqual(run(123, {"exam":"TOEFL","sections":[30,29,28,27]})["total"], 114)
-        self.assertEqual(run(152, {"pattern":r"\\d+","text":"abc123"})["match_count"], 1)
+        self.assertEqual(run(152, {"pattern":r"\d+","text":"abc123"})["match_count"], 1)
         self.assertEqual(run(159, {"title":"abc","description":"desc"})["title_characters"], 3)
         self.assertEqual(run(163, {"user_agent":"Mozilla/5.0 (Windows NT 10.0) Chrome/120.0"})["browser"], "Chrome")
         self.assertEqual(run(40, {"password":"Abcdef123!xyz"})["score"], 4)
