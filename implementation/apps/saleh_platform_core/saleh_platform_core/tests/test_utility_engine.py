@@ -4,6 +4,7 @@ from saleh_platform_core.utility_engine import TOOLS, run
 
 
 EXPECTED_ENGINE_IDS = {
+    40, 104, 118, 119, 121, 123, 129, 152, 159, 163,
     15, 16, 17, 26, 27, 30, 34, 35, 39, 41, 48, 49,
     97, 98, 116, 125, 126, 130, 145, 149, 151, 154,
     52, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65,
@@ -14,9 +15,9 @@ EXPECTED_ENGINE_IDS = {
 class TestUtilityEngine(unittest.TestCase):
     def test_exact_engine_coverage(self):
         self.assertEqual(set(TOOLS), EXPECTED_ENGINE_IDS)
-        self.assertEqual(len(TOOLS), 43)
+        self.assertEqual(len(TOOLS), 53)
 
-    def test_all_30_reference_payloads_execute(self):
+    def test_all_reference_payloads_execute(self):
         for tool_id, (function, example, qa_class) in TOOLS.items():
             with self.subTest(tool_id=tool_id, qa_class=qa_class):
                 result = run(tool_id, example)
@@ -66,6 +67,25 @@ class TestUtilityEngine(unittest.TestCase):
         for tool_id, payload in invalid:
             with self.subTest(tool_id=tool_id), self.assertRaises((ValueError, KeyError)):
                 run(tool_id, payload)
+
+
+    def test_new_deterministic_utilities(self):
+        self.assertEqual(run(129, {"text":"Hello World!"}), "hello-world")
+        self.assertEqual(run(118, {"urgent":False,"important":True})["quadrant"], "SCHEDULE")
+        self.assertEqual(run(104, {"expenses":[{"category":"x","amount":2},{"category":"x","amount":3}]})["total"], 5)
+        self.assertEqual(run(123, {"exam":"TOEFL","sections":[30,29,28,27]})["total"], 114)
+        self.assertEqual(run(152, {"pattern":r"\\d+","text":"abc123"})["match_count"], 1)
+        self.assertEqual(run(159, {"title":"abc","description":"desc"})["title_characters"], 3)
+        self.assertEqual(run(163, {"user_agent":"Mozilla/5.0 (Windows NT 10.0) Chrome/120.0"})["browser"], "Chrome")
+        self.assertEqual(run(40, {"password":"Abcdef123!xyz"})["score"], 4)
+        self.assertEqual(run(121, {"source_text":"hello","typed_text":"hello","duration_seconds":60})["wpm"], 1)
+        self.assertEqual(run(119, {"criteria":[{"name":"quality","weight":1}],"alternatives":[{"name":"A","scores":{"quality":8}}]})["ranking"][0]["score"], 8)
+
+    def test_new_utilities_reject_invalid_inputs(self):
+        invalid=[(118,{"urgent":"yes","important":True}),(119,{"criteria":[{"name":"x","weight":0}],"alternatives":[{"name":"A","scores":{"x":1}}]}),(121,{"source_text":"a","typed_text":"a","duration_seconds":0}),(123,{"exam":"IELTS","sections":[10,10,10,10]}),(152,{"pattern":"[","text":"x"}),(159,{"title":"","description":"x"})]
+        for tool_id,payload in invalid:
+            with self.subTest(tool_id=tool_id), self.assertRaises((ValueError, KeyError)):
+                run(tool_id,payload)
 
     def test_unimplemented_requirement_is_rejected(self):
         with self.assertRaises(ValueError):
