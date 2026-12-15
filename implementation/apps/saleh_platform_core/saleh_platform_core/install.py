@@ -24,7 +24,7 @@ def read_utility_requirements():
 def seed_utility_requirements():
     inserted = 0
     rows = read_utility_requirements()
-    for row in rows:
+    for engine_index, row in enumerate(rows, start=1):
         req_id = row["requirement_id"]
         # Preserve the source's prior QA declaration as historical metadata only.
         # It never enables execution or asserts current runtime acceptance.
@@ -38,6 +38,7 @@ def seed_utility_requirements():
         frappe.get_doc({
             "doctype": "Utility Capability",
             "requirement_id": req_id,
+            "engine_index": engine_index,
             "title": row["capability_requirement"],
             "engine_scope": row["engine_scope"],
             "prior_qa_status": prior_qa,
