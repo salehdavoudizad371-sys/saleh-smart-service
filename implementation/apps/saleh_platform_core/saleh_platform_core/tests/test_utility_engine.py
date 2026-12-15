@@ -4,7 +4,8 @@ from saleh_platform_core.utility_engine import TOOLS, run
 
 
 EXPECTED_ENGINE_IDS = {
-    96, 99, 100, 101, 103, 150, 168, 172, 173, 174,\n    124, 127, 128,
+    96, 99, 100, 101, 103, 150, 168, 172, 173, 174,
+    124, 127, 128,
     6, 18,
     40, 104, 118, 119, 121, 123, 129, 152, 159, 163,
     15, 16, 17, 26, 27, 30, 34, 35, 39, 41, 48, 49,
@@ -135,10 +136,10 @@ class TestUtilityEngine(unittest.TestCase):
 
 
     def test_text_processing_sample_and_markdown_batch(self):
-        self.assertEqual(run(124, {"text":"b\\na\\nb","mode":"unique_lines"})["text"], "b\\na")
+        self.assertEqual(run(124, {"text":"b\na\nb","mode":"unique_lines"})["text"], "b\na")
         self.assertEqual(run(124, {"text":"  a   b  ","mode":"normalize_whitespace"})["text"], "a b")
         self.assertEqual(run(127, {"language":"en","paragraphs":2})["paragraphs"], 2)
-        rendered=run(128, {"text":"# Title\\n\\n**Safe** and *simple*"})
+        rendered=run(128, {"text":"# Title\n\n**Safe** and *simple*"})
         self.assertIn("<h1>Title</h1>", rendered["html"])
         self.assertIn("<strong>Safe</strong>", rendered["html"])
         self.assertIn("&lt;script&gt;", run(128, {"text":"<script>alert(1)</script>"})["html"])
