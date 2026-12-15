@@ -96,7 +96,7 @@ def csv_json(p):
     if not isinstance(a,list) or not a or any(not isinstance(x,dict) or set(x)!=set(a[0]) or any(isinstance(v,(dict,list)) for v in x.values()) for x in a):raise ValueError('آرایه اشیای هم‌ساختار لازم است')
     def safe(v):
         s=str(v) if v is not None else ''
-        return "'"+s if s.lstrip().startswith(('=','+','-','@')) or s.startswith(('\\t','\\r','\\n')) else s
+        return "'"+s if s.lstrip().startswith(('=','+','-','@')) or s.startswith(('\t','\r','\n')) else s
     o=io.StringIO();w=csv.writer(o);w.writerow([safe(k) for k in a[0]]);w.writerows([[safe(x[k]) for k in a[0]] for x in a]);return o.getvalue()
 def json_format(p):return json.dumps(json.loads(t(p)),ensure_ascii=False,indent=2,allow_nan=False)
 def entities(p):
@@ -149,7 +149,7 @@ def whitespace(p):return ' '.join(t(p).split())
 def print_size(p):
     w=integer(p['width_px'],1,100000);h=integer(p['height_px'],1,100000);return {str(dpi):{'width_cm':w*2.54/dpi,'height_cm':h*2.54/dpi} for dpi in (150,200,300)}
 def contact(p):
-    s=t(p);return {'emails':sorted(set(re.findall(r'[\\w.+-]+@[\\w.-]+\\.[A-Za-z]{2,}',s))), 'urls':sorted(set(x.rstrip('.,؛،)') for x in re.findall(r'https?://[^\\s<>]+',s))), 'phones_candidates':sorted(set(re.findall(r'(?<!\\d)(?:\\+98|0098|0)?9\\d{9}(?!\\d)',digits({'text':s,'target':'en'}))))}
+    s=t(p);return {'emails':sorted(set(re.findall(r'[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}',s))), 'urls':sorted(set(x.rstrip('.,؛،)') for x in re.findall(r'https?://[^\s<>]+',s))), 'phones_candidates':sorted(set(re.findall(r'(?<!\d)(?:\+98|0098|0)?9\d{9}(?!\d)',digits({'text':s,'target':'en'}))))}
 
 # Only these 30 requirement IDs have isolated engine functions in this historical package.
 # PARTIAL_QA means bounded coverage, not full requirement completion.
