@@ -1,212 +1,212 @@
-engine_index,requirement_id,capability_requirement,engine_scope,baseline_status,enabled,runtime_verified
-"1","SC-UTIL-001","W تبدیل PDF به Word متن قابل ویرایش، تشخیص صفحات اسکن‌شده و خروجی DOCX استاندارد","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"2","SC-UTIL-002","X تبدیل PDF به Excel استخراج جدول‌ها و داده‌ها، هر صفحه در شیت جدا و خروجی XLSX","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"3","SC-UTIL-003","تبدیل PDF به عکس JPG، PNG و WebP با کیفیت و DPI دلخواه؛ دانلود تکی یا ZIP","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"4","SC-UTIL-004","شناسایی صفحات سفید PDF صفحات احتمالاً سفید را بررسی و شماره صفحات موردنظر برای حذف را مشخص کنید.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"5","SC-UTIL-005","جستجوی هم‌زمان در PDFها جستجوی متن قابل استخراج از چند PDF؛ صفحات اسکن‌شده نیاز به OCR دارند.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"6","SC-UTIL-006","تبدیل CSV و Excel تبدیل CSV به XLSX واقعی یا XLSX به CSV؛ داده‌ها در مرورگر پردازش می‌شوند.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"7","SC-UTIL-007","مقایسه تصویری دو PDF مقایسه ظاهری صفحه‌های دو سند و دریافت تصویر تفاوت‌ها.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"8","SC-UTIL-008","تبدیل PDF به سیاه‌وسفید تبدیل صفحات به خاکستری یا سیاه‌وسفید برای چاپ؛ متن خروجی تصویری است.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"9","SC-UTIL-009","تشخیص صفحات تکراری PDF تشخیص شباهت تصویری صفحات؛ حذف فقط پس از بررسی و انتخاب دستی.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"10","SC-UTIL-010","ابزار کاهش حجم عکس حجم هدف، درصد فشرده‌سازی، پیش‌نمایش و خروجی هوشمند","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"11","SC-UTIL-011","ترکیب فایل‌ها چند تصویر به PDF و چند فایل متنی به خروجی واحد","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"12","SC-UTIL-012","تغییر سایز و ابعاد مدارک پریست‌های پرسنلی، ابعاد سفارشی و حجم هدف","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"13","SC-UTIL-013","عکس پرسنلی حرفه‌ای حذف هوشمند پس‌زمینه، کادر استاندارد، اصلاح نور و حجم دقیق","UTILITY_ENGINE","pending","false","false"
-"14","SC-UTIL-014","چیدمان و چاپ مدارک A4 کارت ملی، کارت بانکی، شناسنامه و عکس را روی A4 بچین و چاپ کن","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"15","SC-UTIL-015","ساخت فایل ZIP چند فایل یا یک پوشه را یکجا ZIP کن و فوری دانلود بگیر","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"16","SC-UTIL-016","فشرده‌ساز فایل GZIP ساخت GZIP محلی برای فایل‌های عمومی و متنی","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"17","SC-UTIL-017","مقایسه حرفه‌ای دو متن نمایش کلمات اضافه، حذف‌شده و تفاوت سطرها","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"18","SC-UTIL-018","تولید بارکد قابل چاپ Code 39 و EAN-13 با خروجی SVG و PNG؛ Code 128","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"19","SC-UTIL-019","استخراج پالت رنگ از عکس ۶ رنگ اصلی با کد HEX و RGB","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"20","SC-UTIL-020","اطلاعات پنهان عکس مشاهده EXIF و حذف متادیتا با خروجی تازه","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"21","SC-UTIL-021","کنترل هوشمند کیفیت عکس مدارک بررسی فنی نور، وضوح و ابعاد (بدون ادعای پذیرش قطعی سامانه)","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"22","SC-UTIL-022","صاف‌کردن پرسپکتیو سند چهار گوشه سند را روی پیش‌نمایش جابه‌جا کنید و خروجی صاف PNG بگیرید.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"23","SC-UTIL-023","پاک‌سازی اطلاعات جدولی حذف ردیف‌های تکراری یا خالی و مرتب‌سازی داده‌های CSV.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"24","SC-UTIL-024","تغییر نام گروهی فایل‌ها نام‌گذاری با پیشوند، پسوند و شماره خودکار؛ خروجی ZIP.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"25","SC-UTIL-025","خواندن QR و بارکد از تصویر تشخیص محتوا از عکس با BarcodeDetector مرورگر، بدون بازکردن لینک.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"26","SC-UTIL-026","شناسایی فایل‌های تکراری بررسی SHA-256 فایل‌ها بدون حذف خودکار.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"27","SC-UTIL-027","کیفیت و اندازه واقعی چاپ عکس محاسبه اندازه پیشنهادی چاپ در ۱۵۰، ۲۰۰ و ۳۰۰ PPI.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"28","SC-UTIL-028","تاریخ‌یار تبدیل شمسی و میلادی و فاصله دو تاریخ","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"29","SC-UTIL-029","سازنده فرم سریع فرم کاملاً سفارشی، قالب ذخیره‌شونده و چاپ A4","UTILITY_ENGINE","pending","false","false"
-"30","SC-UTIL-030","شمارشگر متن کلمات، کاراکترها، جملات، پاراگراف‌ها و زمان مطالعه","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"31","SC-UTIL-031","کیوآر کد ساز لینک، متن، تلفن، واتساپ، وای‌فای، ایمیل و vCard","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"32","SC-UTIL-032","محاسبه سن دقیق سن دقیق شمسی یا میلادی، روزهای زندگی و تولد بعدی","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"33","SC-UTIL-033","آی‌پی من چیست؟ نمایش نشانی اتصالی که وب‌سرور برای شما مشاهده می‌کند","UTILITY_ENGINE","pending","false","false"
-"34","SC-UTIL-034","تولید رمز عبور امن رمز تصادفی رمزنگاری‌شده با طول و کاراکترهای دلخواه","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"35","SC-UTIL-035","ساخت لینک UTM کمپین ساخت لینک قابل پیگیری با حفظ Query و Fragment","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"36","SC-UTIL-036","ساخت لینک تلگرام و QR لینک کامل قابل اشتراک‌گذاری از نام کاربری، شماره یا دعوت","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"37","SC-UTIL-037","ساخت لینک واتس‌اپ و QR لینک گفت‌وگو با شماره مقصد و پیام آماده قابل اشتراک","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"38","SC-UTIL-038","ساخت کارت تماس دیجیتال فایل vCard قابل ذخیره در مخاطبین گوشی","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"39","SC-UTIL-039","قرعه‌کشی و انتخاب تصادفی انتخاب یک یا چند برنده از فهرست","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"40","SC-UTIL-040","بررسی قدرت رمز عبور تحلیل محلی امنیت نسبی رمز بدون ارسال یا ذخیره","UTILITY_ENGINE","pending","false","false"
-"41","SC-UTIL-041","تولید شناسه و کد یکتا UUID، کد عددی و رشته تصادفی امن","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"42","SC-UTIL-042","سازنده برچسب پستی چاپ برچسب A4 با مشخصات فرستنده، گیرنده و کدپستی.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"43","SC-UTIL-043","رسید تحویل و دریافت مدارک رسید حرفه‌ای چاپی برای تحویل مدارک مشتری.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"44","SC-UTIL-044","برگه برچسب قیمت کالا چیدمان A4 با نام کالا، کد و قیمت؛ چاپ یا ذخیره PDF از مرورگر.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"45","SC-UTIL-045","سربرگ اداری حرفه‌ای سربرگ A4 با نام مجموعه، آدرس، تماس و متن نامه.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"46","SC-UTIL-046","چک‌لیست مدارک مشتری ساخت چک‌لیست آماده چاپ با نام مشتری و مدارک لازم.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"47","SC-UTIL-047","رسید دریافت و پرداخت وجه رسید چاپی مبلغ با توضیحات، واحد دقیق و حروف فارسی.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"48","SC-UTIL-048","استخراج اطلاعات تماس از متن استخراج شماره تماس، ایمیل و نشانی وب از متن؛ قابل کپی و دانلود.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"49","SC-UTIL-049","محاسبه وزن حجمی بسته پستی مقایسه وزن واقعی و حجمی با ضریب قابل تنظیم شرکت حمل.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"50","SC-UTIL-050","حقوق خالص و ناخالص ۱۴۰۵ بیمه، مالیات پلکانی، مزایا و تبدیل خالص↔ناخالص","SERVICE_ENGINE_OR_SHARED_PROFILE","pending","false","false"
-"51","SC-UTIL-051","محاسبه‌گر دیه ۱۴۰۵ دیه کامل، جراحات سر و صورت، درصد و شکستگی استخوان","SERVICE_ENGINE_OR_SHARED_PROFILE","pending","false","false"
-"52","SC-UTIL-052","محاسبه‌گر وام و اقساط قسط، سود، بازپرداخت و جدول استهلاک ماه‌به‌ماه","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"53","SC-UTIL-053","محاسبه کمیسیون ملک سهم هر طرف، مالیات ارزش افزوده و مبلغ نهایی معامله","SERVICE_ENGINE_OR_SHARED_PROFILE","pending","false","false"
-"54","SC-UTIL-054","تبدیل و محاسبه رهن و اجاره تبدیل رهن کامل یا قرارداد فعلی با ضریب انتخابی","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"55","SC-UTIL-055","تبدیل دقیق ریال و تومان تبدیل دوطرفه با عدد به حروف و کپی مستقل هر خروجی","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"56","SC-UTIL-056","تقسیم مبلغ بین چند نفر تقسیم مساوی یا وزنی با جمع دقیق سهم‌ها","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"57","SC-UTIL-057","محاسبه کمیسیون و پورسانت کمیسیون درصدی، پاداش و کسورات","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"58","SC-UTIL-058","حقوق ساعتی و اضافه‌کاری محاسبه ساعات عادی و اضافه‌کاری","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"59","SC-UTIL-059","جریمه تأخیر قراردادی محاسبه سناریوی جریمه بر اساس نرخ و روز","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"60","SC-UTIL-060","حاشیه سود و قیمت فروش سود، درصد افزایش قیمت و حاشیه سود واقعی","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"61","SC-UTIL-061","محاسبه قیمت خدمات و سفارش‌ها محاسبه هزینه خدمات، سربار، تخفیف، سود و قیمت نهایی.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"62","SC-UTIL-062","بازگشت سرمایه ROI ROI، سود خالص و دوره بازگشت با فرض جریان نقدی ثابت.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"63","SC-UTIL-063","استهلاک تجهیزات برنامه استهلاک خط مستقیم با ارزش اسقاط و عمر مفید قابل تنظیم.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"64","SC-UTIL-064","پیش‌بینی جریان نقدی ورود جریانات ماهانه به‌صورت درآمد و هزینه برای هر ماه؛ گزارش کسری.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"65","SC-UTIL-065","تطبیق پرداخت‌ها و صورت‌حساب مقایسه فهرست دو منبع براساس شناسه و مبلغ؛ خروجی مغایرت‌ها.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"66","SC-UTIL-066","X تبدیل Excel به PDF فایل XLSX، انتخاب شیت، صفحه‌بندی و خروجی PDF","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"67","SC-UTIL-067","P تبدیل پاورپوینت به PDF PPTX به PDF با حفظ متن، تصاویر و ترتیب اسلایدها","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"68","SC-UTIL-068","W تبدیل Word به PDF DOCX به PDF خوانا با متن، جدول و تصاویر","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"69","SC-UTIL-069","تبدیل TXT به PDF فایل متنی فارسی/انگلیسی به PDF با فونت و صفحه‌بندی مناسب","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"70","SC-UTIL-070","تبدیل متن به PDF متن دلخواه، عنوان، اندازه نوشته، حاشیه و PDF آماده چاپ","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"71","SC-UTIL-071","تبدیل عکس به PDF چند عکس، مرتب‌سازی، A4/اندازه خودکار و PDF یکپارچه","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"72","SC-UTIL-072","ترکیب فایل‌های PDF چند PDF را با ترتیب دلخواه در یک فایل یکپارچه ادغام کن.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"73","SC-UTIL-073","حذف صفحات PDF صفحه‌های اضافی را با شماره یا بازه انتخاب و حذف کن.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"74","SC-UTIL-074","افزودن واترمارک به PDF متن واترمارک، شفافیت، زاویه و صفحات هدف را تنظیم کن.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"75","SC-UTIL-075","تغییر سایز صفحات PDF صفحات را به A4، A5، Letter یا اندازه سفارشی تبدیل کن.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"76","SC-UTIL-076","ترکیب صفحات PDF دو یا چهار صفحه را روی یک صفحه A4 برای چاپ اقتصادی بچین.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"77","SC-UTIL-077","چرخش صفحات PDF صفحات انتخابی را ۹۰، ۱۸۰ یا ۲۷۰ درجه بچرخان.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"78","SC-UTIL-078","جابجایی صفحات PDF ترتیب صفحات را با الگوی دلخواه مثل 1,3,2,4 تغییر بده.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"79","SC-UTIL-079","شماره‌گذاری صفحات PDF شماره صفحه با محل، شروع و اندازه دلخواه اضافه کن.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"80","SC-UTIL-080","تفکیک صفحات ترکیب‌شده صفحات دوتایی یا چهاربخشی اسکن‌شده را از هم جدا کن.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"81","SC-UTIL-081","حذف رمز PDF با رمز صحیح، یک نسخه بدون رمز و قابل استفاده بساز.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"82","SC-UTIL-082","رمزگذاری PDF برای بازکردن فایل PDF رمز تعیین کن و خروجی محافظت‌شده بگیر.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"83","SC-UTIL-083","تقسیم‌بندی فایل PDF PDF را هر چند صفحه یک‌بار یا با گروه‌های سفارشی تقسیم کن.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"84","SC-UTIL-084","فشرده‌سازی PDF حجم PDF را با DPI و کیفیت تصویر قابل کنترل کاهش بده.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"85","SC-UTIL-085","جداسازی صفحات PDF صفحه‌های انتخابی را به PDFهای مستقل داخل ZIP تبدیل کن.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"86","SC-UTIL-086","تعمیر فایل‌های PDF صفحات قابل بازیابی را بازسازی و PDF سالم جدید ایجاد کن.","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"87","SC-UTIL-087","تبدیل عکس به متن OCR فارسی و انگلیسی برای استخراج متن از عکس","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"88","SC-UTIL-088","تبدیل دست‌نویس به متن تشخیص دست‌نوشته با پیش‌پردازش بهتر","UTILITY_ENGINE","pending","false","false"
-"89","SC-UTIL-089","افزایش کیفیت تصویر بهینه‌سازی روشنایی، رنگ و شارپنس","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"90","SC-UTIL-090","تغییر فرمت عکس تبدیل عمومی بین JPG، PNG و WebP","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"91","SC-UTIL-091","برش تصویر کراپ با نسبت‌های آماده و خروجی سریع","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"92","SC-UTIL-092","ترکیب عکس‌ها با هم چیدمان عمودی، افقی یا شبکه‌ای","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"93","SC-UTIL-093","حذف پس‌زمینه از عکس ساخت PNG شفاف برای محصول و پرتره","UTILITY_ENGINE","pending","false","false"
-"94","SC-UTIL-094","تبدیل HEIC به JPG مخصوص عکس‌های آیفون و HEIF","UTILITY_ENGINE","pending","false","false"
-"95","SC-UTIL-099","کوتاه‌کننده لینک و مدیریت؛ ساخت لینک کوتاه، QR، آمار کلیک و مدیریت مقصد","UTILITY_ENGINE","pending","false","false"
-"96","SC-OSS-CAND-001","ماشین‌حساب پیشرفته","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"97","SC-OSS-CAND-005","آمار و میانگین","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"98","SC-OSS-CAND-006","محاسبات درصد","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"99","SC-OSS-CAND-009","تبدیل واحدهای اندازه‌گیری","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"100","SC-OSS-CAND-010","محاسبات هندسی","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"101","SC-OSS-CAND-016","سود ساده و مرکب سپرده","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"102","SC-OSS-CAND-017","محاسبه بدهی متناسب با تورم","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"103","SC-OSS-CAND-019","محاسبه مالیات و تخفیف","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"104","SC-OSS-CAND-021","ثبت و مدیریت هزینه‌ها","UTILITY_ENGINE","pending","false","false"
-"105","SC-OSS-CAND-022","محاسبه حقوق، بیمه، مالیات و عیدی ۱۴۰۵","SERVICE_ENGINE_OR_SHARED_PROFILE","pending","false","false"
-"106","SC-OSS-CAND-023","فاکتورساز، پیش‌فاکتور و رسید","UTILITY_ENGINE","pending","false","false"
-"107","SC-OSS-CAND-024","رزومه‌ساز فارسی و انگلیسی با خروجی Word و PDF","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"108","SC-OSS-CAND-025","بررسی شناسه قبض و پرداخت","SERVICE_ENGINE_OR_SHARED_PROFILE","pending","false","false"
-"109","SC-OSS-CAND-026","نرخ ارز، طلا و رمزارز","SERVICE_ENGINE_OR_SHARED_PROFILE","pending","false","false"
-"110","SC-OSS-CAND-027","کرونومتر","UTILITY_ENGINE","pending","false","false"
-"111","SC-OSS-CAND-028","تایمر","UTILITY_ENGINE","pending","false","false"
-"112","SC-OSS-CAND-029","شمارنده دستی","UTILITY_ENGINE","pending","false","false"
-"113","SC-OSS-CAND-030","ساعت جهانی","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"114","SC-OSS-CAND-031","تقویم شمسی و مناسبت‌ها","UTILITY_ENGINE","pending","false","false"
-"115","SC-OSS-CAND-032","تبدیل تاریخ شمسی، میلادی و قمری","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"116","SC-OSS-CAND-034","تبدیل زمان Unix Epoch","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"117","SC-OSS-CAND-038","یادداشت و چک‌لیست","UTILITY_ENGINE","pending","false","false"
-"118","SC-OSS-CAND-039","اولویت‌بندی آیزنهاور","UTILITY_ENGINE","pending","false","false"
-"119","SC-OSS-CAND-040","ماتریس تصمیم‌گیری وزنی","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"120","SC-OSS-CAND-041","بوم مدل کسب‌وکار","UTILITY_ENGINE","pending","false","false"
-"121","SC-OSS-CAND-043","آزمون سرعت تایپ","UTILITY_ENGINE","pending","false","false"
-"122","SC-OSS-CAND-044","تولید استناد علمی APA، MLA و Chicago","UTILITY_ENGINE","pending","false","false"
-"123","SC-OSS-CAND-045","محاسبات نمرات IELTS و TOEFL","UTILITY_ENGINE","pending","false","false"
-"124","SC-OSS-CAND-046","پردازش و مرتب‌سازی متن","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"125","SC-OSS-CAND-048","حذف فاصله‌های اضافی","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"126","SC-OSS-CAND-049","تبدیل متن چندخطی به تک‌خطی","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"127","SC-OSS-CAND-050","تولید متن نمونه فارسی و لاتین","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"128","SC-OSS-CAND-051","تبدیل Markdown به HTML","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"129","SC-OSS-CAND-053","تولید Slug","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"130","SC-OSS-CAND-056","تبدیل ارقام فارسی، عربی و انگلیسی","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"131","SC-OSS-CAND-057","تبدیل عدد به حروف و برعکس","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"132","SC-OSS-CAND-058","اصلاح خرابی نویسه‌های فارسی","UTILITY_ENGINE","pending","false","false"
-"133","SC-OSS-CAND-059","اصلاح متن تایپ‌شده با زبان اشتباه کیبورد","UTILITY_ENGINE","pending","false","false"
-"134","SC-OSS-CAND-060","زیباسازی نوشتار","UTILITY_ENGINE","pending","false","false"
-"135","SC-OSS-CAND-061","انتخاب و کپی ایموجی","UTILITY_ENGINE","pending","false","false"
-"136","SC-OSS-CAND-063","تولید ابر واژگان","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"137","SC-OSS-CAND-064","مترجم ۱۳ زبان","UTILITY_ENGINE","pending","false","false"
-"138","SC-OSS-CAND-065","مجموعه پردازش و ویرایش تصاویر","UTILITY_ENGINE","pending","false","false"
-"139","SC-OSS-CAND-066","مجموعه پردازش PDF و اسکن اسناد","UTILITY_ENGINE","pending","false","false"
-"140","SC-OSS-CAND-068","افزودن واترمارک به تصویر","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"141","SC-OSS-CAND-069","تبدیل تصویر به Base64","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"142","SC-OSS-CAND-071","ساخت آیکون وب‌سایت و PWA","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"143","SC-OSS-CAND-072","استخراج و ویرایش پالت رنگ","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"144","SC-OSS-CAND-074","تقسیم، ترکیب و محافظت از فایل","UTILITY_ENGINE","pending","false","false"
-"145","SC-UTIL-101","تبدیل CSV و JSON","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"146","SC-OSS-CAND-076","تبدیل گفتار به متن با Whisper","UTILITY_ENGINE","pending","false","false"
-"147","SC-OSS-CAND-077","تبدیل متن به گفتار فارسی با Piper","UTILITY_ENGINE","pending","false","false"
-"148","SC-OSS-CAND-078","تولید فرکانس و سانسور صوت","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"149","SC-UTIL-102","قالب‌بندی JSON","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"150","SC-UTIL-103","قالب‌بندی XML","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"151","SC-UTIL-104","تبدیل نویسه‌های HTML","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"152","SC-OSS-CAND-082","آزمون عبارات Regex","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"153","SC-OSS-CAND-083","تحلیل دستورات Cron","UTILITY_ENGINE","pending","false","false"
-"154","SC-UTIL-105","تجزیه ساختار URL","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"155","SC-OSS-CAND-087","کدگذاری متن، Hex، Binary و URL","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"156","SC-OSS-CAND-088","ساخت نمودار از CSV و JSON","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"157","SC-OSS-CAND-089","تولید JSON آزمایشی","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"158","SC-OSS-CAND-090","تولید داده‌های ساختگی برای تست","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"159","SC-OSS-CAND-092","تولید متاتگ‌های SEO","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"160","SC-OSS-CAND-094","محاسبات شبکه و Subnet","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"161","SC-OSS-CAND-095","تولید IP تصادفی","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"162","SC-OSS-CAND-096","نمایش مشخصات دستگاه","UTILITY_ENGINE","pending","false","false"
-"163","SC-OSS-CAND-097","تحلیل User Agent","UTILITY_ENGINE","pending","false","false"
-"164","SC-UTIL-106","محاسبه Hash","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"165","SC-OSS-CAND-102","رمزنگاری AES-256-GCM","UTILITY_ENGINE","pending","false","false"
-"166","SC-OSS-CAND-103","تحلیل توکن JWT","UTILITY_ENGINE","pending","false","false"
-"167","SC-OSS-CAND-104","تولید کلیدهای RSA و ECC","UTILITY_ENGINE","pending","false","false"
-"168","SC-OSS-CAND-106","تولید شناسه UUID و ULID","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"169","SC-OSS-CAND-107","تبدیل فرمت رنگ","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"170","SC-OSS-CAND-108","بررسی کنتراست و دسترس‌پذیری","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"171","SC-OSS-CAND-109","شبیه‌سازی کوررنگی","UTILITY_ENGINE","pending","false","false"
-"172","SC-OSS-CAND-110","تولید گرادیان CSS","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"173","SC-OSS-CAND-111","تولید سایه CSS","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"174","SC-OSS-CAND-112","تولید گوشه‌های گرد CSS","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"175","SC-OSS-CAND-113","محاسبه نسبت ابعاد","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"176","SC-OSS-CAND-114","تبدیل PX و REM","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"177","SC-OSS-CAND-115","پیش‌نمایش SVG","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"178","SC-OSS-CAND-116","طراحی بصری Grid و Flexbox","UTILITY_ENGINE","pending","false","false"
-"179","SC-OSS-CAND-117","تولید تصویر جایگزین","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"180","SC-OSS-CAND-118","تولید آواتار SVG","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"181","SC-OSS-CAND-119","تولید رنگ تصادفی","UTILITY_ENGINE","engine_tested_qa_only","false","false"
-"182","SC-OSS-CAND-120","شماره‌های ضروری کشور","SERVICE_ENGINE_OR_SHARED_PROFILE","pending","false","false"
-"183","SC-OSS-CAND-121","پیش‌شماره تلفن شهرها","SERVICE_ENGINE_OR_SHARED_PROFILE","pending","false","false"
-"184","SC-OSS-CAND-122","جدول جرایم رانندگی","SERVICE_ENGINE_OR_SHARED_PROFILE","pending","false","false"
-"185","SC-OSS-CAND-123","نقشه و مسیریابی متروی چهار کلان‌شهر","SERVICE_ENGINE_OR_SHARED_PROFILE","pending","false","false"
-"186","SC-OSS-CAND-124","اعتبارسنجی کد ملی، شبا و شماره کارت","UTILITY_ENGINE","pending","false","false"
-"187","SC-OSS-CAND-125","شناسایی اطلاعات پلاک خودرو و موتورسیکلت","UTILITY_ENGINE","pending","false","false"
-"188","SC-OSS-CAND-126","شناسایی اپراتور شماره موبایل","SERVICE_ENGINE_OR_SHARED_PROFILE","pending","false","false"
-"189","SC-OSS-CAND-127","هواشناسی شهرهای ایران","SERVICE_ENGINE_OR_SHARED_PROFILE","pending","false","false"
-"190","SC-OSS-CAND-129","رهگیری مرسولات پستی","SERVICE_ENGINE_OR_SHARED_PROFILE","pending","false","false"
-"191","SC-OSS-CAND-130","مجموعه اشعار فارسی","UTILITY_ENGINE","pending","false","false"
-"192","SC-OSS-CAND-131","خوانشگر و جست‌وجوی قانون اساسی","UTILITY_ENGINE","pending","false","false"
-"193","SC-OSS-CAND-132","فرهنگ واژگان فارسی","UTILITY_ENGINE","pending","false","false"
-"194","SC-OSS-CAND-137","بانک اطلاعات فیلم","UTILITY_ENGINE","pending","false","false"
-"195","SC-WEB-001","مرکز دریافت و ضبط رسانه: دوربین، میکروفون و ضبط صفحه","UTILITY_ENGINE","pending","false","false"
-"196","SC-WEB-002","ویرایشگر اسناد و متن غنی تحت وب (جایگزین سبک Word برای نگارش)","UTILITY_ENGINE","pending","false","false"
-"197","SC-WEB-003","ویرایشگر سبک متن و کد (Notepad و Code Editor)","UTILITY_ENGINE","pending","false","false"
-"198","SC-WEB-004","جدول‌ساز و ویرایشگر داده‌های جدولی تحت وب","UTILITY_ENGINE","pending","false","false"
-"199","SC-WEB-005","سازنده ارائه و اسلاید پاورپوینت تحت وب (ایجاد PPTX)","UTILITY_ENGINE","pending","false","false"
-"200","SC-WEB-006","ثبت امضای ترسیمی در فرم و اسناد","UTILITY_ENGINE","pending","false","false"
-"201","SC-WEB-007","دیاگرام‌ساز و فلوچارت تحت وب","UTILITY_ENGINE","pending","false","false"
-"202","SC-WEB-008","پرکردن فرم PDF","UTILITY_ENGINE","pending","false","false"
-"203","SC-WEB-009","تولید گروهی نامه و قرارداد","UTILITY_ENGINE","pending","false","false"
-"204","SC-WEB-010","حذف دائمی اطلاعات محرمانه PDF","UTILITY_ENGINE","pending","false","false"
-"205","SC-WEB-011","آرشیو هوشمند و جستجوی مدارک مشتری","UTILITY_ENGINE","pending","false","false"
-"206","SC-WEB-012","اعتبارسنجی امضای دیجیتال PDF","UTILITY_ENGINE","pending","false","false"
-"207","SC-WEB-013","ارسال فایل از موبایل به سفارش با QR","UTILITY_ENGINE","pending","false","false"
-"208","SC-WEB-014","چاپ گروهی مدارک و مدیریت صف چاپ","UTILITY_ENGINE","pending","false","false"
-"209","SC-WEB-015","ساخت کارت ویزیت و تراکت","UTILITY_ENGINE","pending","false","false"
-"210","SC-WEB-016","استودیوی پردازش صوت و ویدئو","UTILITY_ENGINE","pending","false","false"
-"211","SC-WEB-017","کارخانه هوشمند مدارک و پردازش زنجیره‌ای سفارش","UTILITY_ENGINE","pending","false","false"
+engine_index,requirement_id,capability_requirement,engine_scope,baseline_status,enabled,runtime_verified,tool_group
+"1","SC-UTIL-001","W تبدیل PDF به Word متن قابل ویرایش، تشخیص صفحات اسکن‌شده و خروجی DOCX استاندارد","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"2","SC-UTIL-002","X تبدیل PDF به Excel استخراج جدول‌ها و داده‌ها، هر صفحه در شیت جدا و خروجی XLSX","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"3","SC-UTIL-003","تبدیل PDF به عکس JPG، PNG و WebP با کیفیت و DPI دلخواه؛ دانلود تکی یا ZIP","UTILITY_ENGINE","engine_tested_qa_only","false","false",image_media
+"4","SC-UTIL-004","شناسایی صفحات سفید PDF صفحات احتمالاً سفید را بررسی و شماره صفحات موردنظر برای حذف را مشخص کنید.","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"5","SC-UTIL-005","جستجوی هم‌زمان در PDFها جستجوی متن قابل استخراج از چند PDF؛ صفحات اسکن‌شده نیاز به OCR دارند.","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"6","SC-UTIL-006","تبدیل CSV و Excel تبدیل CSV به XLSX واقعی یا XLSX به CSV؛ داده‌ها در مرورگر پردازش می‌شوند.","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"7","SC-UTIL-007","مقایسه تصویری دو PDF مقایسه ظاهری صفحه‌های دو سند و دریافت تصویر تفاوت‌ها.","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"8","SC-UTIL-008","تبدیل PDF به سیاه‌وسفید تبدیل صفحات به خاکستری یا سیاه‌وسفید برای چاپ؛ متن خروجی تصویری است.","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"9","SC-UTIL-009","تشخیص صفحات تکراری PDF تشخیص شباهت تصویری صفحات؛ حذف فقط پس از بررسی و انتخاب دستی.","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"10","SC-UTIL-010","ابزار کاهش حجم عکس حجم هدف، درصد فشرده‌سازی، پیش‌نمایش و خروجی هوشمند","UTILITY_ENGINE","engine_tested_qa_only","false","false",image_media
+"11","SC-UTIL-011","ترکیب فایل‌ها چند تصویر به PDF و چند فایل متنی به خروجی واحد","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"12","SC-UTIL-012","تغییر سایز و ابعاد مدارک پریست‌های پرسنلی، ابعاد سفارشی و حجم هدف","UTILITY_ENGINE","engine_tested_qa_only","false","false",image_media
+"13","SC-UTIL-013","عکس پرسنلی حرفه‌ای حذف هوشمند پس‌زمینه، کادر استاندارد، اصلاح نور و حجم دقیق","UTILITY_ENGINE","pending","false","false",image_media
+"14","SC-UTIL-014","چیدمان و چاپ مدارک A4 کارت ملی، کارت بانکی، شناسنامه و عکس را روی A4 بچین و چاپ کن","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"15","SC-UTIL-015","ساخت فایل ZIP چند فایل یا یک پوشه را یکجا ZIP کن و فوری دانلود بگیر","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"16","SC-UTIL-016","فشرده‌ساز فایل GZIP ساخت GZIP محلی برای فایل‌های عمومی و متنی","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"17","SC-UTIL-017","مقایسه حرفه‌ای دو متن نمایش کلمات اضافه، حذف‌شده و تفاوت سطرها","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"18","SC-UTIL-018","تولید بارکد قابل چاپ Code 39 و EAN-13 با خروجی SVG و PNG؛ Code 128","UTILITY_ENGINE","engine_tested_qa_only","false","false",image_media
+"19","SC-UTIL-019","استخراج پالت رنگ از عکس ۶ رنگ اصلی با کد HEX و RGB","UTILITY_ENGINE","engine_tested_qa_only","false","false",image_media
+"20","SC-UTIL-020","اطلاعات پنهان عکس مشاهده EXIF و حذف متادیتا با خروجی تازه","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"21","SC-UTIL-021","کنترل هوشمند کیفیت عکس مدارک بررسی فنی نور، وضوح و ابعاد (بدون ادعای پذیرش قطعی سامانه)","UTILITY_ENGINE","engine_tested_qa_only","false","false",image_media
+"22","SC-UTIL-022","صاف‌کردن پرسپکتیو سند چهار گوشه سند را روی پیش‌نمایش جابه‌جا کنید و خروجی صاف PNG بگیرید.","UTILITY_ENGINE","engine_tested_qa_only","false","false",image_media
+"23","SC-UTIL-023","پاک‌سازی اطلاعات جدولی حذف ردیف‌های تکراری یا خالی و مرتب‌سازی داده‌های CSV.","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"24","SC-UTIL-024","تغییر نام گروهی فایل‌ها نام‌گذاری با پیشوند، پسوند و شماره خودکار؛ خروجی ZIP.","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"25","SC-UTIL-025","خواندن QR و بارکد از تصویر تشخیص محتوا از عکس با BarcodeDetector مرورگر، بدون بازکردن لینک.","UTILITY_ENGINE","engine_tested_qa_only","false","false",image_media
+"26","SC-UTIL-026","شناسایی فایل‌های تکراری بررسی SHA-256 فایل‌ها بدون حذف خودکار.","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"27","SC-UTIL-027","کیفیت و اندازه واقعی چاپ عکس محاسبه اندازه پیشنهادی چاپ در ۱۵۰، ۲۰۰ و ۳۰۰ PPI.","UTILITY_ENGINE","engine_tested_qa_only","false","false",image_media
+"28","SC-UTIL-028","تاریخ‌یار تبدیل شمسی و میلادی و فاصله دو تاریخ","UTILITY_ENGINE","engine_tested_qa_only","false","false",calculators_productivity
+"29","SC-UTIL-029","سازنده فرم سریع فرم کاملاً سفارشی، قالب ذخیره‌شونده و چاپ A4","UTILITY_ENGINE","pending","false","false",calculators_productivity
+"30","SC-UTIL-030","شمارشگر متن کلمات، کاراکترها، جملات، پاراگراف‌ها و زمان مطالعه","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"31","SC-UTIL-031","کیوآر کد ساز لینک، متن، تلفن، واتساپ، وای‌فای، ایمیل و vCard","UTILITY_ENGINE","engine_tested_qa_only","false","false",image_media
+"32","SC-UTIL-032","محاسبه سن دقیق سن دقیق شمسی یا میلادی، روزهای زندگی و تولد بعدی","UTILITY_ENGINE","engine_tested_qa_only","false","false",calculators_productivity
+"33","SC-UTIL-033","آی‌پی من چیست؟ نمایش نشانی اتصالی که وب‌سرور برای شما مشاهده می‌کند","UTILITY_ENGINE","pending","false","false",calculators_productivity
+"34","SC-UTIL-034","تولید رمز عبور امن رمز تصادفی رمزنگاری‌شده با طول و کاراکترهای دلخواه","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"35","SC-UTIL-035","ساخت لینک UTM کمپین ساخت لینک قابل پیگیری با حفظ Query و Fragment","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"36","SC-UTIL-036","ساخت لینک تلگرام و QR لینک کامل قابل اشتراک‌گذاری از نام کاربری، شماره یا دعوت","UTILITY_ENGINE","engine_tested_qa_only","false","false",image_media
+"37","SC-UTIL-037","ساخت لینک واتس‌اپ و QR لینک گفت‌وگو با شماره مقصد و پیام آماده قابل اشتراک","UTILITY_ENGINE","engine_tested_qa_only","false","false",image_media
+"38","SC-UTIL-038","ساخت کارت تماس دیجیتال فایل vCard قابل ذخیره در مخاطبین گوشی","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"39","SC-UTIL-039","قرعه‌کشی و انتخاب تصادفی انتخاب یک یا چند برنده از فهرست","UTILITY_ENGINE","engine_tested_qa_only","false","false",calculators_productivity
+"40","SC-UTIL-040","بررسی قدرت رمز عبور تحلیل محلی امنیت نسبی رمز بدون ارسال یا ذخیره","UTILITY_ENGINE","pending","false","false",text_data_dev
+"41","SC-UTIL-041","تولید شناسه و کد یکتا UUID، کد عددی و رشته تصادفی امن","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"42","SC-UTIL-042","سازنده برچسب پستی چاپ برچسب A4 با مشخصات فرستنده، گیرنده و کدپستی.","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"43","SC-UTIL-043","رسید تحویل و دریافت مدارک رسید حرفه‌ای چاپی برای تحویل مدارک مشتری.","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"44","SC-UTIL-044","برگه برچسب قیمت کالا چیدمان A4 با نام کالا، کد و قیمت؛ چاپ یا ذخیره PDF از مرورگر.","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"45","SC-UTIL-045","سربرگ اداری حرفه‌ای سربرگ A4 با نام مجموعه، آدرس، تماس و متن نامه.","UTILITY_ENGINE","engine_tested_qa_only","false","false",calculators_productivity
+"46","SC-UTIL-046","چک‌لیست مدارک مشتری ساخت چک‌لیست آماده چاپ با نام مشتری و مدارک لازم.","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"47","SC-UTIL-047","رسید دریافت و پرداخت وجه رسید چاپی مبلغ با توضیحات، واحد دقیق و حروف فارسی.","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"48","SC-UTIL-048","استخراج اطلاعات تماس از متن استخراج شماره تماس، ایمیل و نشانی وب از متن؛ قابل کپی و دانلود.","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"49","SC-UTIL-049","محاسبه وزن حجمی بسته پستی مقایسه وزن واقعی و حجمی با ضریب قابل تنظیم شرکت حمل.","UTILITY_ENGINE","engine_tested_qa_only","false","false",calculators_productivity
+"50","SC-UTIL-050","حقوق خالص و ناخالص ۱۴۰۵ بیمه، مالیات پلکانی، مزایا و تبدیل خالص↔ناخالص","SERVICE_ENGINE_OR_SHARED_PROFILE","pending","false","false",calculators_productivity
+"51","SC-UTIL-051","محاسبه‌گر دیه ۱۴۰۵ دیه کامل، جراحات سر و صورت، درصد و شکستگی استخوان","SERVICE_ENGINE_OR_SHARED_PROFILE","pending","false","false",calculators_productivity
+"52","SC-UTIL-052","محاسبه‌گر وام و اقساط قسط، سود، بازپرداخت و جدول استهلاک ماه‌به‌ماه","UTILITY_ENGINE","engine_tested_qa_only","false","false",calculators_productivity
+"53","SC-UTIL-053","محاسبه کمیسیون ملک سهم هر طرف، مالیات ارزش افزوده و مبلغ نهایی معامله","SERVICE_ENGINE_OR_SHARED_PROFILE","pending","false","false",calculators_productivity
+"54","SC-UTIL-054","تبدیل و محاسبه رهن و اجاره تبدیل رهن کامل یا قرارداد فعلی با ضریب انتخابی","UTILITY_ENGINE","engine_tested_qa_only","false","false",calculators_productivity
+"55","SC-UTIL-055","تبدیل دقیق ریال و تومان تبدیل دوطرفه با عدد به حروف و کپی مستقل هر خروجی","UTILITY_ENGINE","engine_tested_qa_only","false","false",calculators_productivity
+"56","SC-UTIL-056","تقسیم مبلغ بین چند نفر تقسیم مساوی یا وزنی با جمع دقیق سهم‌ها","UTILITY_ENGINE","engine_tested_qa_only","false","false",calculators_productivity
+"57","SC-UTIL-057","محاسبه کمیسیون و پورسانت کمیسیون درصدی، پاداش و کسورات","UTILITY_ENGINE","engine_tested_qa_only","false","false",calculators_productivity
+"58","SC-UTIL-058","حقوق ساعتی و اضافه‌کاری محاسبه ساعات عادی و اضافه‌کاری","UTILITY_ENGINE","engine_tested_qa_only","false","false",calculators_productivity
+"59","SC-UTIL-059","جریمه تأخیر قراردادی محاسبه سناریوی جریمه بر اساس نرخ و روز","UTILITY_ENGINE","engine_tested_qa_only","false","false",calculators_productivity
+"60","SC-UTIL-060","حاشیه سود و قیمت فروش سود، درصد افزایش قیمت و حاشیه سود واقعی","UTILITY_ENGINE","engine_tested_qa_only","false","false",calculators_productivity
+"61","SC-UTIL-061","محاسبه قیمت خدمات و سفارش‌ها محاسبه هزینه خدمات، سربار، تخفیف، سود و قیمت نهایی.","UTILITY_ENGINE","engine_tested_qa_only","false","false",calculators_productivity
+"62","SC-UTIL-062","بازگشت سرمایه ROI ROI، سود خالص و دوره بازگشت با فرض جریان نقدی ثابت.","UTILITY_ENGINE","engine_tested_qa_only","false","false",calculators_productivity
+"63","SC-UTIL-063","استهلاک تجهیزات برنامه استهلاک خط مستقیم با ارزش اسقاط و عمر مفید قابل تنظیم.","UTILITY_ENGINE","engine_tested_qa_only","false","false",calculators_productivity
+"64","SC-UTIL-064","پیش‌بینی جریان نقدی ورود جریانات ماهانه به‌صورت درآمد و هزینه برای هر ماه؛ گزارش کسری.","UTILITY_ENGINE","engine_tested_qa_only","false","false",calculators_productivity
+"65","SC-UTIL-065","تطبیق پرداخت‌ها و صورت‌حساب مقایسه فهرست دو منبع براساس شناسه و مبلغ؛ خروجی مغایرت‌ها.","UTILITY_ENGINE","engine_tested_qa_only","false","false",calculators_productivity
+"66","SC-UTIL-066","X تبدیل Excel به PDF فایل XLSX، انتخاب شیت، صفحه‌بندی و خروجی PDF","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"67","SC-UTIL-067","P تبدیل پاورپوینت به PDF PPTX به PDF با حفظ متن، تصاویر و ترتیب اسلایدها","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"68","SC-UTIL-068","W تبدیل Word به PDF DOCX به PDF خوانا با متن، جدول و تصاویر","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"69","SC-UTIL-069","تبدیل TXT به PDF فایل متنی فارسی/انگلیسی به PDF با فونت و صفحه‌بندی مناسب","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"70","SC-UTIL-070","تبدیل متن به PDF متن دلخواه، عنوان، اندازه نوشته، حاشیه و PDF آماده چاپ","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"71","SC-UTIL-071","تبدیل عکس به PDF چند عکس، مرتب‌سازی، A4/اندازه خودکار و PDF یکپارچه","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"72","SC-UTIL-072","ترکیب فایل‌های PDF چند PDF را با ترتیب دلخواه در یک فایل یکپارچه ادغام کن.","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"73","SC-UTIL-073","حذف صفحات PDF صفحه‌های اضافی را با شماره یا بازه انتخاب و حذف کن.","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"74","SC-UTIL-074","افزودن واترمارک به PDF متن واترمارک، شفافیت، زاویه و صفحات هدف را تنظیم کن.","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"75","SC-UTIL-075","تغییر سایز صفحات PDF صفحات را به A4، A5، Letter یا اندازه سفارشی تبدیل کن.","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"76","SC-UTIL-076","ترکیب صفحات PDF دو یا چهار صفحه را روی یک صفحه A4 برای چاپ اقتصادی بچین.","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"77","SC-UTIL-077","چرخش صفحات PDF صفحات انتخابی را ۹۰، ۱۸۰ یا ۲۷۰ درجه بچرخان.","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"78","SC-UTIL-078","جابجایی صفحات PDF ترتیب صفحات را با الگوی دلخواه مثل 1,3,2,4 تغییر بده.","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"79","SC-UTIL-079","شماره‌گذاری صفحات PDF شماره صفحه با محل، شروع و اندازه دلخواه اضافه کن.","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"80","SC-UTIL-080","تفکیک صفحات ترکیب‌شده صفحات دوتایی یا چهاربخشی اسکن‌شده را از هم جدا کن.","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"81","SC-UTIL-081","حذف رمز PDF با رمز صحیح، یک نسخه بدون رمز و قابل استفاده بساز.","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"82","SC-UTIL-082","رمزگذاری PDF برای بازکردن فایل PDF رمز تعیین کن و خروجی محافظت‌شده بگیر.","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"83","SC-UTIL-083","تقسیم‌بندی فایل PDF PDF را هر چند صفحه یک‌بار یا با گروه‌های سفارشی تقسیم کن.","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"84","SC-UTIL-084","فشرده‌سازی PDF حجم PDF را با DPI و کیفیت تصویر قابل کنترل کاهش بده.","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"85","SC-UTIL-085","جداسازی صفحات PDF صفحه‌های انتخابی را به PDFهای مستقل داخل ZIP تبدیل کن.","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"86","SC-UTIL-086","تعمیر فایل‌های PDF صفحات قابل بازیابی را بازسازی و PDF سالم جدید ایجاد کن.","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"87","SC-UTIL-087","تبدیل عکس به متن OCR فارسی و انگلیسی برای استخراج متن از عکس","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"88","SC-UTIL-088","تبدیل دست‌نویس به متن تشخیص دست‌نوشته با پیش‌پردازش بهتر","UTILITY_ENGINE","pending","false","false",text_data_dev
+"89","SC-UTIL-089","افزایش کیفیت تصویر بهینه‌سازی روشنایی، رنگ و شارپنس","UTILITY_ENGINE","engine_tested_qa_only","false","false",image_media
+"90","SC-UTIL-090","تغییر فرمت عکس تبدیل عمومی بین JPG، PNG و WebP","UTILITY_ENGINE","engine_tested_qa_only","false","false",image_media
+"91","SC-UTIL-091","برش تصویر کراپ با نسبت‌های آماده و خروجی سریع","UTILITY_ENGINE","engine_tested_qa_only","false","false",image_media
+"92","SC-UTIL-092","ترکیب عکس‌ها با هم چیدمان عمودی، افقی یا شبکه‌ای","UTILITY_ENGINE","engine_tested_qa_only","false","false",image_media
+"93","SC-UTIL-093","حذف پس‌زمینه از عکس ساخت PNG شفاف برای محصول و پرتره","UTILITY_ENGINE","pending","false","false",image_media
+"94","SC-UTIL-094","تبدیل HEIC به JPG مخصوص عکس‌های آیفون و HEIF","UTILITY_ENGINE","pending","false","false",image_media
+"95","SC-UTIL-099","کوتاه‌کننده لینک و مدیریت؛ ساخت لینک کوتاه، QR، آمار کلیک و مدیریت مقصد","UTILITY_ENGINE","pending","false","false",text_data_dev
+"96","SC-OSS-CAND-001","ماشین‌حساب پیشرفته","UTILITY_ENGINE","engine_tested_qa_only","false","false",calculators_productivity
+"97","SC-OSS-CAND-005","آمار و میانگین","UTILITY_ENGINE","engine_tested_qa_only","false","false",calculators_productivity
+"98","SC-OSS-CAND-006","محاسبات درصد","UTILITY_ENGINE","engine_tested_qa_only","false","false",calculators_productivity
+"99","SC-OSS-CAND-009","تبدیل واحدهای اندازه‌گیری","UTILITY_ENGINE","engine_tested_qa_only","false","false",calculators_productivity
+"100","SC-OSS-CAND-010","محاسبات هندسی","UTILITY_ENGINE","engine_tested_qa_only","false","false",calculators_productivity
+"101","SC-OSS-CAND-016","سود ساده و مرکب سپرده","UTILITY_ENGINE","engine_tested_qa_only","false","false",calculators_productivity
+"102","SC-OSS-CAND-017","محاسبه بدهی متناسب با تورم","UTILITY_ENGINE","engine_tested_qa_only","false","false",calculators_productivity
+"103","SC-OSS-CAND-019","محاسبه مالیات و تخفیف","UTILITY_ENGINE","engine_tested_qa_only","false","false",calculators_productivity
+"104","SC-OSS-CAND-021","ثبت و مدیریت هزینه‌ها","UTILITY_ENGINE","pending","false","false",calculators_productivity
+"105","SC-OSS-CAND-022","محاسبه حقوق، بیمه، مالیات و عیدی ۱۴۰۵","SERVICE_ENGINE_OR_SHARED_PROFILE","pending","false","false",calculators_productivity
+"106","SC-OSS-CAND-023","فاکتورساز، پیش‌فاکتور و رسید","UTILITY_ENGINE","pending","false","false",calculators_productivity
+"107","SC-OSS-CAND-024","رزومه‌ساز فارسی و انگلیسی با خروجی Word و PDF","UTILITY_ENGINE","engine_tested_qa_only","false","false",documents_files
+"108","SC-OSS-CAND-025","بررسی شناسه قبض و پرداخت","SERVICE_ENGINE_OR_SHARED_PROFILE","pending","false","false",calculators_productivity
+"109","SC-OSS-CAND-026","نرخ ارز، طلا و رمزارز","SERVICE_ENGINE_OR_SHARED_PROFILE","pending","false","false",calculators_productivity
+"110","SC-OSS-CAND-027","کرونومتر","UTILITY_ENGINE","pending","false","false",calculators_productivity
+"111","SC-OSS-CAND-028","تایمر","UTILITY_ENGINE","pending","false","false",calculators_productivity
+"112","SC-OSS-CAND-029","شمارنده دستی","UTILITY_ENGINE","pending","false","false",calculators_productivity
+"113","SC-OSS-CAND-030","ساعت جهانی","UTILITY_ENGINE","engine_tested_qa_only","false","false",calculators_productivity
+"114","SC-OSS-CAND-031","تقویم شمسی و مناسبت‌ها","UTILITY_ENGINE","pending","false","false",calculators_productivity
+"115","SC-OSS-CAND-032","تبدیل تاریخ شمسی، میلادی و قمری","UTILITY_ENGINE","engine_tested_qa_only","false","false",calculators_productivity
+"116","SC-OSS-CAND-034","تبدیل زمان Unix Epoch","UTILITY_ENGINE","engine_tested_qa_only","false","false",calculators_productivity
+"117","SC-OSS-CAND-038","یادداشت و چک‌لیست","UTILITY_ENGINE","pending","false","false",calculators_productivity
+"118","SC-OSS-CAND-039","اولویت‌بندی آیزنهاور","UTILITY_ENGINE","pending","false","false",calculators_productivity
+"119","SC-OSS-CAND-040","ماتریس تصمیم‌گیری وزنی","UTILITY_ENGINE","engine_tested_qa_only","false","false",calculators_productivity
+"120","SC-OSS-CAND-041","بوم مدل کسب‌وکار","UTILITY_ENGINE","pending","false","false",calculators_productivity
+"121","SC-OSS-CAND-043","آزمون سرعت تایپ","UTILITY_ENGINE","pending","false","false",calculators_productivity
+"122","SC-OSS-CAND-044","تولید استناد علمی APA، MLA و Chicago","UTILITY_ENGINE","pending","false","false",text_data_dev
+"123","SC-OSS-CAND-045","محاسبات نمرات IELTS و TOEFL","UTILITY_ENGINE","pending","false","false",calculators_productivity
+"124","SC-OSS-CAND-046","پردازش و مرتب‌سازی متن","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"125","SC-OSS-CAND-048","حذف فاصله‌های اضافی","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"126","SC-OSS-CAND-049","تبدیل متن چندخطی به تک‌خطی","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"127","SC-OSS-CAND-050","تولید متن نمونه فارسی و لاتین","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"128","SC-OSS-CAND-051","تبدیل Markdown به HTML","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"129","SC-OSS-CAND-053","تولید Slug","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"130","SC-OSS-CAND-056","تبدیل ارقام فارسی، عربی و انگلیسی","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"131","SC-OSS-CAND-057","تبدیل عدد به حروف و برعکس","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"132","SC-OSS-CAND-058","اصلاح خرابی نویسه‌های فارسی","UTILITY_ENGINE","pending","false","false",text_data_dev
+"133","SC-OSS-CAND-059","اصلاح متن تایپ‌شده با زبان اشتباه کیبورد","UTILITY_ENGINE","pending","false","false",text_data_dev
+"134","SC-OSS-CAND-060","زیباسازی نوشتار","UTILITY_ENGINE","pending","false","false",text_data_dev
+"135","SC-OSS-CAND-061","انتخاب و کپی ایموجی","UTILITY_ENGINE","pending","false","false",text_data_dev
+"136","SC-OSS-CAND-063","تولید ابر واژگان","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"137","SC-OSS-CAND-064","مترجم ۱۳ زبان","UTILITY_ENGINE","pending","false","false",text_data_dev
+"138","SC-OSS-CAND-065","مجموعه پردازش و ویرایش تصاویر","UTILITY_ENGINE","pending","false","false",image_media
+"139","SC-OSS-CAND-066","مجموعه پردازش PDF و اسکن اسناد","UTILITY_ENGINE","pending","false","false",documents_files
+"140","SC-OSS-CAND-068","افزودن واترمارک به تصویر","UTILITY_ENGINE","engine_tested_qa_only","false","false",image_media
+"141","SC-OSS-CAND-069","تبدیل تصویر به Base64","UTILITY_ENGINE","engine_tested_qa_only","false","false",image_media
+"142","SC-OSS-CAND-071","ساخت آیکون وب‌سایت و PWA","UTILITY_ENGINE","engine_tested_qa_only","false","false",image_media
+"143","SC-OSS-CAND-072","استخراج و ویرایش پالت رنگ","UTILITY_ENGINE","engine_tested_qa_only","false","false",image_media
+"144","SC-OSS-CAND-074","تقسیم، ترکیب و محافظت از فایل","UTILITY_ENGINE","pending","false","false",documents_files
+"145","SC-UTIL-101","تبدیل CSV و JSON","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"146","SC-OSS-CAND-076","تبدیل گفتار به متن با Whisper","UTILITY_ENGINE","pending","false","false",image_media
+"147","SC-OSS-CAND-077","تبدیل متن به گفتار فارسی با Piper","UTILITY_ENGINE","pending","false","false",image_media
+"148","SC-OSS-CAND-078","تولید فرکانس و سانسور صوت","UTILITY_ENGINE","engine_tested_qa_only","false","false",image_media
+"149","SC-UTIL-102","قالب‌بندی JSON","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"150","SC-UTIL-103","قالب‌بندی XML","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"151","SC-UTIL-104","تبدیل نویسه‌های HTML","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"152","SC-OSS-CAND-082","آزمون عبارات Regex","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"153","SC-OSS-CAND-083","تحلیل دستورات Cron","UTILITY_ENGINE","pending","false","false",text_data_dev
+"154","SC-UTIL-105","تجزیه ساختار URL","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"155","SC-OSS-CAND-087","کدگذاری متن، Hex، Binary و URL","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"156","SC-OSS-CAND-088","ساخت نمودار از CSV و JSON","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"157","SC-OSS-CAND-089","تولید JSON آزمایشی","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"158","SC-OSS-CAND-090","تولید داده‌های ساختگی برای تست","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"159","SC-OSS-CAND-092","تولید متاتگ‌های SEO","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"160","SC-OSS-CAND-094","محاسبات شبکه و Subnet","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"161","SC-OSS-CAND-095","تولید IP تصادفی","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"162","SC-OSS-CAND-096","نمایش مشخصات دستگاه","UTILITY_ENGINE","pending","false","false",text_data_dev
+"163","SC-OSS-CAND-097","تحلیل User Agent","UTILITY_ENGINE","pending","false","false",text_data_dev
+"164","SC-UTIL-106","محاسبه Hash","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"165","SC-OSS-CAND-102","رمزنگاری AES-256-GCM","UTILITY_ENGINE","pending","false","false",text_data_dev
+"166","SC-OSS-CAND-103","تحلیل توکن JWT","UTILITY_ENGINE","pending","false","false",text_data_dev
+"167","SC-OSS-CAND-104","تولید کلیدهای RSA و ECC","UTILITY_ENGINE","pending","false","false",text_data_dev
+"168","SC-OSS-CAND-106","تولید شناسه UUID و ULID","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"169","SC-OSS-CAND-107","تبدیل فرمت رنگ","UTILITY_ENGINE","engine_tested_qa_only","false","false",image_media
+"170","SC-OSS-CAND-108","بررسی کنتراست و دسترس‌پذیری","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"171","SC-OSS-CAND-109","شبیه‌سازی کوررنگی","UTILITY_ENGINE","pending","false","false",image_media
+"172","SC-OSS-CAND-110","تولید گرادیان CSS","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"173","SC-OSS-CAND-111","تولید سایه CSS","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"174","SC-OSS-CAND-112","تولید گوشه‌های گرد CSS","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"175","SC-OSS-CAND-113","محاسبه نسبت ابعاد","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"176","SC-OSS-CAND-114","تبدیل PX و REM","UTILITY_ENGINE","engine_tested_qa_only","false","false",text_data_dev
+"177","SC-OSS-CAND-115","پیش‌نمایش SVG","UTILITY_ENGINE","engine_tested_qa_only","false","false",image_media
+"178","SC-OSS-CAND-116","طراحی بصری Grid و Flexbox","UTILITY_ENGINE","pending","false","false",text_data_dev
+"179","SC-OSS-CAND-117","تولید تصویر جایگزین","UTILITY_ENGINE","engine_tested_qa_only","false","false",image_media
+"180","SC-OSS-CAND-118","تولید آواتار SVG","UTILITY_ENGINE","engine_tested_qa_only","false","false",image_media
+"181","SC-OSS-CAND-119","تولید رنگ تصادفی","UTILITY_ENGINE","engine_tested_qa_only","false","false",image_media
+"182","SC-OSS-CAND-120","شماره‌های ضروری کشور","SERVICE_ENGINE_OR_SHARED_PROFILE","pending","false","false",calculators_productivity
+"183","SC-OSS-CAND-121","پیش‌شماره تلفن شهرها","SERVICE_ENGINE_OR_SHARED_PROFILE","pending","false","false",calculators_productivity
+"184","SC-OSS-CAND-122","جدول جرایم رانندگی","SERVICE_ENGINE_OR_SHARED_PROFILE","pending","false","false",calculators_productivity
+"185","SC-OSS-CAND-123","نقشه و مسیریابی متروی چهار کلان‌شهر","SERVICE_ENGINE_OR_SHARED_PROFILE","pending","false","false",calculators_productivity
+"186","SC-OSS-CAND-124","اعتبارسنجی کد ملی، شبا و شماره کارت","UTILITY_ENGINE","pending","false","false",calculators_productivity
+"187","SC-OSS-CAND-125","شناسایی اطلاعات پلاک خودرو و موتورسیکلت","UTILITY_ENGINE","pending","false","false",calculators_productivity
+"188","SC-OSS-CAND-126","شناسایی اپراتور شماره موبایل","SERVICE_ENGINE_OR_SHARED_PROFILE","pending","false","false",calculators_productivity
+"189","SC-OSS-CAND-127","هواشناسی شهرهای ایران","SERVICE_ENGINE_OR_SHARED_PROFILE","pending","false","false",calculators_productivity
+"190","SC-OSS-CAND-129","رهگیری مرسولات پستی","SERVICE_ENGINE_OR_SHARED_PROFILE","pending","false","false",calculators_productivity
+"191","SC-OSS-CAND-130","مجموعه اشعار فارسی","UTILITY_ENGINE","pending","false","false",calculators_productivity
+"192","SC-OSS-CAND-131","خوانشگر و جست‌وجوی قانون اساسی","UTILITY_ENGINE","pending","false","false",calculators_productivity
+"193","SC-OSS-CAND-132","فرهنگ واژگان فارسی","UTILITY_ENGINE","pending","false","false",calculators_productivity
+"194","SC-OSS-CAND-137","بانک اطلاعات فیلم","UTILITY_ENGINE","pending","false","false",calculators_productivity
+"195","SC-WEB-001","مرکز دریافت و ضبط رسانه: دوربین، میکروفون و ضبط صفحه","UTILITY_ENGINE","pending","false","false",image_media
+"196","SC-WEB-002","ویرایشگر اسناد و متن غنی تحت وب (جایگزین سبک Word برای نگارش)","UTILITY_ENGINE","pending","false","false",text_data_dev
+"197","SC-WEB-003","ویرایشگر سبک متن و کد (Notepad و Code Editor)","UTILITY_ENGINE","pending","false","false",text_data_dev
+"198","SC-WEB-004","جدول‌ساز و ویرایشگر داده‌های جدولی تحت وب","UTILITY_ENGINE","pending","false","false",text_data_dev
+"199","SC-WEB-005","سازنده ارائه و اسلاید پاورپوینت تحت وب (ایجاد PPTX)","UTILITY_ENGINE","pending","false","false",documents_files
+"200","SC-WEB-006","ثبت امضای ترسیمی در فرم و اسناد","UTILITY_ENGINE","pending","false","false",calculators_productivity
+"201","SC-WEB-007","دیاگرام‌ساز و فلوچارت تحت وب","UTILITY_ENGINE","pending","false","false",text_data_dev
+"202","SC-WEB-008","پرکردن فرم PDF","UTILITY_ENGINE","pending","false","false",documents_files
+"203","SC-WEB-009","تولید گروهی نامه و قرارداد","UTILITY_ENGINE","pending","false","false",documents_files
+"204","SC-WEB-010","حذف دائمی اطلاعات محرمانه PDF","UTILITY_ENGINE","pending","false","false",documents_files
+"205","SC-WEB-011","آرشیو هوشمند و جستجوی مدارک مشتری","UTILITY_ENGINE","pending","false","false",documents_files
+"206","SC-WEB-012","اعتبارسنجی امضای دیجیتال PDF","UTILITY_ENGINE","pending","false","false",documents_files
+"207","SC-WEB-013","ارسال فایل از موبایل به سفارش با QR","UTILITY_ENGINE","pending","false","false",documents_files
+"208","SC-WEB-014","چاپ گروهی مدارک و مدیریت صف چاپ","UTILITY_ENGINE","pending","false","false",documents_files
+"209","SC-WEB-015","ساخت کارت ویزیت و تراکت","UTILITY_ENGINE","pending","false","false",documents_files
+"210","SC-WEB-016","استودیوی پردازش صوت و ویدئو","UTILITY_ENGINE","pending","false","false",image_media
+"211","SC-WEB-017","کارخانه هوشمند مدارک و پردازش زنجیره‌ای سفارش","UTILITY_ENGINE","pending","false","false",documents_files
