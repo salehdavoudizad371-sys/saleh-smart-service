@@ -1,212 +1,212 @@
 requirement_id,title,qa_implementation,production_integrated,windows_verified
-"SC-UTIL-001","W تبدیل PDF به Word متن قابل ویرایش، تشخیص صفحات اسکن‌شده و خروجی DOCX استاندارد","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-002","X تبدیل PDF به Excel استخراج جدول‌ها و داده‌ها، هر صفحه در شیت جدا و خروجی XLSX","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-003","تبدیل PDF به عکس JPG، PNG و WebP با کیفیت و DPI دلخواه؛ دانلود تکی یا ZIP","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-004","شناسایی صفحات سفید PDF صفحات احتمالاً سفید را بررسی و شماره صفحات موردنظر برای حذف را مشخص کنید.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-005","جستجوی هم‌زمان در PDFها جستجوی متن قابل استخراج از چند PDF؛ صفحات اسکن‌شده نیاز به OCR دارند.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-006","تبدیل CSV و Excel تبدیل CSV به XLSX واقعی یا XLSX به CSV؛ داده‌ها در مرورگر پردازش می‌شوند.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-007","مقایسه تصویری دو PDF مقایسه ظاهری صفحه‌های دو سند و دریافت تصویر تفاوت‌ها.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-008","تبدیل PDF به سیاه‌وسفید تبدیل صفحات به خاکستری یا سیاه‌وسفید برای چاپ؛ متن خروجی تصویری است.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-009","تشخیص صفحات تکراری PDF تشخیص شباهت تصویری صفحات؛ حذف فقط پس از بررسی و انتخاب دستی.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-010","ابزار کاهش حجم عکس حجم هدف، درصد فشرده‌سازی، پیش‌نمایش و خروجی هوشمند","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-011","ترکیب فایل‌ها چند تصویر به PDF و چند فایل متنی به خروجی واحد","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-012","تغییر سایز و ابعاد مدارک پریست‌های پرسنلی، ابعاد سفارشی و حجم هدف","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-013","عکس پرسنلی حرفه‌ای حذف هوشمند پس‌زمینه، کادر استاندارد، اصلاح نور و حجم دقیق","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-014","چیدمان و چاپ مدارک A4 کارت ملی، کارت بانکی، شناسنامه و عکس را روی A4 بچین و چاپ کن","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-015","ساخت فایل ZIP چند فایل یا یک پوشه را یکجا ZIP کن و فوری دانلود بگیر","PARTIAL_QA","false","false"
-"SC-UTIL-016","فشرده‌ساز فایل GZIP ساخت GZIP محلی برای فایل‌های عمومی و متنی","IMPLEMENTED_QA","false","false"
-"SC-UTIL-017","مقایسه حرفه‌ای دو متن نمایش کلمات اضافه، حذف‌شده و تفاوت سطرها","PARTIAL_QA","false","false"
-"SC-UTIL-018","تولید بارکد قابل چاپ Code 39 و EAN-13 با خروجی SVG و PNG؛ Code 128","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-019","استخراج پالت رنگ از عکس ۶ رنگ اصلی با کد HEX و RGB","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-020","اطلاعات پنهان عکس مشاهده EXIF و حذف متادیتا با خروجی تازه","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-021","کنترل هوشمند کیفیت عکس مدارک بررسی فنی نور، وضوح و ابعاد (بدون ادعای پذیرش قطعی سامانه)","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-022","صاف‌کردن پرسپکتیو سند چهار گوشه سند را روی پیش‌نمایش جابه‌جا کنید و خروجی صاف PNG بگیرید.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-023","پاک‌سازی اطلاعات جدولی حذف ردیف‌های تکراری یا خالی و مرتب‌سازی داده‌های CSV.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-024","تغییر نام گروهی فایل‌ها نام‌گذاری با پیشوند، پسوند و شماره خودکار؛ خروجی ZIP.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-025","خواندن QR و بارکد از تصویر تشخیص محتوا از عکس با BarcodeDetector مرورگر، بدون بازکردن لینک.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-026","شناسایی فایل‌های تکراری بررسی SHA-256 فایل‌ها بدون حذف خودکار.","IMPLEMENTED_QA","false","false"
-"SC-UTIL-027","کیفیت و اندازه واقعی چاپ عکس محاسبه اندازه پیشنهادی چاپ در ۱۵۰، ۲۰۰ و ۳۰۰ PPI.","IMPLEMENTED_QA","false","false"
-"SC-UTIL-028","تاریخ‌یار تبدیل شمسی و میلادی و فاصله دو تاریخ","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-029","سازنده فرم سریع فرم کاملاً سفارشی، قالب ذخیره‌شونده و چاپ A4","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-030","شمارشگر متن کلمات، کاراکترها، جملات، پاراگراف‌ها و زمان مطالعه","IMPLEMENTED_QA","false","false"
-"SC-UTIL-031","کیوآر کد ساز لینک، متن، تلفن، واتساپ، وای‌فای، ایمیل و vCard","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-032","محاسبه سن دقیق سن دقیق شمسی یا میلادی، روزهای زندگی و تولد بعدی","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-033","آی‌پی من چیست؟ نمایش نشانی اتصالی که وب‌سرور برای شما مشاهده می‌کند","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-034","تولید رمز عبور امن رمز تصادفی رمزنگاری‌شده با طول و کاراکترهای دلخواه","PARTIAL_QA","false","false"
-"SC-UTIL-035","ساخت لینک UTM کمپین ساخت لینک قابل پیگیری با حفظ Query و Fragment","IMPLEMENTED_QA","false","false"
-"SC-UTIL-036","ساخت لینک تلگرام و QR لینک کامل قابل اشتراک‌گذاری از نام کاربری، شماره یا دعوت","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-037","ساخت لینک واتس‌اپ و QR لینک گفت‌وگو با شماره مقصد و پیام آماده قابل اشتراک","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-038","ساخت کارت تماس دیجیتال فایل vCard قابل ذخیره در مخاطبین گوشی","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-039","قرعه‌کشی و انتخاب تصادفی انتخاب یک یا چند برنده از فهرست","IMPLEMENTED_QA","false","false"
-"SC-UTIL-040","بررسی قدرت رمز عبور تحلیل محلی امنیت نسبی رمز بدون ارسال یا ذخیره","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-041","تولید شناسه و کد یکتا UUID، کد عددی و رشته تصادفی امن","IMPLEMENTED_QA","false","false"
-"SC-UTIL-042","سازنده برچسب پستی چاپ برچسب A4 با مشخصات فرستنده، گیرنده و کدپستی.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-043","رسید تحویل و دریافت مدارک رسید حرفه‌ای چاپی برای تحویل مدارک مشتری.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-044","برگه برچسب قیمت کالا چیدمان A4 با نام کالا، کد و قیمت؛ چاپ یا ذخیره PDF از مرورگر.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-045","سربرگ اداری حرفه‌ای سربرگ A4 با نام مجموعه، آدرس، تماس و متن نامه.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-046","چک‌لیست مدارک مشتری ساخت چک‌لیست آماده چاپ با نام مشتری و مدارک لازم.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-047","رسید دریافت و پرداخت وجه رسید چاپی مبلغ با توضیحات، واحد دقیق و حروف فارسی.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-048","استخراج اطلاعات تماس از متن استخراج شماره تماس، ایمیل و نشانی وب از متن؛ قابل کپی و دانلود.","PARTIAL_QA","false","false"
-"SC-UTIL-049","محاسبه وزن حجمی بسته پستی مقایسه وزن واقعی و حجمی با ضریب قابل تنظیم شرکت حمل.","IMPLEMENTED_QA","false","false"
-"SC-UTIL-050","حقوق خالص و ناخالص ۱۴۰۵ بیمه، مالیات پلکانی، مزایا و تبدیل خالص↔ناخالص","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-051","محاسبه‌گر دیه ۱۴۰۵ دیه کامل، جراحات سر و صورت، درصد و شکستگی استخوان","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-052","محاسبه‌گر وام و اقساط قسط، سود، بازپرداخت و جدول استهلاک ماه‌به‌ماه","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-053","محاسبه کمیسیون ملک سهم هر طرف، مالیات ارزش افزوده و مبلغ نهایی معامله","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-054","تبدیل و محاسبه رهن و اجاره تبدیل رهن کامل یا قرارداد فعلی با ضریب انتخابی","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-055","تبدیل دقیق ریال و تومان تبدیل دوطرفه با عدد به حروف و کپی مستقل هر خروجی","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-056","تقسیم مبلغ بین چند نفر تقسیم مساوی یا وزنی با جمع دقیق سهم‌ها","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-057","محاسبه کمیسیون و پورسانت کمیسیون درصدی، پاداش و کسورات","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-058","حقوق ساعتی و اضافه‌کاری محاسبه ساعات عادی و اضافه‌کاری","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-059","جریمه تأخیر قراردادی محاسبه سناریوی جریمه بر اساس نرخ و روز","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-060","حاشیه سود و قیمت فروش سود، درصد افزایش قیمت و حاشیه سود واقعی","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-061","محاسبه قیمت خدمات و سفارش‌ها محاسبه هزینه خدمات، سربار، تخفیف، سود و قیمت نهایی.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-062","بازگشت سرمایه ROI ROI، سود خالص و دوره بازگشت با فرض جریان نقدی ثابت.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-063","استهلاک تجهیزات برنامه استهلاک خط مستقیم با ارزش اسقاط و عمر مفید قابل تنظیم.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-064","پیش‌بینی جریان نقدی ورود جریانات ماهانه به‌صورت درآمد و هزینه برای هر ماه؛ گزارش کسری.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-065","تطبیق پرداخت‌ها و صورت‌حساب مقایسه فهرست دو منبع براساس شناسه و مبلغ؛ خروجی مغایرت‌ها.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-066","X تبدیل Excel به PDF فایل XLSX، انتخاب شیت، صفحه‌بندی و خروجی PDF","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-067","P تبدیل پاورپوینت به PDF PPTX به PDF با حفظ متن، تصاویر و ترتیب اسلایدها","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-068","W تبدیل Word به PDF DOCX به PDF خوانا با متن، جدول و تصاویر","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-069","تبدیل TXT به PDF فایل متنی فارسی/انگلیسی به PDF با فونت و صفحه‌بندی مناسب","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-070","تبدیل متن به PDF متن دلخواه، عنوان، اندازه نوشته، حاشیه و PDF آماده چاپ","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-071","تبدیل عکس به PDF چند عکس، مرتب‌سازی، A4/اندازه خودکار و PDF یکپارچه","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-072","ترکیب فایل‌های PDF چند PDF را با ترتیب دلخواه در یک فایل یکپارچه ادغام کن.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-073","حذف صفحات PDF صفحه‌های اضافی را با شماره یا بازه انتخاب و حذف کن.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-074","افزودن واترمارک به PDF متن واترمارک، شفافیت، زاویه و صفحات هدف را تنظیم کن.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-075","تغییر سایز صفحات PDF صفحات را به A4، A5، Letter یا اندازه سفارشی تبدیل کن.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-076","ترکیب صفحات PDF دو یا چهار صفحه را روی یک صفحه A4 برای چاپ اقتصادی بچین.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-077","چرخش صفحات PDF صفحات انتخابی را ۹۰، ۱۸۰ یا ۲۷۰ درجه بچرخان.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-078","جابجایی صفحات PDF ترتیب صفحات را با الگوی دلخواه مثل 1,3,2,4 تغییر بده.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-079","شماره‌گذاری صفحات PDF شماره صفحه با محل، شروع و اندازه دلخواه اضافه کن.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-080","تفکیک صفحات ترکیب‌شده صفحات دوتایی یا چهاربخشی اسکن‌شده را از هم جدا کن.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-081","حذف رمز PDF با رمز صحیح، یک نسخه بدون رمز و قابل استفاده بساز.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-082","رمزگذاری PDF برای بازکردن فایل PDF رمز تعیین کن و خروجی محافظت‌شده بگیر.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-083","تقسیم‌بندی فایل PDF PDF را هر چند صفحه یک‌بار یا با گروه‌های سفارشی تقسیم کن.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-084","فشرده‌سازی PDF حجم PDF را با DPI و کیفیت تصویر قابل کنترل کاهش بده.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-085","جداسازی صفحات PDF صفحه‌های انتخابی را به PDFهای مستقل داخل ZIP تبدیل کن.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-086","تعمیر فایل‌های PDF صفحات قابل بازیابی را بازسازی و PDF سالم جدید ایجاد کن.","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-087","تبدیل عکس به متن OCR فارسی و انگلیسی برای استخراج متن از عکس","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-088","تبدیل دست‌نویس به متن تشخیص دست‌نوشته با پیش‌پردازش بهتر","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-089","افزایش کیفیت تصویر بهینه‌سازی روشنایی، رنگ و شارپنس","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-090","تغییر فرمت عکس تبدیل عمومی بین JPG، PNG و WebP","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-091","برش تصویر کراپ با نسبت‌های آماده و خروجی سریع","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-092","ترکیب عکس‌ها با هم چیدمان عمودی، افقی یا شبکه‌ای","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-093","حذف پس‌زمینه از عکس ساخت PNG شفاف برای محصول و پرتره","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-094","تبدیل HEIC به JPG مخصوص عکس‌های آیفون و HEIF","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-099","کوتاه‌کننده لینک و مدیریت؛ ساخت لینک کوتاه، QR، آمار کلیک و مدیریت مقصد","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-001","ماشین‌حساب پیشرفته","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-005","آمار و میانگین","IMPLEMENTED_QA","false","false"
-"SC-OSS-CAND-006","محاسبات درصد","IMPLEMENTED_QA","false","false"
-"SC-OSS-CAND-009","تبدیل واحدهای اندازه‌گیری","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-010","محاسبات هندسی","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-016","سود ساده و مرکب سپرده","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-017","محاسبه بدهی متناسب با تورم","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-019","محاسبه مالیات و تخفیف","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-021","ثبت و مدیریت هزینه‌ها","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-022","محاسبه حقوق، بیمه، مالیات و عیدی ۱۴۰۵","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-023","فاکتورساز، پیش‌فاکتور و رسید","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-024","رزومه‌ساز فارسی و انگلیسی با خروجی Word و PDF","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-025","بررسی شناسه قبض و پرداخت","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-026","نرخ ارز، طلا و رمزارز","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-027","کرونومتر","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-028","تایمر","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-029","شمارنده دستی","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-030","ساعت جهانی","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-031","تقویم شمسی و مناسبت‌ها","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-032","تبدیل تاریخ شمسی، میلادی و قمری","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-034","تبدیل زمان Unix Epoch","IMPLEMENTED_QA","false","false"
-"SC-OSS-CAND-038","یادداشت و چک‌لیست","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-039","اولویت‌بندی آیزنهاور","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-040","ماتریس تصمیم‌گیری وزنی","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-041","بوم مدل کسب‌وکار","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-043","آزمون سرعت تایپ","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-044","تولید استناد علمی APA، MLA و Chicago","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-045","محاسبات نمرات IELTS و TOEFL","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-046","پردازش و مرتب‌سازی متن","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-048","حذف فاصله‌های اضافی","IMPLEMENTED_QA","false","false"
-"SC-OSS-CAND-049","تبدیل متن چندخطی به تک‌خطی","IMPLEMENTED_QA","false","false"
-"SC-OSS-CAND-050","تولید متن نمونه فارسی و لاتین","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-051","تبدیل Markdown به HTML","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-053","تولید Slug","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-056","تبدیل ارقام فارسی، عربی و انگلیسی","IMPLEMENTED_QA","false","false"
-"SC-OSS-CAND-057","تبدیل عدد به حروف و برعکس","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-058","اصلاح خرابی نویسه‌های فارسی","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-059","اصلاح متن تایپ‌شده با زبان اشتباه کیبورد","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-060","زیباسازی نوشتار","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-061","انتخاب و کپی ایموجی","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-063","تولید ابر واژگان","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-064","مترجم ۱۳ زبان","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-065","مجموعه پردازش و ویرایش تصاویر","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-066","مجموعه پردازش PDF و اسکن اسناد","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-068","افزودن واترمارک به تصویر","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-069","تبدیل تصویر به Base64","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-071","ساخت آیکون وب‌سایت و PWA","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-072","استخراج و ویرایش پالت رنگ","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-074","تقسیم، ترکیب و محافظت از فایل","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-101","تبدیل CSV و JSON","IMPLEMENTED_QA","false","false"
-"SC-OSS-CAND-076","تبدیل گفتار به متن با Whisper","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-077","تبدیل متن به گفتار فارسی با Piper","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-078","تولید فرکانس و سانسور صوت","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-102","قالب‌بندی JSON","IMPLEMENTED_QA","false","false"
-"SC-UTIL-103","قالب‌بندی XML","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-104","تبدیل نویسه‌های HTML","IMPLEMENTED_QA","false","false"
-"SC-OSS-CAND-082","آزمون عبارات Regex","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-083","تحلیل دستورات Cron","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-105","تجزیه ساختار URL","IMPLEMENTED_QA","false","false"
-"SC-OSS-CAND-087","کدگذاری متن، Hex، Binary و URL","IMPLEMENTED_QA","false","false"
-"SC-OSS-CAND-088","ساخت نمودار از CSV و JSON","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-089","تولید JSON آزمایشی","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-090","تولید داده‌های ساختگی برای تست","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-092","تولید متاتگ‌های SEO","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-094","محاسبات شبکه و Subnet","IMPLEMENTED_QA","false","false"
-"SC-OSS-CAND-095","تولید IP تصادفی","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-096","نمایش مشخصات دستگاه","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-097","تحلیل User Agent","PENDING_IMPLEMENTATION","false","false"
-"SC-UTIL-106","محاسبه Hash","IMPLEMENTED_QA","false","false"
-"SC-OSS-CAND-102","رمزنگاری AES-256-GCM","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-103","تحلیل توکن JWT","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-104","تولید کلیدهای RSA و ECC","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-106","تولید شناسه UUID و ULID","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-107","تبدیل فرمت رنگ","PARTIAL_QA","false","false"
-"SC-OSS-CAND-108","بررسی کنتراست و دسترس‌پذیری","IMPLEMENTED_QA","false","false"
-"SC-OSS-CAND-109","شبیه‌سازی کوررنگی","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-110","تولید گرادیان CSS","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-111","تولید سایه CSS","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-112","تولید گوشه‌های گرد CSS","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-113","محاسبه نسبت ابعاد","IMPLEMENTED_QA","false","false"
-"SC-OSS-CAND-114","تبدیل PX و REM","IMPLEMENTED_QA","false","false"
-"SC-OSS-CAND-115","پیش‌نمایش SVG","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-116","طراحی بصری Grid و Flexbox","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-117","تولید تصویر جایگزین","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-118","تولید آواتار SVG","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-119","تولید رنگ تصادفی","IMPLEMENTED_QA","false","false"
-"SC-OSS-CAND-120","شماره‌های ضروری کشور","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-121","پیش‌شماره تلفن شهرها","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-122","جدول جرایم رانندگی","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-123","نقشه و مسیریابی متروی چهار کلان‌شهر","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-124","اعتبارسنجی کد ملی، شبا و شماره کارت","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-125","شناسایی اطلاعات پلاک خودرو و موتورسیکلت","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-126","شناسایی اپراتور شماره موبایل","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-127","هواشناسی شهرهای ایران","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-129","رهگیری مرسولات پستی","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-130","مجموعه اشعار فارسی","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-131","خوانشگر و جست‌وجوی قانون اساسی","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-132","فرهنگ واژگان فارسی","PENDING_IMPLEMENTATION","false","false"
-"SC-OSS-CAND-137","بانک اطلاعات فیلم","PENDING_IMPLEMENTATION","false","false"
-"SC-WEB-001","مرکز دریافت و ضبط رسانه: دوربین، میکروفون و ضبط صفحه","PENDING_IMPLEMENTATION","false","false"
-"SC-WEB-002","ویرایشگر اسناد و متن غنی تحت وب (جایگزین سبک Word برای نگارش)","PENDING_IMPLEMENTATION","false","false"
-"SC-WEB-003","ویرایشگر سبک متن و کد (Notepad و Code Editor)","PENDING_IMPLEMENTATION","false","false"
-"SC-WEB-004","جدول‌ساز و ویرایشگر داده‌های جدولی تحت وب","PENDING_IMPLEMENTATION","false","false"
-"SC-WEB-005","سازنده ارائه و اسلاید پاورپوینت تحت وب (ایجاد PPTX)","PENDING_IMPLEMENTATION","false","false"
-"SC-WEB-006","ثبت امضای ترسیمی در فرم و اسناد","PENDING_IMPLEMENTATION","false","false"
-"SC-WEB-007","دیاگرام‌ساز و فلوچارت تحت وب","PENDING_IMPLEMENTATION","false","false"
-"SC-WEB-008","پرکردن فرم PDF","PENDING_IMPLEMENTATION","false","false"
-"SC-WEB-009","تولید گروهی نامه و قرارداد","PENDING_IMPLEMENTATION","false","false"
-"SC-WEB-010","حذف دائمی اطلاعات محرمانه PDF","PENDING_IMPLEMENTATION","false","false"
-"SC-WEB-011","آرشیو هوشمند و جستجوی مدارک مشتری","PENDING_IMPLEMENTATION","false","false"
-"SC-WEB-012","اعتبارسنجی امضای دیجیتال PDF","PENDING_IMPLEMENTATION","false","false"
-"SC-WEB-013","ارسال فایل از موبایل به سفارش با QR","PENDING_IMPLEMENTATION","false","false"
-"SC-WEB-014","چاپ گروهی مدارک و مدیریت صف چاپ","PENDING_IMPLEMENTATION","false","false"
-"SC-WEB-015","ساخت کارت ویزیت و تراکت","PENDING_IMPLEMENTATION","false","false"
-"SC-WEB-016","استودیوی پردازش صوت و ویدئو","PENDING_IMPLEMENTATION","false","false"
-"SC-WEB-017","کارخانه هوشمند مدارک و پردازش زنجیره‌ای سفارش","PENDING_IMPLEMENTATION","false","false"
+SC-UTIL-001,W تبدیل PDF به Word متن قابل ویرایش، تشخیص صفحات اسکن‌شده و خروجی DOCX استاندارد,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-002,X تبدیل PDF به Excel استخراج جدول‌ها و داده‌ها، هر صفحه در شیت جدا و خروجی XLSX,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-003,تبدیل PDF به عکس JPG، PNG و WebP با کیفیت و DPI دلخواه؛ دانلود تکی یا ZIP,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-004,شناسایی صفحات سفید PDF صفحات احتمالاً سفید را بررسی و شماره صفحات موردنظر برای حذف را مشخص کنید.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-005,جستجوی هم‌زمان در PDFها جستجوی متن قابل استخراج از چند PDF؛ صفحات اسکن‌شده نیاز به OCR دارند.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-006,تبدیل CSV و Excel تبدیل CSV به XLSX واقعی یا XLSX به CSV؛ داده‌ها در مرورگر پردازش می‌شوند.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-007,مقایسه تصویری دو PDF مقایسه ظاهری صفحه‌های دو سند و دریافت تصویر تفاوت‌ها.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-008,تبدیل PDF به سیاه‌وسفید تبدیل صفحات به خاکستری یا سیاه‌وسفید برای چاپ؛ متن خروجی تصویری است.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-009,تشخیص صفحات تکراری PDF تشخیص شباهت تصویری صفحات؛ حذف فقط پس از بررسی و انتخاب دستی.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-010,ابزار کاهش حجم عکس حجم هدف، درصد فشرده‌سازی، پیش‌نمایش و خروجی هوشمند,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-011,ترکیب فایل‌ها چند تصویر به PDF و چند فایل متنی به خروجی واحد,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-012,تغییر سایز و ابعاد مدارک پریست‌های پرسنلی، ابعاد سفارشی و حجم هدف,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-013,عکس پرسنلی حرفه‌ای حذف هوشمند پس‌زمینه، کادر استاندارد، اصلاح نور و حجم دقیق,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-014,چیدمان و چاپ مدارک A4 کارت ملی، کارت بانکی، شناسنامه و عکس را روی A4 بچین و چاپ کن,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-015,ساخت فایل ZIP چند فایل یا یک پوشه را یکجا ZIP کن و فوری دانلود بگیر,PARTIAL_QA,false,false
+SC-UTIL-016,فشرده‌ساز فایل GZIP ساخت GZIP محلی برای فایل‌های عمومی و متنی,IMPLEMENTED_QA,false,false
+SC-UTIL-017,مقایسه حرفه‌ای دو متن نمایش کلمات اضافه، حذف‌شده و تفاوت سطرها,PARTIAL_QA,false,false
+SC-UTIL-018,تولید بارکد قابل چاپ Code 39 و EAN-13 با خروجی SVG و PNG؛ Code 128,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-019,استخراج پالت رنگ از عکس ۶ رنگ اصلی با کد HEX و RGB,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-020,اطلاعات پنهان عکس مشاهده EXIF و حذف متادیتا با خروجی تازه,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-021,کنترل هوشمند کیفیت عکس مدارک بررسی فنی نور، وضوح و ابعاد (بدون ادعای پذیرش قطعی سامانه),PENDING_IMPLEMENTATION,false,false
+SC-UTIL-022,صاف‌کردن پرسپکتیو سند چهار گوشه سند را روی پیش‌نمایش جابه‌جا کنید و خروجی صاف PNG بگیرید.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-023,پاک‌سازی اطلاعات جدولی حذف ردیف‌های تکراری یا خالی و مرتب‌سازی داده‌های CSV.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-024,تغییر نام گروهی فایل‌ها نام‌گذاری با پیشوند، پسوند و شماره خودکار؛ خروجی ZIP.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-025,خواندن QR و بارکد از تصویر تشخیص محتوا از عکس با BarcodeDetector مرورگر، بدون بازکردن لینک.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-026,شناسایی فایل‌های تکراری بررسی SHA-256 فایل‌ها بدون حذف خودکار.,IMPLEMENTED_QA,false,false
+SC-UTIL-027,کیفیت و اندازه واقعی چاپ عکس محاسبه اندازه پیشنهادی چاپ در ۱۵۰، ۲۰۰ و ۳۰۰ PPI.,IMPLEMENTED_QA,false,false
+SC-UTIL-028,تاریخ‌یار تبدیل شمسی و میلادی و فاصله دو تاریخ,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-029,سازنده فرم سریع فرم کاملاً سفارشی، قالب ذخیره‌شونده و چاپ A4,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-030,شمارشگر متن کلمات، کاراکترها، جملات، پاراگراف‌ها و زمان مطالعه,IMPLEMENTED_QA,false,false
+SC-UTIL-031,کیوآر کد ساز لینک، متن، تلفن، واتساپ، وای‌فای، ایمیل و vCard,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-032,محاسبه سن دقیق سن دقیق شمسی یا میلادی، روزهای زندگی و تولد بعدی,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-033,آی‌پی من چیست؟ نمایش نشانی اتصالی که وب‌سرور برای شما مشاهده می‌کند,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-034,تولید رمز عبور امن رمز تصادفی رمزنگاری‌شده با طول و کاراکترهای دلخواه,PARTIAL_QA,false,false
+SC-UTIL-035,ساخت لینک UTM کمپین ساخت لینک قابل پیگیری با حفظ Query و Fragment,IMPLEMENTED_QA,false,false
+SC-UTIL-036,ساخت لینک تلگرام و QR لینک کامل قابل اشتراک‌گذاری از نام کاربری، شماره یا دعوت,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-037,ساخت لینک واتس‌اپ و QR لینک گفت‌وگو با شماره مقصد و پیام آماده قابل اشتراک,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-038,ساخت کارت تماس دیجیتال فایل vCard قابل ذخیره در مخاطبین گوشی,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-039,قرعه‌کشی و انتخاب تصادفی انتخاب یک یا چند برنده از فهرست,IMPLEMENTED_QA,false,false
+SC-UTIL-040,بررسی قدرت رمز عبور تحلیل محلی امنیت نسبی رمز بدون ارسال یا ذخیره,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-041,تولید شناسه و کد یکتا UUID، کد عددی و رشته تصادفی امن,IMPLEMENTED_QA,false,false
+SC-UTIL-042,سازنده برچسب پستی چاپ برچسب A4 با مشخصات فرستنده، گیرنده و کدپستی.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-043,رسید تحویل و دریافت مدارک رسید حرفه‌ای چاپی برای تحویل مدارک مشتری.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-044,برگه برچسب قیمت کالا چیدمان A4 با نام کالا، کد و قیمت؛ چاپ یا ذخیره PDF از مرورگر.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-045,سربرگ اداری حرفه‌ای سربرگ A4 با نام مجموعه، آدرس، تماس و متن نامه.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-046,چک‌لیست مدارک مشتری ساخت چک‌لیست آماده چاپ با نام مشتری و مدارک لازم.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-047,رسید دریافت و پرداخت وجه رسید چاپی مبلغ با توضیحات، واحد دقیق و حروف فارسی.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-048,استخراج اطلاعات تماس از متن استخراج شماره تماس، ایمیل و نشانی وب از متن؛ قابل کپی و دانلود.,PARTIAL_QA,false,false
+SC-UTIL-049,محاسبه وزن حجمی بسته پستی مقایسه وزن واقعی و حجمی با ضریب قابل تنظیم شرکت حمل.,IMPLEMENTED_QA,false,false
+SC-UTIL-050,حقوق خالص و ناخالص ۱۴۰۵ بیمه، مالیات پلکانی، مزایا و تبدیل خالص↔ناخالص,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-051,محاسبه‌گر دیه ۱۴۰۵ دیه کامل، جراحات سر و صورت، درصد و شکستگی استخوان,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-052,محاسبه‌گر وام و اقساط قسط، سود، بازپرداخت و جدول استهلاک ماه‌به‌ماه,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-053,محاسبه کمیسیون ملک سهم هر طرف، مالیات ارزش افزوده و مبلغ نهایی معامله,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-054,تبدیل و محاسبه رهن و اجاره تبدیل رهن کامل یا قرارداد فعلی با ضریب انتخابی,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-055,تبدیل دقیق ریال و تومان تبدیل دوطرفه با عدد به حروف و کپی مستقل هر خروجی,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-056,تقسیم مبلغ بین چند نفر تقسیم مساوی یا وزنی با جمع دقیق سهم‌ها,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-057,محاسبه کمیسیون و پورسانت کمیسیون درصدی، پاداش و کسورات,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-058,حقوق ساعتی و اضافه‌کاری محاسبه ساعات عادی و اضافه‌کاری,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-059,جریمه تأخیر قراردادی محاسبه سناریوی جریمه بر اساس نرخ و روز,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-060,حاشیه سود و قیمت فروش سود، درصد افزایش قیمت و حاشیه سود واقعی,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-061,محاسبه قیمت خدمات و سفارش‌ها محاسبه هزینه خدمات، سربار، تخفیف، سود و قیمت نهایی.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-062,بازگشت سرمایه ROI ROI، سود خالص و دوره بازگشت با فرض جریان نقدی ثابت.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-063,استهلاک تجهیزات برنامه استهلاک خط مستقیم با ارزش اسقاط و عمر مفید قابل تنظیم.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-064,پیش‌بینی جریان نقدی ورود جریانات ماهانه به‌صورت درآمد و هزینه برای هر ماه؛ گزارش کسری.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-065,تطبیق پرداخت‌ها و صورت‌حساب مقایسه فهرست دو منبع براساس شناسه و مبلغ؛ خروجی مغایرت‌ها.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-066,X تبدیل Excel به PDF فایل XLSX، انتخاب شیت، صفحه‌بندی و خروجی PDF,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-067,P تبدیل پاورپوینت به PDF PPTX به PDF با حفظ متن، تصاویر و ترتیب اسلایدها,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-068,W تبدیل Word به PDF DOCX به PDF خوانا با متن، جدول و تصاویر,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-069,تبدیل TXT به PDF فایل متنی فارسی/انگلیسی به PDF با فونت و صفحه‌بندی مناسب,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-070,تبدیل متن به PDF متن دلخواه، عنوان، اندازه نوشته، حاشیه و PDF آماده چاپ,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-071,تبدیل عکس به PDF چند عکس، مرتب‌سازی، A4/اندازه خودکار و PDF یکپارچه,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-072,ترکیب فایل‌های PDF چند PDF را با ترتیب دلخواه در یک فایل یکپارچه ادغام کن.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-073,حذف صفحات PDF صفحه‌های اضافی را با شماره یا بازه انتخاب و حذف کن.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-074,افزودن واترمارک به PDF متن واترمارک، شفافیت، زاویه و صفحات هدف را تنظیم کن.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-075,تغییر سایز صفحات PDF صفحات را به A4، A5، Letter یا اندازه سفارشی تبدیل کن.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-076,ترکیب صفحات PDF دو یا چهار صفحه را روی یک صفحه A4 برای چاپ اقتصادی بچین.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-077,چرخش صفحات PDF صفحات انتخابی را ۹۰، ۱۸۰ یا ۲۷۰ درجه بچرخان.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-078,"جابجایی صفحات PDF ترتیب صفحات را با الگوی دلخواه مثل 1,3,2,4 تغییر بده.",PENDING_IMPLEMENTATION,false,false
+SC-UTIL-079,شماره‌گذاری صفحات PDF شماره صفحه با محل، شروع و اندازه دلخواه اضافه کن.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-080,تفکیک صفحات ترکیب‌شده صفحات دوتایی یا چهاربخشی اسکن‌شده را از هم جدا کن.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-081,حذف رمز PDF با رمز صحیح، یک نسخه بدون رمز و قابل استفاده بساز.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-082,رمزگذاری PDF برای بازکردن فایل PDF رمز تعیین کن و خروجی محافظت‌شده بگیر.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-083,تقسیم‌بندی فایل PDF PDF را هر چند صفحه یک‌بار یا با گروه‌های سفارشی تقسیم کن.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-084,فشرده‌سازی PDF حجم PDF را با DPI و کیفیت تصویر قابل کنترل کاهش بده.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-085,جداسازی صفحات PDF صفحه‌های انتخابی را به PDFهای مستقل داخل ZIP تبدیل کن.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-086,تعمیر فایل‌های PDF صفحات قابل بازیابی را بازسازی و PDF سالم جدید ایجاد کن.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-087,تبدیل عکس به متن OCR فارسی و انگلیسی برای استخراج متن از عکس,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-088,تبدیل دست‌نویس به متن تشخیص دست‌نوشته با پیش‌پردازش بهتر,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-089,افزایش کیفیت تصویر بهینه‌سازی روشنایی، رنگ و شارپنس,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-090,تغییر فرمت عکس تبدیل عمومی بین JPG، PNG و WebP,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-091,برش تصویر کراپ با نسبت‌های آماده و خروجی سریع,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-092,ترکیب عکس‌ها با هم چیدمان عمودی، افقی یا شبکه‌ای,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-093,حذف پس‌زمینه از عکس ساخت PNG شفاف برای محصول و پرتره,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-094,تبدیل HEIC به JPG مخصوص عکس‌های آیفون و HEIF,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-099,کوتاه‌کننده لینک و مدیریت؛ ساخت لینک کوتاه، QR، آمار کلیک و مدیریت مقصد,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-001,ماشین‌حساب پیشرفته,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-005,آمار و میانگین,IMPLEMENTED_QA,false,false
+SC-OSS-CAND-006,محاسبات درصد,IMPLEMENTED_QA,false,false
+SC-OSS-CAND-009,تبدیل واحدهای اندازه‌گیری,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-010,محاسبات هندسی,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-016,سود ساده و مرکب سپرده,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-017,محاسبه بدهی متناسب با تورم,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-019,محاسبه مالیات و تخفیف,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-021,ثبت و مدیریت هزینه‌ها,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-022,محاسبه حقوق، بیمه، مالیات و عیدی ۱۴۰۵,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-023,فاکتورساز، پیش‌فاکتور و رسید,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-024,رزومه‌ساز فارسی و انگلیسی با خروجی Word و PDF,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-025,بررسی شناسه قبض و پرداخت,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-026,نرخ ارز، طلا و رمزارز,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-027,کرونومتر,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-028,تایمر,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-029,شمارنده دستی,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-030,ساعت جهانی,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-031,تقویم شمسی و مناسبت‌ها,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-032,تبدیل تاریخ شمسی، میلادی و قمری,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-034,تبدیل زمان Unix Epoch,IMPLEMENTED_QA,false,false
+SC-OSS-CAND-038,یادداشت و چک‌لیست,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-039,اولویت‌بندی آیزنهاور,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-040,ماتریس تصمیم‌گیری وزنی,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-041,بوم مدل کسب‌وکار,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-043,آزمون سرعت تایپ,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-044,تولید استناد علمی APA، MLA و Chicago,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-045,محاسبات نمرات IELTS و TOEFL,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-046,پردازش و مرتب‌سازی متن,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-048,حذف فاصله‌های اضافی,IMPLEMENTED_QA,false,false
+SC-OSS-CAND-049,تبدیل متن چندخطی به تک‌خطی,IMPLEMENTED_QA,false,false
+SC-OSS-CAND-050,تولید متن نمونه فارسی و لاتین,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-051,تبدیل Markdown به HTML,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-053,تولید Slug,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-056,تبدیل ارقام فارسی، عربی و انگلیسی,IMPLEMENTED_QA,false,false
+SC-OSS-CAND-057,تبدیل عدد به حروف و برعکس,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-058,اصلاح خرابی نویسه‌های فارسی,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-059,اصلاح متن تایپ‌شده با زبان اشتباه کیبورد,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-060,زیباسازی نوشتار,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-061,انتخاب و کپی ایموجی,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-063,تولید ابر واژگان,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-064,مترجم ۱۳ زبان,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-065,مجموعه پردازش و ویرایش تصاویر,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-066,مجموعه پردازش PDF و اسکن اسناد,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-068,افزودن واترمارک به تصویر,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-069,تبدیل تصویر به Base64,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-071,ساخت آیکون وب‌سایت و PWA,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-072,استخراج و ویرایش پالت رنگ,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-074,تقسیم، ترکیب و محافظت از فایل,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-101,تبدیل CSV و JSON,IMPLEMENTED_QA,false,false
+SC-OSS-CAND-076,تبدیل گفتار به متن با Whisper,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-077,تبدیل متن به گفتار فارسی با Piper,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-078,تولید فرکانس و سانسور صوت,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-102,قالب‌بندی JSON,IMPLEMENTED_QA,false,false
+SC-UTIL-103,قالب‌بندی XML,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-104,تبدیل نویسه‌های HTML,IMPLEMENTED_QA,false,false
+SC-OSS-CAND-082,آزمون عبارات Regex,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-083,تحلیل دستورات Cron,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-105,تجزیه ساختار URL,IMPLEMENTED_QA,false,false
+SC-OSS-CAND-087,کدگذاری متن، Hex، Binary و URL,IMPLEMENTED_QA,false,false
+SC-OSS-CAND-088,ساخت نمودار از CSV و JSON,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-089,تولید JSON آزمایشی,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-090,تولید داده‌های ساختگی برای تست,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-092,تولید متاتگ‌های SEO,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-094,محاسبات شبکه و Subnet,IMPLEMENTED_QA,false,false
+SC-OSS-CAND-095,تولید IP تصادفی,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-096,نمایش مشخصات دستگاه,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-097,تحلیل User Agent,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-106,محاسبه Hash,IMPLEMENTED_QA,false,false
+SC-OSS-CAND-102,رمزنگاری AES-256-GCM,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-103,تحلیل توکن JWT,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-104,تولید کلیدهای RSA و ECC,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-106,تولید شناسه UUID و ULID,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-107,تبدیل فرمت رنگ,PARTIAL_QA,false,false
+SC-OSS-CAND-108,بررسی کنتراست و دسترس‌پذیری,IMPLEMENTED_QA,false,false
+SC-OSS-CAND-109,شبیه‌سازی کوررنگی,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-110,تولید گرادیان CSS,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-111,تولید سایه CSS,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-112,تولید گوشه‌های گرد CSS,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-113,محاسبه نسبت ابعاد,IMPLEMENTED_QA,false,false
+SC-OSS-CAND-114,تبدیل PX و REM,IMPLEMENTED_QA,false,false
+SC-OSS-CAND-115,پیش‌نمایش SVG,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-116,طراحی بصری Grid و Flexbox,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-117,تولید تصویر جایگزین,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-118,تولید آواتار SVG,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-119,تولید رنگ تصادفی,IMPLEMENTED_QA,false,false
+SC-OSS-CAND-120,شماره‌های ضروری کشور,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-121,پیش‌شماره تلفن شهرها,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-122,جدول جرایم رانندگی,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-123,نقشه و مسیریابی متروی چهار کلان‌شهر,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-124,اعتبارسنجی کد ملی، شبا و شماره کارت,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-125,شناسایی اطلاعات پلاک خودرو و موتورسیکلت,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-126,شناسایی اپراتور شماره موبایل,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-127,هواشناسی شهرهای ایران,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-129,رهگیری مرسولات پستی,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-130,مجموعه اشعار فارسی,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-131,خوانشگر و جست‌وجوی قانون اساسی,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-132,فرهنگ واژگان فارسی,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-137,بانک اطلاعات فیلم,PENDING_IMPLEMENTATION,false,false
+SC-WEB-001,مرکز دریافت و ضبط رسانه: دوربین، میکروفون و ضبط صفحه,PENDING_IMPLEMENTATION,false,false
+SC-WEB-002,ویرایشگر اسناد و متن غنی تحت وب (جایگزین سبک Word برای نگارش),PENDING_IMPLEMENTATION,false,false
+SC-WEB-003,ویرایشگر سبک متن و کد (Notepad و Code Editor),PENDING_IMPLEMENTATION,false,false
+SC-WEB-004,جدول‌ساز و ویرایشگر داده‌های جدولی تحت وب,PENDING_IMPLEMENTATION,false,false
+SC-WEB-005,سازنده ارائه و اسلاید پاورپوینت تحت وب (ایجاد PPTX),PENDING_IMPLEMENTATION,false,false
+SC-WEB-006,ثبت امضای ترسیمی در فرم و اسناد,PENDING_IMPLEMENTATION,false,false
+SC-WEB-007,دیاگرام‌ساز و فلوچارت تحت وب,PENDING_IMPLEMENTATION,false,false
+SC-WEB-008,پرکردن فرم PDF,PENDING_IMPLEMENTATION,false,false
+SC-WEB-009,تولید گروهی نامه و قرارداد,PENDING_IMPLEMENTATION,false,false
+SC-WEB-010,حذف دائمی اطلاعات محرمانه PDF,PENDING_IMPLEMENTATION,false,false
+SC-WEB-011,آرشیو هوشمند و جستجوی مدارک مشتری,PENDING_IMPLEMENTATION,false,false
+SC-WEB-012,اعتبارسنجی امضای دیجیتال PDF,PENDING_IMPLEMENTATION,false,false
+SC-WEB-013,ارسال فایل از موبایل به سفارش با QR,PENDING_IMPLEMENTATION,false,false
+SC-WEB-014,چاپ گروهی مدارک و مدیریت صف چاپ,PENDING_IMPLEMENTATION,false,false
+SC-WEB-015,ساخت کارت ویزیت و تراکت,PENDING_IMPLEMENTATION,false,false
+SC-WEB-016,استودیوی پردازش صوت و ویدئو,PENDING_IMPLEMENTATION,false,false
+SC-WEB-017,کارخانه هوشمند مدارک و پردازش زنجیره‌ای سفارش,PENDING_IMPLEMENTATION,false,false
