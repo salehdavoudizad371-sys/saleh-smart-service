@@ -4,6 +4,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 registry = ROOT / "apps" / "saleh_platform_core" / "saleh_platform_core" / "data" / "tools.csv"
 coverage = ROOT / "UTILITY-ENGINE-COVERAGE-211.csv"
+history = ROOT / "apps" / "saleh_platform_core" / "saleh_platform_core" / "data" / "utility-qa-history-211.csv"
+capability_schema = ROOT / "apps" / "saleh_platform_core" / "saleh_platform_core" / "doctype" / "utility_capability" / "utility_capability.json"
+audit_schema = ROOT / "apps" / "saleh_platform_core" / "saleh_platform_core" / "doctype" / "utility_run_audit" / "utility_run_audit.json"
 
 with registry.open(encoding="utf-8-sig", newline="") as stream:
     rows = list(csv.DictReader(stream))
@@ -28,4 +31,22 @@ qa_counts = {}
 for row in coverage_rows:
     qa_counts[row["isolated_engine_qa_class"]] = qa_counts.get(row["isolated_engine_qa_class"], 0) + 1
 assert qa_counts == {"FULL_QA": 25, "PARTIAL_QA": 5, "NOT_IMPLEMENTED": 181}, qa_counts
-print(f"PASS: {len(rows)} tool records; {mapped} mapped functions; 25 full QA, 5 partial QA, 181 not implemented; all disabled and not runtime-verified.")
+
+with history.open(encoding="utf-8-sig", newline="") as stream:
+    history_rows = list(csv.DictReader(stream))
+assert len(history_rows) == 211, f"expected 211 QA history rows, got {len(history_rows)}"
+assert {row["requirement_id"] for row in history_rows} == set(ids), "QA history IDs do not match registry"
+history_counts = {}
+for row in history_rows:
+    history_counts[row["qa_implementation"]] = history_counts.get(row["qa_implementation"], 0) + 1
+assert history_counts == {"IMPLEMENTED_QA": 25, "PARTIAL_QA": 5, "PENDING_IMPLEMENTATION": 181}, history_counts
+
+import json
+with capability_schema.open(encoding="utf-8") as stream:
+    capability = json.load(stream)
+with audit_schema.open(encoding="utf-8") as stream:
+    audit = json.load(stream)
+assert "engine_index" in capability["field_order"]
+assert any(field["fieldname"] == "engine_index" for field in capability["fields"])
+assert any(field["fieldname"] == "tool_requirement" for field in audit["fields"])
+print(f"PASS: {len(rows)} tool records; {mapped} mapped functions; exact 25/5/181 QA history; schemas valid; all disabled and not runtime-verified.")
