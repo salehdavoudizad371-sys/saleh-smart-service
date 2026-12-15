@@ -406,89 +406,36 @@ def csv_xlsx(p):
 def barcode_svg(p):
     kind=p['kind']; value=t(p,'value').upper(); bars=[]
     if kind=='CODE39':
-        patterns={'0':'nnnwwnwnn','1':'wnnwnnnnw','2':'nnwwnnnnw','3':'wnwwnnnnn','4':'nnnwwnnnw','5':'wnnwwnnnn','6':'nnwwwnnnn','7':'nnnwnnwnw','8':'wnnwnnwnn','9':'nnwwnnwnn','A':'wnnnnwnnw','B':'nnwnnwnnw','C':'wnwnnwnnn','D':'nnnnwwnnw','E':'wnnnwwnnn','F':'nnwnwwnnn','G':'nnnnnwwnw','H':'wnnnnwwnn','I':'nnwnnwwnn','J':'nnnnwwwnn','K':'wnnnnnnww','L':'nnwnnnnww','M':'wnwnnnnwn','N':'nnnnwnnww','O':'wnnnwnnwn','P':'nnwnwnnwn','Q':'nnnnnnwww','R':'wnnnnnwwn','S':'nnwnnnwwn','T':'nnnnwnwwn','U':'wwnnnnnnw','V':'nwwnnnnnw','W':'wwwnnnnnn','X':'nwnnwnnnw','Y':'wwnnwnnnn','Z':'nwwnwnnnn','-':'nwnnnnwnw','.':'wwnnnnwnn',' ':'nwwnnnwnn','
-
-6:(csv_xlsx,{'direction':'csv_to_xlsx','text':'name,age\nAli,30'},'PARTIAL_QA'),
-18:(barcode_svg,{'kind':'EAN13','value':'590123412345'},'PARTIAL_QA'),
-40:(password_strength,{'password':'Example-Password-2026!'},'IMPLEMENTED_QA'),
-104:(expense_summary,{'expenses':[{'category':'office','amount':100},{'category':'travel','amount':50}]},'IMPLEMENTED_QA'),
-118:(eisenhower,{'urgent':True,'important':True},'IMPLEMENTED_QA'),
-119:(decision_matrix,{'criteria':[{'name':'cost','weight':2},{'name':'quality','weight':3}],'alternatives':[{'name':'A','scores':{'cost':8,'quality':7}},{'name':'B','scores':{'cost':6,'quality':9}}]},'IMPLEMENTED_QA'),
-121:(typing_test,{'source_text':'hello world','typed_text':'hello world','duration_seconds':30},'IMPLEMENTED_QA'),
-123:(language_scores,{'exam':'IELTS','sections':[7,7.5,8,7]},'IMPLEMENTED_QA'),
-129:(slug,{'text':'Hello World 2026'},'IMPLEMENTED_QA'),
-152:(regex_test,{'pattern':r'\d+','text':'Order 123'},'IMPLEMENTED_QA'),
-159:(seo_meta,{'title':'Example title for a website','description':'A useful description for search engines and visitors.'},'IMPLEMENTED_QA'),
-163:(parse_user_agent,{'user_agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0 Safari/537.36'},'IMPLEMENTED_QA'),
-
-
-52:(loan,{'principal':100000,'annual_rate_percent':12,'months':12},'IMPLEMENTED_QA'),
-54:(rent_convert,{'deposit':100000000,'monthly_rent':1000000,'monthly_rate_percent':3},'IMPLEMENTED_QA'),
-55:(rial_toman,{'amount':100000,'direction':'rial_to_toman'},'IMPLEMENTED_QA'),
-56:(split_amount,{'amount':100,'weights':[1,2,1]},'IMPLEMENTED_QA'),
-57:(commission,{'base':1000,'rate_percent':5,'bonus':50,'deductions':10},'IMPLEMENTED_QA'),
-58:(hourly_pay,{'regular_hours':160,'overtime_hours':10,'hourly_rate':100,'overtime_multiplier':1.4},'IMPLEMENTED_QA'),
-59:(late_penalty,{'base_amount':1000,'days':10,'daily_rate_percent':1,'cap_percent':20},'IMPLEMENTED_QA'),
-60:(margin,{'cost':80,'selling_price':100},'IMPLEMENTED_QA'),
-61:(service_price,{'direct_cost':100,'overhead':20,'profit_percent':25,'discount_percent':10},'IMPLEMENTED_QA'),
-62:(roi,{'investment':1000,'net_profit':200,'period_months':12},'IMPLEMENTED_QA'),
-63:(depreciation,{'cost':1200,'salvage_value':200,'useful_life_years':5},'IMPLEMENTED_QA'),
-64:(cashflow,{'opening_balance':0,'months':[{'income':100,'expense':70},{'income':50,'expense':90}]},'IMPLEMENTED_QA'),
-65:(reconcile,{'left':[{'id':'a','amount':10}],'right':[{'id':'a','amount':10}]},'IMPLEMENTED_QA'),
-
-15:(zip_files,{'files':[{'name':'sample.txt','base64':'aGVsbG8='}]},'PARTIAL_QA'),
-16:(gzip_file,{'base64':'aGVsbG8='},'IMPLEMENTED_QA'),
-17:(diff,{'before':'a\nb','after':'a\nc'},'PARTIAL_QA'),
-26:(duplicate,{'files':[{'name':'a.txt','base64':'YQ=='},{'name':'b.txt','base64':'YQ=='}]},'IMPLEMENTED_QA'),
-27:(print_size,{'width_px':1500,'height_px':900},'IMPLEMENTED_QA'),
-30:(count_text,{'text':'سلام دنیا!'},'IMPLEMENTED_QA'),
-34:(password,{'length':20},'PARTIAL_QA'),
-35:(utm,{'url':'https://example.com/?a=1#x','utm':{'utm_source':'saleh'}},'IMPLEMENTED_QA'),
-39:(draw,{'items':['الف','ب','ج'],'count':1},'IMPLEMENTED_QA'),
-41:(identifier,{'length':12},'IMPLEMENTED_QA'),
-48:(contact,{'text':'test@example.com https://example.com 09123456789'},'PARTIAL_QA'),
-49:(volume,{'length_cm':30,'width_cm':20,'height_cm':10,'divisor':5000,'actual_kg':1},'IMPLEMENTED_QA'),
-97:(stats,{'values':[1,2,3]},'IMPLEMENTED_QA'),
-98:(percentage,{'value':100,'percent':20},'IMPLEMENTED_QA'),
-116:(epoch,{'epoch':0},'IMPLEMENTED_QA'),
-125:(whitespace,{'text':'a   b'},'IMPLEMENTED_QA'),
-126:(linear,{'text':'a\nb'},'IMPLEMENTED_QA'),
-130:(digits,{'text':'۱۲3','target':'en'},'IMPLEMENTED_QA'),
-145:(csv_json,{'direction':'csv_to_json','text':'name,age\nAli,30'},'IMPLEMENTED_QA'),
-149:(json_format,{'text':'{"x":1}'},'IMPLEMENTED_QA'),
-151:(entities,{'direction':'encode','text':'<b>hi</b>'},'IMPLEMENTED_QA'),
-154:(url_parts,{'text':'https://example.com/?a=1'},'IMPLEMENTED_QA'),
-155:(encoding,{'text':'سلام','mode':'hex'},'IMPLEMENTED_QA'),
-160:(subnet,{'network':'192.0.2.1/24'},'IMPLEMENTED_QA'),
-164:(hash_text,{'text':'hello'},'IMPLEMENTED_QA'),
-169:(rgb,{'hex':'#ff0000'},'PARTIAL_QA'),
-170:(contrast,{'foreground':'#000000','background':'#ffffff'},'IMPLEMENTED_QA'),
-175:(ratio,{'width':1920,'height':1080},'IMPLEMENTED_QA'),
-176:(rem,{'value':24,'base_px':16,'direction':'px_to_rem'},'IMPLEMENTED_QA'),
-181:(color,{},'IMPLEMENTED_QA'),
-}
-def run(tool,payload):
-    if not isinstance(payload,dict):raise ValueError('ورودی باید object باشد')
-    if tool not in TOOLS:raise ValueError('ابزار هنوز پیاده‌سازی نشده است')
-    return TOOLS[tool][0](payload)
-:'nwnwnwnnn','/':'nwnwnnnwn','+':'nwnnnwnwn','%':'nnnwnwnwn','*':'nwnnwnwnn'}
-        if not value or len(value)>80 or any(c not in patterns or c=='*' for c in value): raise ValueError('متن Code 39 نامعتبر است')
+        patterns={
+            '0':'nnnwwnwnn','1':'wnnwnnnnw','2':'nnwwnnnnw','3':'wnwwnnnnn','4':'nnnwwnnnw',
+            '5':'wnnwwnnnn','6':'nnwwwnnnn','7':'nnnwnnwnw','8':'wnnwnnwnn','9':'nnwwnnwnn',
+            'A':'wnnnnwnnw','B':'nnwnnwnnw','C':'wnwnnwnnn','D':'nnnnwwnnw','E':'wnnnwwnnn',
+            'F':'nnwnwwnnn','G':'nnnnnwwnw','H':'wnnnnwwnn','I':'nnwnnwwnn','J':'nnnnwwwnn',
+            'K':'wnnnnnnww','L':'nnwnnnnww','M':'wnwnnnnwn','N':'nnnnwnnww','O':'wnnnwnnwn',
+            'P':'nnwnwnnwn','Q':'nnnnnnwww','R':'wnnnnnwwn','S':'nnwnnnwwn','T':'nnnnwnwwn',
+            'U':'wwnnnnnnw','V':'nwwnnnnnw','W':'wwwnnnnnn','X':'nwnnwnnnw','Y':'wwnnwnnnn',
+            'Z':'nwwnwnnnn','-':'nwnnnnwnw','.':'wwnnnnwnn',' ':'nwwnnnwnn'
+        }
+        if not value or len(value)>80 or any(c not in patterns for c in value): raise ValueError('متن Code 39 نامعتبر است')
         x=10
         for char in '*'+value+'*':
-            for i,unit in enumerate(patterns[char]):
+            pattern=patterns.get(char,'nwnnwnwnn')
+            for i,unit in enumerate(pattern):
                 w=5 if unit=='w' else 2
                 if i%2==0: bars.append((x,w))
                 x+=w
             x+=2
     elif kind=='EAN13':
         if not re.fullmatch(r'\d{12,13}',value): raise ValueError('EAN-13 باید ۱۲ یا ۱۳ رقم باشد')
-        ds=[int(c) for c in value]; check=(10-sum(ds[i]*(1 if i%2==0 else 3) for i in range(12))%10)%10
+        ds=[int(c) for c in value]
+        check=(10-sum(ds[i]*(1 if i%2==0 else 3) for i in range(12))%10)%10
         if len(value)==13 and ds[12]!=check: raise ValueError('رقم کنترل EAN-13 نادرست است')
         value=value[:12]+str(check); first=int(value[0])
         L=['0001101','0011001','0010011','0111101','0100011','0110001','0101111','0111011','0110111','0001011']
         G=['0100111','0110011','0011011','0100001','0011101','0111001','0000101','0010001','0001001','0010111']
         R=['1110010','1100110','1101100','1000010','1011100','1001110','1010000','1000100','1001000','1110100']
-        parity=['LLLLLL','LLGLGG','LLGGLG','LLGGGL','LGLLGG','LGGLLG','LGGGLL','LGLGLG','LGLGGL','LGGLGL']; bits='101'
+        parity=['LLLLLL','LLGLGG','LLGGLG','LLGGGL','LGLLGG','LGGLLG','LGGGLL','LGLGLG','LGLGGL','LGGLGL']
+        bits='101'
         for i,d in enumerate(value[1:7]): bits+=(L if parity[first][i]=='L' else G)[int(d)]
         bits+='01010'
         for d in value[7:]: bits+=R[int(d)]
@@ -496,7 +443,8 @@ def run(tool,payload):
         for bit in bits:
             if bit=='1': bars.append((x,2))
             x+=2
-    else: raise ValueError('فقط Code 39 و EAN-13 در SVG پشتیبانی می‌شوند؛ Code 128/PNG هنوز پیاده‌سازی نشده است')
+    else:
+        raise ValueError('فقط Code 39 و EAN-13 در SVG پشتیبانی می‌شوند؛ Code 128/PNG هنوز پیاده‌سازی نشده است')
     width=max((x+w for x,w in bars),default=100)+10
     rects=''.join(f'<rect x="{x}" y="5" width="{w}" height="75"/>' for x,w in bars)
     svg=f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="100" viewBox="0 0 {width} 100"><rect width="100%" height="100%" fill="white"/><g fill="black">{rects}</g><text x="{width/2}" y="95" text-anchor="middle" font-family="monospace" font-size="12">{html.escape(value)}</text></svg>'
