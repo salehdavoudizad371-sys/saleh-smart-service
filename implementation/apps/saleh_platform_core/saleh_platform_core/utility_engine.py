@@ -1,5 +1,5 @@
 """Independent local utility QA engine, Python standard library only."""
-import base64, csv, difflib, gzip, hashlib, html, io, ipaddress, json, math, re, secrets, statistics, string, uuid, zipfile
+import ast, base64, csv, difflib, gzip, hashlib, html, io, ipaddress, json, math, re, secrets, statistics, string, uuid, zipfile
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from decimal import Decimal
@@ -451,7 +451,138 @@ def barcode_svg(p):
     return {'format':'svg','mime_type':'image/svg+xml','svg':svg,'value':value,'symbology':kind,'note':'خروجی SVG؛ PNG و Code 128 در این نسخه پشتیبانی نمی‌شوند.'}
 
 
+
+def calculator(p):
+    source=t(p,'expression')
+    if len(source)>500: raise ValueError('عبارت بیش از حد طولانی است')
+    tree=ast.parse(source,mode='eval')
+    funcs={'sqrt':math.sqrt,'sin':math.sin,'cos':math.cos,'tan':math.tan,'log':math.log,'log10':math.log10,'abs':abs,'round':round}
+    constants={'pi':math.pi,'e':math.e}
+    def ev(n):
+        if isinstance(n,ast.Constant) and isinstance(n.value,(int,float)) and not isinstance(n.value,bool): return float(n.value)
+        if isinstance(n,ast.Name) and n.id in constants: return constants[n.id]
+        if isinstance(n,ast.BinOp) and type(n.op) in (ast.Add,ast.Sub,ast.Mult,ast.Div,ast.FloorDiv,ast.Mod,ast.Pow):
+            a=ev(n.left); b=ev(n.right)
+            if isinstance(n.op,ast.Pow) and abs(b)>100: raise ValueError('توان بیش از حد بزرگ است')
+            return {ast.Add:lambda:a+b,ast.Sub:lambda:a-b,ast.Mult:lambda:a*b,ast.Div:lambda:a/b,ast.FloorDiv:lambda:a//b,ast.Mod:lambda:a%b,ast.Pow:lambda:a**b}[type(n.op)]()
+        if isinstance(n,ast.UnaryOp) and type(n.op) in (ast.UAdd,ast.USub): return ev(n.operand)*(1 if isinstance(n.op,ast.UAdd) else -1)
+        if isinstance(n,ast.Call) and isinstance(n.func,ast.Name) and n.func.id in funcs and not n.keywords and len(n.args) in (1,2):
+            return funcs[n.func.id](*(ev(x) for x in n.args))
+        raise ValueError('عبارت شامل عملگر یا تابع پشتیبانی‌نشده است')
+    if sum(1 for _ in ast.walk(tree))>100: raise ValueError('عبارت بیش از حد پیچیده است')
+    result=ev(tree.body)
+    if not math.isfinite(result) or abs(result)>1e100: raise ValueError('نتیجه خارج از محدوده است')
+    return {'expression':source,'result':result}
+
+def unit_convert(p):
+    value=number(p['value']); category=p['category']; source=p['from_unit']; target=p['to_unit']
+    units={
+      'length':{'m':1,'km':1000,'cm':.01,'mm':.001,'mi':1609.344,'ft':.3048,'in':.0254},
+      'mass':{'kg':1,'g':.001,'mg':.000001,'lb':.45359237,'oz':.028349523125,'tonne':1000},
+      'volume':{'l':1,'ml':.001,'m3':1000,'gal_us':3.785411784},
+      'area':{'m2':1,'km2':1000000,'cm2':.0001,'ft2':.09290304,'acre':4046.8564224},
+      'speed':{'m_s':1,'km_h':1/3.6,'mph':.44704}
+    }
+    if category=='temperature':
+        if source not in ('C','F','K') or target not in ('C','F','K'): raise ValueError('واحد دما نامعتبر است')
+        c=value if source=='C' else (value-32)*5/9 if source=='F' else value-273.15
+        result=c if target=='C' else c*9/5+32 if target=='F' else c+273.15
+    else:
+        if category not in units or source not in units[category] or target not in units[category]: raise ValueError('واحد یا گروه پشتیبانی نمی‌شود')
+        result=value*Decimal(str(units[category][source]))/Decimal(str(units[category][target]))
+    return {'value':result,'from_unit':source,'to_unit':target,'category':category}
+
+def geometry(p):
+    shape=p['shape']
+    if shape=='circle':
+        r=number(p['radius'])
+        if r<0: raise ValueError('شعاع منفی مجاز نیست')
+        return {'area':Decimal(str(math.pi))*r*r,'circumference':Decimal(str(2*math.pi))*r}
+    if shape=='rectangle':
+        w=number(p['width']); h=number(p['height'])
+        if min(w,h)<0: raise ValueError('ابعاد منفی مجاز نیست')
+        return {'area':w*h,'perimeter':2*(w+h)}
+    if shape=='triangle':
+        a,b,c=[number(p[k]) for k in ('a','b','c')]
+        if min(a,b,c)<=0 or a+b<=c or a+c<=b or b+c<=a: raise ValueError('طول اضلاع مثلث معتبر نیست')
+        semi=(a+b+c)/2
+        return {'area':Decimal(str(math.sqrt(float(semi*(semi-a)*(semi-b)*(semi-c))))),'perimeter':a+b+c}
+    if shape=='cube':
+        a=number(p['side'])
+        if a<0: raise ValueError('ضلع منفی مجاز نیست')
+        return {'surface_area':6*a*a,'volume':a*a*a}
+    raise ValueError('شکل پشتیبانی نمی‌شود')
+
+def interest(p):
+    principal=number(p['principal']); rate=number(p['annual_rate_percent']); years=number(p['years'])
+    frequency=integer(p.get('compounds_per_year',1),1,365)
+    if principal<0 or rate<0 or years<0: raise ValueError('مقادیر منفی مجاز نیست')
+    mode=p['mode']
+    if mode=='simple': total=principal*(1+rate/100*years)
+    elif mode=='compound': total=principal*(1+rate/(100*frequency))**(frequency*years)
+    else: raise ValueError('نوع سود نامعتبر است')
+    return {'principal':principal,'total':total,'interest':total-principal,'mode':mode}
+
+def tax_discount(p):
+    amount=number(p['amount']); discount=number(p.get('discount_percent',0)); tax=number(p.get('tax_percent',0))
+    if amount<0 or not 0<=discount<=100 or not 0<=tax<=100: raise ValueError('مبلغ یا درصد نامعتبر است')
+    discount_amount=amount*discount/100; discounted=amount-discount_amount; tax_amount=discounted*tax/100
+    return {'subtotal':amount,'discount_amount':discount_amount,'after_discount':discounted,'tax_amount':tax_amount,'total':discounted+tax_amount}
+
+def xml_format(p):
+    source=t(p,'text')
+    if len(source)>MAX_BYTES or re.search(r'<!DOCTYPE|<!ENTITY',source,re.I): raise ValueError('XML حجیم یا دارای DTD/ENTITY پشتیبانی‌نشده است')
+    try:
+        root=ET.fromstring(source); ET.indent(root,space='  ')
+        return {'xml':ET.tostring(root,encoding='unicode'),'valid':True}
+    except ET.ParseError as exc: raise ValueError('ساختار XML نامعتبر است') from exc
+
+def uuid_ulid(p):
+    kind=p.get('kind','both')
+    out={}
+    if kind in ('uuid','both'): out['uuid']=str(uuid.uuid4())
+    if kind in ('ulid','both'):
+        ms=integer(p.get('timestamp_ms',int(datetime.now(timezone.utc).timestamp()*1000)),0,281474976710655)
+        value=(ms<<80)|secrets.randbits(80); alphabet='0123456789ABCDEFGHJKMNPQRSTVWXYZ'; chars=[]
+        for _ in range(26): chars.append(alphabet[value&31]); value>>=5
+        out['ulid']=''.join(reversed(chars))
+    if kind not in ('uuid','ulid','both'): raise ValueError('نوع شناسه نامعتبر است')
+    return out
+
+def css_gradient(p):
+    angle=number(p.get('angle',90)); colors=p['colors']
+    if not 0<=angle<=360 or not isinstance(colors,list) or not 2<=len(colors)<=10: raise ValueError('زاویه یا تعداد رنگ نامعتبر است')
+    if any(not isinstance(c,str) or not re.fullmatch(r'#[0-9a-fA-F]{6}',c) for c in colors): raise ValueError('رنگ باید HEX شش‌رقمی باشد')
+    return {'css':f'linear-gradient({angle}deg, {", ".join(colors)})'}
+
+def css_shadow(p):
+    x=integer(p['x'], -100,100); y=integer(p['y'],-100,100); blur=integer(p['blur'],0,200); spread=integer(p.get('spread',0),-100,100)
+    color=p.get('color','#000000'); opacity=number(p.get('opacity',0.25)); inset=p.get('inset',False)
+    if not re.fullmatch(r'#[0-9a-fA-F]{6}',color) or not 0<=opacity<=1 or not isinstance(inset,bool): raise ValueError('رنگ، شفافیت یا inset نامعتبر است')
+    rgbv=[int(color[i:i+2],16) for i in (1,3,5)]
+    css=f'{"inset " if inset else ""}{x}px {y}px {blur}px {spread}px rgba({rgbv[0]}, {rgbv[1]}, {rgbv[2]}, {opacity})'
+    return {'box_shadow':css}
+
+def css_radius(p):
+    values=p['values']
+    if not isinstance(values,list) or len(values) not in (1,2,3,4): raise ValueError('یک تا چهار مقدار لازم است')
+    clean=[]
+    for v in values:
+        if not isinstance(v,str) or not re.fullmatch(r'(?:0|(?:\d+(?:\.\d+)?)(?:px|rem|em|%))',v): raise ValueError('مقدار radius نامعتبر است')
+        clean.append(v)
+    return {'border_radius':' '.join(clean)}
+
 TOOLS={
+96:(calculator,{'expression':'sqrt(81)+2**3'},'IMPLEMENTED_QA'),
+99:(unit_convert,{'category':'length','value':1,'from_unit':'km','to_unit':'m'},'IMPLEMENTED_QA'),
+100:(geometry,{'shape':'circle','radius':2},'IMPLEMENTED_QA'),
+101:(interest,{'principal':1000,'annual_rate_percent':12,'years':2,'mode':'compound','compounds_per_year':12},'IMPLEMENTED_QA'),
+103:(tax_discount,{'amount':1000,'discount_percent':10,'tax_percent':9},'IMPLEMENTED_QA'),
+150:(xml_format,{'text':'<root><item>1</item></root>'},'IMPLEMENTED_QA'),
+168:(uuid_ulid,{'kind':'both','timestamp_ms':1700000000000},'IMPLEMENTED_QA'),
+172:(css_gradient,{'angle':90,'colors':['#112233','#aabbcc']},'IMPLEMENTED_QA'),
+173:(css_shadow,{'x':2,'y':4,'blur':8,'spread':0,'color':'#000000','opacity':0.25},'IMPLEMENTED_QA'),
+174:(css_radius,{'values':['8px','12px']},'IMPLEMENTED_QA'),
 6:(csv_xlsx,{'direction':'csv_to_xlsx','text':'name,age\\nAli,30'},'PARTIAL_QA'),
 18:(barcode_svg,{'kind':'EAN13','value':'590123412345'},'PARTIAL_QA'),
 
