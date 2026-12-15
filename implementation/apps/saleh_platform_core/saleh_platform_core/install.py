@@ -15,8 +15,9 @@ def read_utility_requirements():
             f"Expected {EXPECTED_UTILITY_REQUIREMENTS} utility requirements; found {len(rows)}"
         )
     ids = [row["requirement_id"] for row in rows]
-    if len(ids) != len(set(ids)) or any(not item.startswith("SC-UTIL-") for item in ids):
-        raise ValueError("Utility registry contains duplicate or out-of-scope requirement IDs")
+    allowed_prefixes = ("SC-UTIL-", "SC-OSS-", "SC-WEB-")
+    if len(ids) != len(set(ids)) or any(not item.startswith(allowed_prefixes) for item in ids):
+        raise ValueError("Tool registry contains duplicate or out-of-scope requirement IDs")
     return rows
 
 
