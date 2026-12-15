@@ -4,7 +4,7 @@ from saleh_platform_core.utility_engine import TOOLS, run
 
 
 EXPECTED_ENGINE_IDS = {
-    96, 99, 100, 101, 103, 150, 168, 172, 173, 174,
+    96, 99, 100, 101, 103, 150, 168, 172, 173, 174,\n    124, 127, 128,
     6, 18,
     40, 104, 118, 119, 121, 123, 129, 152, 159, 163,
     15, 16, 17, 26, 27, 30, 34, 35, 39, 41, 48, 49,
@@ -17,7 +17,7 @@ EXPECTED_ENGINE_IDS = {
 class TestUtilityEngine(unittest.TestCase):
     def test_exact_engine_coverage(self):
         self.assertEqual(set(TOOLS), EXPECTED_ENGINE_IDS)
-        self.assertEqual(len(TOOLS), 65)
+        self.assertEqual(len(TOOLS), 68)
 
     def test_all_reference_payloads_execute(self):
         for tool_id, (function, example, qa_class) in TOOLS.items():
@@ -129,6 +129,22 @@ class TestUtilityEngine(unittest.TestCase):
 
     def test_calculation_formatting_batch_rejects_invalid_inputs(self):
         invalid=[(96,{"expression":"__import__('os').system('x')"}),(99,{"category":"length","value":1,"from_unit":"m","to_unit":"parsec"}),(100,{"shape":"triangle","a":1,"b":2,"c":9}),(101,{"principal":100,"annual_rate_percent":-1,"years":1,"mode":"simple"}),(103,{"amount":100,"discount_percent":120}),(150,{"text":"<!DOCTYPE x><x/>"}),(168,{"kind":"bad"}),(172,{"angle":500,"colors":["red","blue"]}),(173,{"x":1,"y":2,"blur":3,"color":"red"}),(174,{"values":["auto"]})]
+        for tool_id,payload in invalid:
+            with self.subTest(tool_id=tool_id), self.assertRaises((ValueError, KeyError)):
+                run(tool_id,payload)
+
+
+    def test_text_processing_sample_and_markdown_batch(self):
+        self.assertEqual(run(124, {"text":"b\\na\\nb","mode":"unique_lines"})["text"], "b\\na")
+        self.assertEqual(run(124, {"text":"  a   b  ","mode":"normalize_whitespace"})["text"], "a b")
+        self.assertEqual(run(127, {"language":"en","paragraphs":2})["paragraphs"], 2)
+        rendered=run(128, {"text":"# Title\\n\\n**Safe** and *simple*"})
+        self.assertIn("<h1>Title</h1>", rendered["html"])
+        self.assertIn("<strong>Safe</strong>", rendered["html"])
+        self.assertIn("&lt;script&gt;", run(128, {"text":"<script>alert(1)</script>"})["html"])
+
+    def test_text_processing_sample_and_markdown_reject_invalid(self):
+        invalid=[(124,{"text":"x","mode":"execute"}),(127,{"language":"xx","paragraphs":1}),(127,{"language":"fa","paragraphs":0})]
         for tool_id,payload in invalid:
             with self.subTest(tool_id=tool_id), self.assertRaises((ValueError, KeyError)):
                 run(tool_id,payload)
