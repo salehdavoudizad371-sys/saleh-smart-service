@@ -4,6 +4,7 @@ from saleh_platform_core.utility_engine import TOOLS, run
 
 
 EXPECTED_ENGINE_IDS = {
+    6, 18,
     40, 104, 118, 119, 121, 123, 129, 152, 159, 163,
     15, 16, 17, 26, 27, 30, 34, 35, 39, 41, 48, 49,
     97, 98, 116, 125, 126, 130, 145, 149, 151, 154,
@@ -15,7 +16,7 @@ EXPECTED_ENGINE_IDS = {
 class TestUtilityEngine(unittest.TestCase):
     def test_exact_engine_coverage(self):
         self.assertEqual(set(TOOLS), EXPECTED_ENGINE_IDS)
-        self.assertEqual(len(TOOLS), 53)
+        self.assertEqual(len(TOOLS), 55)
 
     def test_all_reference_payloads_execute(self):
         for tool_id, (function, example, qa_class) in TOOLS.items():
@@ -86,6 +87,30 @@ class TestUtilityEngine(unittest.TestCase):
         for tool_id,payload in invalid:
             with self.subTest(tool_id=tool_id), self.assertRaises((ValueError, KeyError)):
                 run(tool_id,payload)
+
+
+    def test_csv_xlsx_and_barcode_batch(self):
+        converted = run(6, {"direction":"csv_to_xlsx","text":"name,age\\nAli,30"})
+        self.assertTrue(converted["base64"])
+        self.assertEqual(converted["rows"], 2)
+        restored = run(6, {"direction":"xlsx_to_csv","base64":converted["base64"]})
+        self.assertEqual(restored["text"], "name,age\\r\\nAli,30\\r\\n")
+        ean = run(18, {"kind":"EAN13","value":"590123412345"})
+        self.assertEqual(ean["value"], "5901234123457")
+        self.assertIn("<svg", ean["svg"])
+        code39 = run(18, {"kind":"CODE39","value":"SALEH-39"})
+        self.assertIn("<rect", code39["svg"])
+
+    def test_csv_xlsx_and_barcode_reject_invalid_inputs(self):
+        for payload in [
+            {"direction":"csv_to_xlsx","text":""},
+            {"direction":"xlsx_to_csv","base64":"bm90LXppcA=="},
+        ]:
+            with self.subTest(payload=payload), self.assertRaises((ValueError, KeyError)):
+                run(6,payload)
+        with self.assertRaises(ValueError): run(18,{"kind":"EAN13","value":"5901234123458"})
+        with self.assertRaises(ValueError): run(18,{"kind":"CODE39","value":"bad?"})
+        with self.assertRaises(ValueError): run(18,{"kind":"CODE128","value":"123"})
 
     def test_unimplemented_requirement_is_rejected(self):
         with self.assertRaises(ValueError):
