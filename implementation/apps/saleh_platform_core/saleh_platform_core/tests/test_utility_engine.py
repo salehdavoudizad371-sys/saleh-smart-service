@@ -90,11 +90,11 @@ class TestUtilityEngine(unittest.TestCase):
 
 
     def test_csv_xlsx_and_barcode_batch(self):
-        converted = run(6, {"direction":"csv_to_xlsx","text":"name,age\\nAli,30"})
+        converted = run(6, {"direction":"csv_to_xlsx","text":"name,age\nAli,30"})
         self.assertTrue(converted["base64"])
         self.assertEqual(converted["rows"], 2)
         restored = run(6, {"direction":"xlsx_to_csv","base64":converted["base64"]})
-        self.assertEqual(restored["text"], "name,age\\r\\nAli,30\\r\\n")
+        self.assertEqual(restored["text"], "name,age\r\\nAli,30\\r\\n")
         ean = run(18, {"kind":"EAN13","value":"590123412345"})
         self.assertEqual(ean["value"], "5901234123457")
         self.assertIn("<svg", ean["svg"])
