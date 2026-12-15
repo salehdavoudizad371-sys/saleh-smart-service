@@ -1,0 +1,11 @@
+{% extends "templates/web.html" %}
+{% block page_content %}
+<main class="container" dir="rtl">
+  <h1>ابزارهای کاربردی صالح</h1>
+  {% if tools %}
+    <ul>{% for tool in tools %}<li>{{ tool.title }} <small>{{ tool.requirement_id }}</small></li>{% endfor %}</ul>
+  {% else %}
+    <p>ابزاری هنوز مجوز فعال‌سازی اجرایی دریافت نکرده است. ابزارهای دارای آزمون QA تا زمان پذیرش در Frappe غیرفعال‌اند.</p>
+  {% endif %}
+</main>
+{% endblock %}
