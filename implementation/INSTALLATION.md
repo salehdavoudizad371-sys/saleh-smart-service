@@ -13,6 +13,6 @@ This source tree is a recovered utility-only subset. It does not contain the sep
 4. Verify counts:
    `bench --site <site> execute saleh_platform_core.install.verify_utility_seed_counts`.
 
-The seed operation creates metadata records only. All records remain disabled and not runtime-verified. It does not activate tools or enable site-level execution. Runtime execution requires separate testing, acceptance, explicit per-tool enablement, and the site configuration flag `saleh_utility_runtime_enabled`.
+After installation, the public catalog is available at `/tools` and lists all 211 records with their historical QA class and runtime state. The seed operation creates metadata records only. All records remain disabled and not runtime-verified. It does not activate tools or enable site-level execution. Runtime execution requires separate testing, acceptance, explicit per-tool enablement, and the site configuration flag `saleh_utility_runtime_enabled`.
 
 No production deployment or runtime acceptance is claimed by this repository publication.
