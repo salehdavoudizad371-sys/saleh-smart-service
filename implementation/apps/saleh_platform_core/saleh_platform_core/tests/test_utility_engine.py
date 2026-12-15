@@ -94,7 +94,7 @@ class TestUtilityEngine(unittest.TestCase):
         self.assertTrue(converted["base64"])
         self.assertEqual(converted["rows"], 2)
         restored = run(6, {"direction":"xlsx_to_csv","base64":converted["base64"]})
-        self.assertEqual(restored["text"], "name,age\r\\nAli,30\\r\\n")
+        self.assertEqual(restored["text"], "name,age\r\nAli,30\r\n")
         ean = run(18, {"kind":"EAN13","value":"590123412345"})
         self.assertEqual(ean["value"], "5901234123457")
         self.assertIn("<svg", ean["svg"])
