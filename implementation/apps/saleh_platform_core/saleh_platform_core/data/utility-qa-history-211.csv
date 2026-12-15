@@ -94,14 +94,14 @@ SC-UTIL-092,ترکیب عکس‌ها با هم چیدمان عمودی، افق�
 SC-UTIL-093,حذف پس‌زمینه از عکس ساخت PNG شفاف برای محصول و پرتره,PENDING_IMPLEMENTATION,false,false
 SC-UTIL-094,تبدیل HEIC به JPG مخصوص عکس‌های آیفون و HEIF,PENDING_IMPLEMENTATION,false,false
 SC-UTIL-099,کوتاه‌کننده لینک و مدیریت؛ ساخت لینک کوتاه، QR، آمار کلیک و مدیریت مقصد,PENDING_IMPLEMENTATION,false,false
-SC-OSS-CAND-001,ماشین‌حساب پیشرفته,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-001,ماشین‌حساب پیشرفته,IMPLEMENTED_QA,false,false
 SC-OSS-CAND-005,آمار و میانگین,IMPLEMENTED_QA,false,false
 SC-OSS-CAND-006,محاسبات درصد,IMPLEMENTED_QA,false,false
-SC-OSS-CAND-009,تبدیل واحدهای اندازه‌گیری,PENDING_IMPLEMENTATION,false,false
-SC-OSS-CAND-010,محاسبات هندسی,PENDING_IMPLEMENTATION,false,false
-SC-OSS-CAND-016,سود ساده و مرکب سپرده,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-009,تبدیل واحدهای اندازه‌گیری,IMPLEMENTED_QA,false,false
+SC-OSS-CAND-010,محاسبات هندسی,IMPLEMENTED_QA,false,false
+SC-OSS-CAND-016,سود ساده و مرکب سپرده,IMPLEMENTED_QA,false,false
 SC-OSS-CAND-017,محاسبه بدهی متناسب با تورم,PENDING_IMPLEMENTATION,false,false
-SC-OSS-CAND-019,محاسبه مالیات و تخفیف,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-019,محاسبه مالیات و تخفیف,IMPLEMENTED_QA,false,false
 SC-OSS-CAND-021,ثبت و مدیریت هزینه‌ها,IMPLEMENTED_QA,false,false
 SC-OSS-CAND-022,محاسبه حقوق، بیمه، مالیات و عیدی ۱۴۰۵,PENDING_IMPLEMENTATION,false,false
 SC-OSS-CAND-023,فاکتورساز، پیش‌فاکتور و رسید,PENDING_IMPLEMENTATION,false,false
@@ -148,7 +148,7 @@ SC-OSS-CAND-076,تبدیل گفتار به متن با Whisper,PENDING_IMPLEMENT
 SC-OSS-CAND-077,تبدیل متن به گفتار فارسی با Piper,PENDING_IMPLEMENTATION,false,false
 SC-OSS-CAND-078,تولید فرکانس و سانسور صوت,PENDING_IMPLEMENTATION,false,false
 SC-UTIL-102,قالب‌بندی JSON,IMPLEMENTED_QA,false,false
-SC-UTIL-103,قالب‌بندی XML,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-103,قالب‌بندی XML,IMPLEMENTED_QA,false,false
 SC-UTIL-104,تبدیل نویسه‌های HTML,IMPLEMENTED_QA,false,false
 SC-OSS-CAND-082,آزمون عبارات Regex,IMPLEMENTED_QA,false,false
 SC-OSS-CAND-083,تحلیل دستورات Cron,PENDING_IMPLEMENTATION,false,false
@@ -166,13 +166,13 @@ SC-UTIL-106,محاسبه Hash,IMPLEMENTED_QA,false,false
 SC-OSS-CAND-102,رمزنگاری AES-256-GCM,PENDING_IMPLEMENTATION,false,false
 SC-OSS-CAND-103,تحلیل توکن JWT,PENDING_IMPLEMENTATION,false,false
 SC-OSS-CAND-104,تولید کلیدهای RSA و ECC,PENDING_IMPLEMENTATION,false,false
-SC-OSS-CAND-106,تولید شناسه UUID و ULID,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-106,تولید شناسه UUID و ULID,IMPLEMENTED_QA,false,false
 SC-OSS-CAND-107,تبدیل فرمت رنگ,PARTIAL_QA,false,false
 SC-OSS-CAND-108,بررسی کنتراست و دسترس‌پذیری,IMPLEMENTED_QA,false,false
 SC-OSS-CAND-109,شبیه‌سازی کوررنگی,PENDING_IMPLEMENTATION,false,false
-SC-OSS-CAND-110,تولید گرادیان CSS,PENDING_IMPLEMENTATION,false,false
-SC-OSS-CAND-111,تولید سایه CSS,PENDING_IMPLEMENTATION,false,false
-SC-OSS-CAND-112,تولید گوشه‌های گرد CSS,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-110,تولید گرادیان CSS,IMPLEMENTED_QA,false,false
+SC-OSS-CAND-111,تولید سایه CSS,IMPLEMENTED_QA,false,false
+SC-OSS-CAND-112,تولید گوشه‌های گرد CSS,IMPLEMENTED_QA,false,false
 SC-OSS-CAND-113,محاسبه نسبت ابعاد,IMPLEMENTED_QA,false,false
 SC-OSS-CAND-114,تبدیل PX و REM,IMPLEMENTED_QA,false,false
 SC-OSS-CAND-115,پیش‌نمایش SVG,PENDING_IMPLEMENTATION,false,false
