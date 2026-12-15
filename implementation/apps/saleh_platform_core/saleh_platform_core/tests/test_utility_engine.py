@@ -26,7 +26,7 @@ class TestUtilityEngine(unittest.TestCase):
 
     def test_partial_qa_classification_is_exact(self):
         partial = {tool_id for tool_id, item in TOOLS.items() if item[2] == "PARTIAL_QA"}
-        self.assertEqual(partial, {15, 17, 34, 48, 169})
+        self.assertEqual(partial, {6, 15, 17, 18, 34, 48, 169})
 
     def test_text_count(self):
         result = run(30, {"text": "hello world"})
