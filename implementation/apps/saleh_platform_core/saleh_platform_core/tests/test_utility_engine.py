@@ -1,9 +1,30 @@
 import unittest
 
-from saleh_platform_core.utility_engine import run
+from saleh_platform_core.utility_engine import TOOLS, run
+
+
+EXPECTED_ENGINE_IDS = {
+    15, 16, 17, 26, 27, 30, 34, 35, 39, 41, 48, 49,
+    97, 98, 116, 125, 126, 130, 145, 149, 151, 154,
+    155, 160, 164, 169, 170, 175, 176, 181,
+}
 
 
 class TestUtilityEngine(unittest.TestCase):
+    def test_exact_engine_coverage(self):
+        self.assertEqual(set(TOOLS), EXPECTED_ENGINE_IDS)
+        self.assertEqual(len(TOOLS), 30)
+
+    def test_all_30_reference_payloads_execute(self):
+        for tool_id, (function, example, qa_class) in TOOLS.items():
+            with self.subTest(tool_id=tool_id, qa_class=qa_class):
+                result = run(tool_id, example)
+                self.assertIsNotNone(result)
+
+    def test_partial_qa_classification_is_exact(self):
+        partial = {tool_id for tool_id, item in TOOLS.items() if item[2] == "PARTIAL_QA"}
+        self.assertEqual(partial, {15, 17, 34, 48, 169})
+
     def test_text_count(self):
         result = run(30, {"text": "hello world"})
         self.assertEqual(result["words"], 2)
