@@ -34,14 +34,11 @@ def run_utility(requirement_id, payload):
     if not doc.enabled or not doc.runtime_verified or doc.implementation_status != "RUNTIME_VERIFIED":
         frappe.throw(_("This utility has not passed runtime acceptance"), frappe.PermissionError)
 
-    # The recovered engine maps only SC-UTIL numeric IDs. SC-WEB and other
-    # requirement families must never fall through to a coincident numeric ID.
-    if not requirement_id.startswith("SC-UTIL-"):
-        frappe.throw(_("No isolated runtime implementation exists for this requirement family"), frappe.ValidationError)
-    suffix = requirement_id.rsplit("-", 1)[-1]
-    if not suffix.isdigit():
-        frappe.throw(_("Invalid utility requirement ID"), frappe.ValidationError)
-    engine_id = int(suffix)
+    # Use the stable global engine index seeded from the ordered 211-row registry.
+    # Never derive an engine function ID from a family-local suffix (SC-UTIL/SC-OSS/SC-WEB).
+    engine_id = int(doc.engine_index or 0)
+    if engine_id < 1:
+        frappe.throw(_("Invalid utility engine index"), frappe.ValidationError)
     payload_obj = json.loads(payload) if isinstance(payload, str) else payload
     if not isinstance(payload_obj, dict):
         frappe.throw(_("Payload must be a JSON object"), frappe.ValidationError)
