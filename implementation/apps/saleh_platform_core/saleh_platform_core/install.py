@@ -1,18 +1,37 @@
 from pathlib import Path
 import csv
+
 import frappe
 
 DATA_DIR = Path(__file__).resolve().parent / "data"
+EXPECTED_UTILITY_REQUIREMENTS = 211
+
 
 def read_utility_requirements():
     with (DATA_DIR / "tools.csv").open("r", encoding="utf-8-sig", newline="") as stream:
-        return list(csv.DictReader(stream))
+        rows = list(csv.DictReader(stream))
+    if len(rows) != EXPECTED_UTILITY_REQUIREMENTS:
+        raise ValueError(
+            f"Expected {EXPECTED_UTILITY_REQUIREMENTS} utility requirements; found {len(rows)}"
+        )
+    ids = [row["requirement_id"] for row in rows]
+    if len(ids) != len(set(ids)) or any(not item.startswith("SC-UTIL-") for item in ids):
+        raise ValueError("Utility registry contains duplicate or out-of-scope requirement IDs")
+    return rows
+
 
 def seed_utility_requirements():
     inserted = 0
     rows = read_utility_requirements()
     for row in rows:
         req_id = row["requirement_id"]
+        # Preserve the source's prior QA declaration as historical metadata only.
+        # It never enables execution or asserts current runtime acceptance.
+        prior_qa = (
+            "IMPLEMENTED_QA"
+            if row.get("baseline_status") == "engine_tested_qa_only"
+            else "PENDING_IMPLEMENTATION"
+        )
         if frappe.db.exists("Utility Capability", {"requirement_id": req_id}):
             continue
         frappe.get_doc({
@@ -20,16 +39,20 @@ def seed_utility_requirements():
             "requirement_id": req_id,
             "title": row["capability_requirement"],
             "engine_scope": row["engine_scope"],
-            "prior_qa_status": "PENDING_IMPLEMENTATION",
+            "prior_qa_status": prior_qa,
             "implementation_status": "REQUIREMENT_ONLY",
             "enabled": 0,
             "runtime_verified": 0,
             "risk_class": "MEDIUM",
-            "implementation_notes": "Current 2026-12-10 registry metadata only. Runtime acceptance is not implied."
+            "implementation_notes": (
+                "Prior QA label is historical registry metadata only. "
+                "Current runtime acceptance has not been established."
+            )
         }).insert(ignore_permissions=True)
         inserted += 1
     frappe.db.commit()
     return {"total": len(rows), "inserted": inserted}
+
 
 def verify_utility_seed_counts():
     return {
