@@ -1,0 +1,24 @@
+{
+  "doctype": "DocType",
+  "name": "Utility Run Audit",
+  "module": "Platform Core",
+  "custom": 0,
+  "autoname": "hash",
+  "engine": "InnoDB",
+  "istable": 0,
+  "issingle": 0,
+  "editable_grid": 0,
+  "track_changes": 1,
+  "allow_rename": 0,
+  "field_order": ["tool_requirement", "executed_by", "executed_at", "status", "duration_ms", "result_sha256", "error_code"],
+  "fields": [
+    {"fieldname": "tool_requirement", "label": "نیازمندی ابزار", "fieldtype": "Link", "options": "Utility Capability", "reqd": 1, "in_list_view": 1},
+    {"fieldname": "executed_by", "label": "کاربر اجراکننده", "fieldtype": "Link", "options": "User", "reqd": 1},
+    {"fieldname": "executed_at", "label": "زمان اجرا", "fieldtype": "Datetime", "reqd": 1},
+    {"fieldname": "status", "label": "نتیجه", "fieldtype": "Select", "options": "SUCCESS\nFAILED\nBLOCKED", "reqd": 1},
+    {"fieldname": "duration_ms", "label": "مدت اجرا (ms)", "fieldtype": "Int"},
+    {"fieldname": "result_sha256", "label": "هش خروجی", "fieldtype": "Data"},
+    {"fieldname": "error_code", "label": "کد خطا", "fieldtype": "Data"}
+  ],
+  "permissions": [{"role": "System Manager", "read": 1, "write": 1, "create": 1, "delete": 1, "report": 1, "export": 1, "share": 0}]
+}
