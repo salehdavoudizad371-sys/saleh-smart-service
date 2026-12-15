@@ -28,7 +28,7 @@ assert len(coverage_rows) == 211, f"expected 211 coverage rows, got {len(coverag
 assert {row["requirement_id"] for row in rows} == {row["requirement_id"] for row in coverage_rows}
 assert {int(row["engine_index"]) for row in coverage_rows} == set(indices)
 mapped = sum(row["isolated_engine_function_present"].lower() == "true" for row in coverage_rows)
-assert mapped == 30, f"expected 30 mapped engine functions, got {mapped}"
+assert mapped == 43, f"expected 43 mapped engine functions, got {mapped}"
 qa_counts = {}
 for row in coverage_rows:
     qa_counts[row["isolated_engine_qa_class"]] = qa_counts.get(row["isolated_engine_qa_class"], 0) + 1
