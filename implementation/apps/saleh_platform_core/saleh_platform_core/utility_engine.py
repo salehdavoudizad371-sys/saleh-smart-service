@@ -150,9 +150,122 @@ def print_size(p):
     w=integer(p['width_px'],1,100000);h=integer(p['height_px'],1,100000);return {str(dpi):{'width_cm':w*2.54/dpi,'height_cm':h*2.54/dpi} for dpi in (150,200,300)}
 def contact(p):
     s=t(p);return {'emails':sorted(set(re.findall(r'[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}',s))), 'urls':sorted(set(x.rstrip('.,؛،)') for x in re.findall(r'https?://[^\s<>]+',s))), 'phones_candidates':sorted(set(re.findall(r'(?<!\d)(?:\+98|0098|0)?9\d{9}(?!\d)',digits({'text':s,'target':'en'}))))}
+
+def loan(p):
+    principal=number(p['principal']); annual=number(p['annual_rate_percent']); months=integer(p['months'],1,600)
+    if principal<=0 or annual<0: raise ValueError('مبلغ یا نرخ نامعتبر')
+    rate=annual/1200
+    payment=principal/months if rate==0 else principal*rate/(1-(1+rate)**(-months))
+    balance=principal; schedule=[]
+    for month in range(1,months+1):
+        interest=balance*rate; principal_paid=min(balance,payment-interest); balance=max(Decimal('0'),balance-principal_paid)
+        schedule.append({'month':month,'payment':payment if month<months else principal_paid+interest,'principal':principal_paid,'interest':interest,'balance':balance})
+    return {'monthly_payment':schedule[0]['payment'],'total_payment':sum((x['payment'] for x in schedule),Decimal('0')),'total_interest':sum((x['interest'] for x in schedule),Decimal('0')),'schedule':schedule}
+
+def rent_convert(p):
+    deposit=number(p['deposit']); monthly_rent=number(p['monthly_rent']); rate=number(p['monthly_rate_percent'])
+    if min(deposit,monthly_rent)<0 or rate<=0: raise ValueError('مقادیر نامعتبر')
+    deposit_equivalent=deposit*rate/100
+    return {'deposit_to_monthly_rent':deposit_equivalent,'monthly_rent_to_deposit':monthly_rent/(rate/100),'combined_monthly_equivalent':monthly_rent+deposit_equivalent}
+
+def rial_toman(p):
+    amount=number(p['amount']); direction=p['direction']
+    if amount<0: raise ValueError('مبلغ منفی مجاز نیست')
+    if direction=='rial_to_toman': result=amount/10
+    elif direction=='toman_to_rial': result=amount*10
+    else: raise ValueError('جهت تبدیل نامعتبر')
+    return {'amount':result,'unit':'toman' if direction=='rial_to_toman' else 'rial'}
+
+def split_amount(p):
+    amount=number(p['amount']); weights=p['weights']
+    if amount<0 or not isinstance(weights,list) or not 1<=len(weights)<=100: raise ValueError('ورودی نامعتبر')
+    vals=[number(x) for x in weights]
+    if any(x<0 for x in vals) or sum(vals)<=0: raise ValueError('وزن‌ها باید نامنفی و مجموعشان مثبت باشد')
+    shares=[amount*x/sum(vals) for x in vals]
+    return {'shares':shares,'total':sum(shares,Decimal('0')),'unallocated':amount-sum(shares,Decimal('0'))}
+
+def commission(p):
+    base=number(p['base']); rate=number(p['rate_percent']); bonus=number(p.get('bonus',0)); deductions=number(p.get('deductions',0))
+    if min(base,rate,bonus,deductions)<0: raise ValueError('مقادیر منفی مجاز نیست')
+    gross=base*rate/100+bonus
+    return {'commission':base*rate/100,'bonus':bonus,'deductions':deductions,'net':gross-deductions}
+
+def hourly_pay(p):
+    hours=number(p['regular_hours']); overtime=number(p['overtime_hours']); rate=number(p['hourly_rate']); multiplier=number(p.get('overtime_multiplier',1.4))
+    if min(hours,overtime,rate)<0 or multiplier<0: raise ValueError('مقادیر نامعتبر')
+    return {'regular_pay':hours*rate,'overtime_pay':overtime*rate*multiplier,'total_pay':hours*rate+overtime*rate*multiplier}
+
+def late_penalty(p):
+    base=number(p['base_amount']); days=integer(p['days'],0,36500); daily=number(p['daily_rate_percent']); cap=number(p.get('cap_percent',100))
+    if base<0 or daily<0 or not 0<=cap<=10000: raise ValueError('مقادیر نامعتبر')
+    raw=base*daily/100*days; penalty=min(raw,base*cap/100)
+    return {'uncapped_penalty':raw,'penalty':penalty,'total':base+penalty,'capped':penalty<raw}
+
+def margin(p):
+    cost=number(p['cost']); price=number(p['selling_price'])
+    if cost<0 or price<=0: raise ValueError('مقادیر نامعتبر')
+    profit=price-cost
+    return {'profit':profit,'markup_percent':(profit/cost*100 if cost else None),'margin_percent':profit/price*100}
+
+def service_price(p):
+    cost=number(p['direct_cost']); overhead=number(p['overhead']); discount=number(p.get('discount_percent',0)); profit=number(p.get('profit_percent',0))
+    if min(cost,overhead)<0 or not 0<=discount<=100 or profit<0: raise ValueError('مقادیر نامعتبر')
+    subtotal=cost+overhead; before_discount=subtotal*(1+profit/100); final=before_discount*(1-discount/100)
+    return {'cost_total':subtotal,'price_before_discount':before_discount,'discount_amount':before_discount*discount/100,'final_price':final,'profit_after_discount':final-subtotal}
+
+def roi(p):
+    investment=number(p['investment']); net_profit=number(p['net_profit']); period=number(p.get('period_months',0))
+    if investment<=0 or period<0: raise ValueError('مقادیر نامعتبر')
+    return {'roi_percent':net_profit/investment*100,'net_profit':net_profit,'payback_months':investment/(net_profit/period) if net_profit>0 and period>0 else None}
+
+def depreciation(p):
+    cost=number(p['cost']); salvage=number(p['salvage_value']); years=integer(p['useful_life_years'],1,100)
+    if cost<0 or salvage<0 or salvage>cost: raise ValueError('ارزش اسقاط باید بین صفر و بهای اولیه باشد')
+    annual=(cost-salvage)/years
+    return {'annual_depreciation':annual,'monthly_depreciation':annual/12,'book_values':[cost-annual*y for y in range(1,years+1)]}
+
+def cashflow(p):
+    rows=p['months']
+    if not isinstance(rows,list) or not 1<=len(rows)<=600: raise ValueError('فهرست ماه‌ها نامعتبر')
+    balance=number(p.get('opening_balance',0)); out=[]; minimum=balance
+    for i,row in enumerate(rows,1):
+        income=number(row['income']); expense=number(row['expense'])
+        if min(income,expense)<0: raise ValueError('درآمد و هزینه باید نامنفی باشند')
+        balance+=income-expense; minimum=min(minimum,balance)
+        out.append({'month':i,'net':income-expense,'closing_balance':balance,'deficit':balance<0})
+    return {'months':out,'closing_balance':balance,'minimum_balance':minimum,'has_deficit':any(x['deficit'] for x in out)}
+
+def reconcile(p):
+    left=p['left']; right=p['right']
+    if not isinstance(left,list) or not isinstance(right,list) or len(left)>10000 or len(right)>10000: raise ValueError('فهرست نامعتبر')
+    def index(rows):
+        result={}
+        for row in rows:
+            key=str(row['id'])
+            if key in result: raise ValueError('شناسه تکراری در یک منبع')
+            result[key]=number(row['amount'])
+        return result
+    a=index(left); b=index(right); keys=sorted(set(a)|set(b))
+    return {'matched':[k for k in keys if k in a and k in b and a[k]==b[k]],'amount_mismatch':[{'id':k,'left':a[k],'right':b[k]} for k in keys if k in a and k in b and a[k]!=b[k]],'left_only':[k for k in keys if k in a and k not in b],'right_only':[k for k in keys if k in b and k not in a]}
+
 # Exact or bounded functions. A bounded function must not be marked full requirement coverage.
 # id: (function, example, scope)
 TOOLS={
+
+52:(loan,{'principal':100000,'annual_rate_percent':12,'months':12},'IMPLEMENTED_QA'),
+54:(rent_convert,{'deposit':100000000,'monthly_rent':1000000,'monthly_rate_percent':3},'IMPLEMENTED_QA'),
+55:(rial_toman,{'amount':100000,'direction':'rial_to_toman'},'IMPLEMENTED_QA'),
+56:(split_amount,{'amount':100,'weights':[1,2,1]},'IMPLEMENTED_QA'),
+57:(commission,{'base':1000,'rate_percent':5,'bonus':50,'deductions':10},'IMPLEMENTED_QA'),
+58:(hourly_pay,{'regular_hours':160,'overtime_hours':10,'hourly_rate':100,'overtime_multiplier':1.4},'IMPLEMENTED_QA'),
+59:(late_penalty,{'base_amount':1000,'days':10,'daily_rate_percent':1,'cap_percent':20},'IMPLEMENTED_QA'),
+60:(margin,{'cost':80,'selling_price':100},'IMPLEMENTED_QA'),
+61:(service_price,{'direct_cost':100,'overhead':20,'profit_percent':25,'discount_percent':10},'IMPLEMENTED_QA'),
+62:(roi,{'investment':1000,'net_profit':200,'period_months':12},'IMPLEMENTED_QA'),
+63:(depreciation,{'cost':1200,'salvage_value':200,'useful_life_years':5},'IMPLEMENTED_QA'),
+64:(cashflow,{'opening_balance':0,'months':[{'income':100,'expense':70},{'income':50,'expense':90}]},'IMPLEMENTED_QA'),
+65:(reconcile,{'left':[{'id':'a','amount':10}],'right':[{'id':'a','amount':10}]},'IMPLEMENTED_QA'),
+
 15:(zip_files,{'files':[{'name':'sample.txt','base64':'aGVsbG8='}]},'PARTIAL_QA'),
 16:(gzip_file,{'base64':'aGVsbG8='},'IMPLEMENTED_QA'),
 17:(diff,{'before':'a\nb','after':'a\nc'},'PARTIAL_QA'),
