@@ -452,6 +452,8 @@ def barcode_svg(p):
 
 
 TOOLS={
+6:(csv_xlsx,{'direction':'csv_to_xlsx','text':'name,age\\nAli,30'},'PARTIAL_QA'),
+18:(barcode_svg,{'kind':'EAN13','value':'590123412345'},'PARTIAL_QA'),
 
 40:(password_strength,{'password':'Example-Password-2026!'},'IMPLEMENTED_QA'),
 104:(expense_summary,{'expenses':[{'category':'office','amount':100},{'category':'travel','amount':50}]},'IMPLEMENTED_QA'),
