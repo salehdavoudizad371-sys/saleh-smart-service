@@ -1,11 +1,33 @@
 {% extends "templates/web.html" %}
 {% block page_content %}
 <main class="container" dir="rtl">
-  <h1>ابزارهای کاربردی صالح</h1>
+  <h1>ابزارها و قابلیت‌های صالح</h1>
+  <p>تعداد قابلیت‌های ثبت‌شده: <strong>{{ total_tools }}</strong></p>
+  <p>نمایش در فهرست به معنی فعال‌بودن یا پذیرش اجرایی نیست. اجرای هر ابزار تا پایان آزمون و تأیید مستقل غیرفعال می‌ماند.</p>
   {% if tools %}
-    <ul>{% for tool in tools %}<li>{{ tool.title }} <small>{{ tool.requirement_id }}</small></li>{% endfor %}</ul>
+    <ol>
+      {% for tool in tools %}
+        <li class="mb-3">
+          <strong>{{ tool.title }}</strong>
+          <small class="d-block text-muted">{{ tool.requirement_id }} · شناسه موتور {{ tool.engine_index }}</small>
+          <small class="d-block">
+            QA قبلی:
+            {% if tool.prior_qa_status == "IMPLEMENTED_QA" %}آزمون موتور کامل
+            {% elif tool.prior_qa_status == "PARTIAL_QA" %}آزمون موتور جزئی
+            {% else %}پیاده‌سازی نشده در موتور بازیابی‌شده{% endif %}
+          </small>
+          <small class="d-block">
+            {% if tool.enabled and tool.runtime_verified and tool.implementation_status == "RUNTIME_VERIFIED" %}
+              پذیرش اجرایی و فعال
+            {% else %}
+              غیرفعال تا تکمیل آزمون و تأیید اجرایی
+            {% endif %}
+          </small>
+        </li>
+      {% endfor %}
+    </ol>
   {% else %}
-    <p>ابزاری هنوز مجوز فعال‌سازی اجرایی دریافت نکرده است. ابزارهای دارای آزمون QA تا زمان پذیرش در Frappe غیرفعال‌اند.</p>
+    <p>هنوز فهرست قابلیت‌ها در این سایت ثبت نشده است. ابتدا مرحله ثبت ۲۱۱ رکورد را طبق راهنمای نصب اجرا کنید.</p>
   {% endif %}
 </main>
 {% endblock %}
