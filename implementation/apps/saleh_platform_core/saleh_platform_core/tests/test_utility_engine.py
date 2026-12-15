@@ -14,7 +14,7 @@ EXPECTED_ENGINE_IDS = {
 class TestUtilityEngine(unittest.TestCase):
     def test_exact_engine_coverage(self):
         self.assertEqual(set(TOOLS), EXPECTED_ENGINE_IDS)
-        self.assertEqual(len(TOOLS), 30)
+        self.assertEqual(len(TOOLS), 43)
 
     def test_all_30_reference_payloads_execute(self):
         for tool_id, (function, example, qa_class) in TOOLS.items():
