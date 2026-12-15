@@ -4,7 +4,7 @@ SC-UTIL-002,X تبدیل PDF به Excel استخراج جدول‌ها و داد
 SC-UTIL-003,تبدیل PDF به عکس JPG، PNG و WebP با کیفیت و DPI دلخواه؛ دانلود تکی یا ZIP,PENDING_IMPLEMENTATION,false,false
 SC-UTIL-004,شناسایی صفحات سفید PDF صفحات احتمالاً سفید را بررسی و شماره صفحات موردنظر برای حذف را مشخص کنید.,PENDING_IMPLEMENTATION,false,false
 SC-UTIL-005,جستجوی هم‌زمان در PDFها جستجوی متن قابل استخراج از چند PDF؛ صفحات اسکن‌شده نیاز به OCR دارند.,PENDING_IMPLEMENTATION,false,false
-SC-UTIL-006,تبدیل CSV و Excel تبدیل CSV به XLSX واقعی یا XLSX به CSV؛ داده‌ها در مرورگر پردازش می‌شوند.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-006,تبدیل CSV و Excel تبدیل CSV به XLSX واقعی یا XLSX به CSV؛ داده‌ها در مرورگر پردازش می‌شوند.,PARTIAL_QA,false,false
 SC-UTIL-007,مقایسه تصویری دو PDF مقایسه ظاهری صفحه‌های دو سند و دریافت تصویر تفاوت‌ها.,PENDING_IMPLEMENTATION,false,false
 SC-UTIL-008,تبدیل PDF به سیاه‌وسفید تبدیل صفحات به خاکستری یا سیاه‌وسفید برای چاپ؛ متن خروجی تصویری است.,PENDING_IMPLEMENTATION,false,false
 SC-UTIL-009,تشخیص صفحات تکراری PDF تشخیص شباهت تصویری صفحات؛ حذف فقط پس از بررسی و انتخاب دستی.,PENDING_IMPLEMENTATION,false,false
@@ -16,7 +16,7 @@ SC-UTIL-014,چیدمان و چاپ مدارک A4 کارت ملی، کارت با
 SC-UTIL-015,ساخت فایل ZIP چند فایل یا یک پوشه را یکجا ZIP کن و فوری دانلود بگیر,PARTIAL_QA,false,false
 SC-UTIL-016,فشرده‌ساز فایل GZIP ساخت GZIP محلی برای فایل‌های عمومی و متنی,IMPLEMENTED_QA,false,false
 SC-UTIL-017,مقایسه حرفه‌ای دو متن نمایش کلمات اضافه، حذف‌شده و تفاوت سطرها,PARTIAL_QA,false,false
-SC-UTIL-018,تولید بارکد قابل چاپ Code 39 و EAN-13 با خروجی SVG و PNG؛ Code 128,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-018,تولید بارکد قابل چاپ Code 39 و EAN-13 با خروجی SVG و PNG؛ Code 128,PARTIAL_QA,false,false
 SC-UTIL-019,استخراج پالت رنگ از عکس ۶ رنگ اصلی با کد HEX و RGB,PENDING_IMPLEMENTATION,false,false
 SC-UTIL-020,اطلاعات پنهان عکس مشاهده EXIF و حذف متادیتا با خروجی تازه,PENDING_IMPLEMENTATION,false,false
 SC-UTIL-021,کنترل هوشمند کیفیت عکس مدارک بررسی فنی نور، وضوح و ابعاد (بدون ادعای پذیرش قطعی سامانه),PENDING_IMPLEMENTATION,false,false
