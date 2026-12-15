@@ -1,0 +1,1 @@
+recursive-include saleh_platform_core *.json *.csv *.html *.js *.css *.md *.txt
