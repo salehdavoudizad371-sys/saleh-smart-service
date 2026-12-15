@@ -10,9 +10,10 @@
   "editable_grid": 0,
   "track_changes": 1,
   "allow_rename": 0,
-  "field_order": ["requirement_id","title","engine_scope","prior_qa_status","implementation_status","enabled","runtime_verified","risk_class","implementation_notes"],
+  "field_order": ["requirement_id","engine_index","title","engine_scope","prior_qa_status","implementation_status","enabled","runtime_verified","risk_class","implementation_notes"],
   "fields": [
     {"fieldname":"requirement_id","label":"شناسه نیازمندی","fieldtype":"Data","reqd":1,"unique":1,"in_list_view":1},
+    {"fieldname":"engine_index","label":"شناسه ترتیبی موتور","fieldtype":"Int","reqd":1,"unique":1,"in_list_view":1},
     {"fieldname":"title","label":"شرح قابلیت موردنیاز","fieldtype":"Data","reqd":1,"in_list_view":1},
     {"fieldname":"engine_scope","label":"دامنه موتور مشترک","fieldtype":"Data"},
     {"fieldname":"prior_qa_status","label":"وضعیت QA قبلی","fieldtype":"Select","options":"PENDING_IMPLEMENTATION\nPARTIAL_QA\nIMPLEMENTED_QA"},
