@@ -4,6 +4,7 @@ from saleh_platform_core.utility_engine import TOOLS, run
 
 
 EXPECTED_ENGINE_IDS = {
+    96, 99, 100, 101, 103, 150, 168, 172, 173, 174,
     6, 18,
     40, 104, 118, 119, 121, 123, 129, 152, 159, 163,
     15, 16, 17, 26, 27, 30, 34, 35, 39, 41, 48, 49,
@@ -16,7 +17,7 @@ EXPECTED_ENGINE_IDS = {
 class TestUtilityEngine(unittest.TestCase):
     def test_exact_engine_coverage(self):
         self.assertEqual(set(TOOLS), EXPECTED_ENGINE_IDS)
-        self.assertEqual(len(TOOLS), 55)
+        self.assertEqual(len(TOOLS), 65)
 
     def test_all_reference_payloads_execute(self):
         for tool_id, (function, example, qa_class) in TOOLS.items():
@@ -111,6 +112,26 @@ class TestUtilityEngine(unittest.TestCase):
         with self.assertRaises(ValueError): run(18,{"kind":"EAN13","value":"5901234123458"})
         with self.assertRaises(ValueError): run(18,{"kind":"CODE39","value":"bad?"})
         with self.assertRaises(ValueError): run(18,{"kind":"CODE128","value":"123"})
+
+
+    def test_calculation_formatting_and_identifier_batch(self):
+        self.assertAlmostEqual(run(96,{"expression":"sqrt(81)+2**3"})["result"],17)
+        self.assertEqual(run(99,{"category":"length","value":1,"from_unit":"km","to_unit":"m"})["value"],1000)
+        self.assertAlmostEqual(float(run(100,{"shape":"circle","radius":2})["area"]),12.56637,places=4)
+        self.assertAlmostEqual(float(run(101,{"principal":1000,"annual_rate_percent":12,"years":1,"mode":"simple"})["total"]),1120)
+        self.assertEqual(run(103,{"amount":1000,"discount_percent":10,"tax_percent":10})["total"],990)
+        self.assertIn("<item>",run(150,{"text":"<root><item>1</item></root>"})["xml"])
+        ids_out=run(168,{"kind":"both","timestamp_ms":1700000000000})
+        self.assertEqual(len(ids_out["uuid"]),36); self.assertEqual(len(ids_out["ulid"]),26)
+        self.assertIn("linear-gradient",run(172,{"angle":90,"colors":["#112233","#aabbcc"]})["css"])
+        self.assertIn("box_shadow",run(173,{"x":2,"y":4,"blur":8}) )
+        self.assertEqual(run(174,{"values":["8px","12px"]})["border_radius"],"8px 12px")
+
+    def test_calculation_formatting_batch_rejects_invalid_inputs(self):
+        invalid=[(96,{"expression":"__import__('os').system('x')"}),(99,{"category":"length","value":1,"from_unit":"m","to_unit":"parsec"}),(100,{"shape":"triangle","a":1,"b":2,"c":9}),(101,{"principal":100,"annual_rate_percent":-1,"years":1,"mode":"simple"}),(103,{"amount":100,"discount_percent":120}),(150,{"text":"<!DOCTYPE x><x/>"}),(168,{"kind":"bad"}),(172,{"angle":500,"colors":["red","blue"]}),(173,{"x":1,"y":2,"blur":3,"color":"red"}),(174,{"values":["auto"]})]
+        for tool_id,payload in invalid:
+            with self.subTest(tool_id=tool_id), self.assertRaises((ValueError, KeyError)):
+                run(tool_id,payload)
 
     def test_unimplemented_requirement_is_rejected(self):
         with self.assertRaises(ValueError):
