@@ -2,32 +2,37 @@
 {% block page_content %}
 <main class="container" dir="rtl">
   <h1>ابزارها و قابلیت‌های صالح</h1>
-  <p>تعداد قابلیت‌های ثبت‌شده: <strong>{{ total_tools }}</strong></p>
+  <p>تعداد قابلیت‌های ثبت‌شده: <strong>{{ total_tools }}</strong> · چهار گروه اصلی</p>
   <p>نمایش در فهرست به معنی فعال‌بودن یا پذیرش اجرایی نیست. اجرای هر ابزار تا پایان آزمون و تأیید مستقل غیرفعال می‌ماند.</p>
   {% if tools %}
-    <ol>
-      {% for tool in tools %}
-        <li class="mb-3">
-          <strong>{{ tool.title }}</strong>
-          <small class="d-block text-muted">{{ tool.requirement_id }} · شناسه موتور {{ tool.engine_index }}</small>
-          <small class="d-block">
-            QA قبلی:
-            {% if tool.prior_qa_status == "IMPLEMENTED_QA" %}آزمون موتور کامل
-            {% elif tool.prior_qa_status == "PARTIAL_QA" %}آزمون موتور جزئی
-            {% else %}پیاده‌سازی نشده در موتور بازیابی‌شده{% endif %}
-          </small>
-          <small class="d-block">
-            {% if tool.enabled and tool.runtime_verified and tool.implementation_status == "RUNTIME_VERIFIED" %}
-              پذیرش اجرایی و فعال
-            {% else %}
-              غیرفعال تا تکمیل آزمون و تأیید اجرایی
-            {% endif %}
-          </small>
-        </li>
-      {% endfor %}
-    </ol>
+    {% for group in tool_groups %}
+      <section class="mb-5">
+        <h2>{{ group.label }} <small class="text-muted">({{ group.tools|length }})</small></h2>
+        <ol>
+          {% for tool in group.tools %}
+            <li class="mb-3">
+              <strong>{{ tool.title }}</strong>
+              <small class="d-block text-muted">{{ tool.requirement_id }} · شناسه موتور {{ tool.engine_index }}</small>
+              <small class="d-block">
+                QA قبلی:
+                {% if tool.prior_qa_status == "IMPLEMENTED_QA" %}آزمون موتور کامل
+                {% elif tool.prior_qa_status == "PARTIAL_QA" %}آزمون موتور جزئی
+                {% else %}پیاده‌سازی نشده در موتور بازیابی‌شده{% endif %}
+              </small>
+              <small class="d-block">
+                {% if tool.enabled and tool.runtime_verified and tool.implementation_status == "RUNTIME_VERIFIED" %}
+                  پذیرش اجرایی و فعال
+                {% else %}
+                  غیرفعال تا تکمیل آزمون و تأیید اجرایی
+                {% endif %}
+              </small>
+            </li>
+          {% endfor %}
+        </ol>
+      </section>
+    {% endfor %}
   {% else %}
-    <p>هنوز فهرست قابلیت‌ها در این سایت ثبت نشده است. ابتدا مرحله ثبت ۲۱۱ رکورد را طبق راهنمای نصب اجرا کنید.</p>
+    <p>هنوز فهرست قابلیت‌ها در این سایت ثبت نشده است. ابتدا چهار گروه را طبق راهنمای نصب ثبت کنید.</p>
   {% endif %}
 </main>
 {% endblock %}
