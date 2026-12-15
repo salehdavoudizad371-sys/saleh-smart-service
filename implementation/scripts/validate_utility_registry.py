@@ -13,6 +13,18 @@ catalog_html = ROOT / "apps" / "saleh_tools" / "saleh_tools" / "www" / "tools.ht
 with registry.open(encoding="utf-8-sig", newline="") as stream:
     rows = list(csv.DictReader(stream))
 assert len(rows) == 211, f"expected 211 registry rows, got {len(rows)}"
+expected_group_counts = {
+    "documents_files": 54,
+    "image_media": 35,
+    "text_data_dev": 59,
+    "calculators_productivity": 63,
+}
+group_counts = {}
+for row in rows:
+    group = row.get("tool_group")
+    assert group in expected_group_counts, f"invalid tool group: {group}"
+    group_counts[group] = group_counts.get(group, 0) + 1
+assert group_counts == expected_group_counts, group_counts
 ids = [row["requirement_id"] for row in rows]
 assert len(ids) == len(set(ids)), "duplicate requirement IDs"
 allowed_prefixes = ("SC-UTIL-", "SC-OSS-", "SC-WEB-")
@@ -49,11 +61,14 @@ with capability_schema.open(encoding="utf-8") as stream:
 with audit_schema.open(encoding="utf-8") as stream:
     audit = json.load(stream)
 assert "engine_index" in capability["field_order"]
+assert "tool_group" in capability["field_order"]
 assert any(field["fieldname"] == "engine_index" for field in capability["fields"])
+assert any(field["fieldname"] == "tool_group" for field in capability["fields"])
 assert any(field["fieldname"] == "tool_requirement" for field in audit["fields"])
 catalog_source = catalog_py.read_text(encoding="utf-8")
 catalog_template = catalog_html.read_text(encoding="utf-8")
 assert "limit_page_length=211" in catalog_source
+assert "tool_groups" in catalog_source and "tool_group" in catalog_source
 assert "filters=" not in catalog_source, "public catalog must not hide unaccepted requirements"
 assert "tool.runtime_verified" in catalog_template and "tool.enabled" in catalog_template
-print(f"PASS: {len(rows)} tool records; {mapped} mapped functions; exact 61/7/143 QA history; schemas valid; all disabled and not runtime-verified.")
+print(f"PASS: {len(rows)} tool records in four groups {group_counts}; {mapped} mapped functions; exact 61/7/143 QA history; schemas valid; all disabled and not runtime-verified.")
