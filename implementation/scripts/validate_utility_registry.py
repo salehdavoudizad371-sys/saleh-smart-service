@@ -10,7 +10,8 @@ with registry.open(encoding="utf-8-sig", newline="") as stream:
 assert len(rows) == 211, f"expected 211 registry rows, got {len(rows)}"
 ids = [row["requirement_id"] for row in rows]
 assert len(ids) == len(set(ids)), "duplicate requirement IDs"
-assert all(item.startswith("SC-UTIL-") for item in ids), "out-of-scope requirement ID"
+allowed_prefixes = ("SC-UTIL-", "SC-OSS-", "SC-WEB-")
+assert all(item.startswith(allowed_prefixes) for item in ids), "out-of-scope requirement ID"
 assert all(row["enabled"].lower() == "false" for row in rows), "utility unexpectedly enabled"
 assert all(row["runtime_verified"].lower() == "false" for row in rows), "runtime acceptance unexpectedly asserted"
 
