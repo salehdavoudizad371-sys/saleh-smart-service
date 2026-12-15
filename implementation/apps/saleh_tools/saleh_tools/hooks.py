@@ -6,5 +6,3 @@ app_email = "not-configured@example.invalid"
 app_license = "MIT"
 app_version = "0.2.1"
 required_apps = ["saleh_platform_core"]
-after_install = "saleh_tools.install.seed"
-after_migrate = "saleh_tools.install.seed"
