@@ -293,7 +293,7 @@ def typing_test(p):
     src=t(p,'source_text'); typed=t(p,'typed_text'); sec=number(p['duration_seconds'])
     if sec<=0: raise ValueError('مدت آزمون باید مثبت باشد')
     correct=sum(a==b for a,b in zip(src,typed)); total=max(len(src),len(typed))
-    return {'characters_typed':len(typed),'correct_characters':correct,'errors':total-correct,'accuracy_percent':correct/total*100 if total else 100,'wpm':len(typed)/5/(sec/60)}
+    return {'characters_typed':len(typed),'correct_characters':correct,'errors':total-correct,'accuracy_percent':correct/total*100 if total else 100,'wpm':float(Decimal(len(typed))/Decimal(5)/(sec/60))}
 
 def language_scores(p):
     if p['exam']=='IELTS':
@@ -309,13 +309,15 @@ def language_scores(p):
 
 def slug(p):
     s=t(p).lower().strip()
-    return re.sub(r'-+','-',re.sub(r'[^a-z0-9\\s-]','',s).replace('_',' ').replace(' ','-')).strip('-')
+    s=re.sub(r'[^a-z0-9 -]',' ',s)
+    return re.sub(r'[- ]+','-',s.replace('_',' ')).strip('-')
 
 def regex_test(p):
     pattern=t(p,'pattern'); source=t(p,'text')
     if len(pattern)>1000: raise ValueError('عبارت منظم بیش از حد طولانی است')
     flags=(re.IGNORECASE if p.get('ignore_case',False) else 0)|(re.MULTILINE if p.get('multiline',False) else 0)
-    rx=re.compile(pattern,flags)
+    try: rx=re.compile(pattern,flags)
+    except re.error as exc: raise ValueError('عبارت منظم نامعتبر است') from exc
     matches=[{'match':m.group(0),'start':m.start(),'end':m.end(),'groups':m.groups()} for m in list(rx.finditer(source))[:1000]]
     return {'valid':True,'match_count':len(matches),'matches':matches,'truncated':len(matches)==1000}
 
