@@ -9,6 +9,8 @@ This public repository contains the current 211-row utility registry and a recov
 - `implementation/INSTALLATION.md` — local installation and seeding instructions.
 - `implementation/RECOVERED-PACKAGE-SCOPE.md` — exact recovery and verification boundaries.
 - `implementation/UTILITY-ENGINE-COVERAGE-211.csv` — per-tool implementation/QA coverage for all 211 requirements.
+- `implementation/apps/saleh_platform_core/saleh_platform_core/data/utility-qa-history-211.csv` — per-tool historical QA class, explicitly separate from runtime acceptance.
+- `/tools` — Frappe catalog page that lists all 211 capabilities and their current QA/runtime state after installation.
 
 ## Scope boundary
 - The separate 632 internet-service domain is excluded.
