@@ -13,7 +13,7 @@ This directory contains the recovered utility-only Frappe implementation.
 - The separate 632 internet-service domain is not included.
 - No service candidate data, service candidate DocTypes, service APIs, service seed logic, or service routes are included.
 - All 211 utility records seed disabled and not runtime-verified.
-- The recovered engine maps 30 requirement IDs only; the remaining 181 have no implementation in this recovered engine.
+- The recovered engine maps 53 requirement IDs (48 full QA, 5 partial QA); the remaining 158 have no implementation in this recovered engine.
 - Historical QA labels are metadata only and are not runtime acceptance.
 - No deployment, local Frappe installation, or production acceptance is claimed.
 
