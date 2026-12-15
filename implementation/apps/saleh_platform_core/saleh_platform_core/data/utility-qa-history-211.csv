@@ -50,20 +50,20 @@ SC-UTIL-048,استخراج اطلاعات تماس از متن استخراج ش
 SC-UTIL-049,محاسبه وزن حجمی بسته پستی مقایسه وزن واقعی و حجمی با ضریب قابل تنظیم شرکت حمل.,IMPLEMENTED_QA,false,false
 SC-UTIL-050,حقوق خالص و ناخالص ۱۴۰۵ بیمه، مالیات پلکانی، مزایا و تبدیل خالص↔ناخالص,PENDING_IMPLEMENTATION,false,false
 SC-UTIL-051,محاسبه‌گر دیه ۱۴۰۵ دیه کامل، جراحات سر و صورت، درصد و شکستگی استخوان,PENDING_IMPLEMENTATION,false,false
-SC-UTIL-052,محاسبه‌گر وام و اقساط قسط، سود، بازپرداخت و جدول استهلاک ماه‌به‌ماه,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-052,محاسبه‌گر وام و اقساط قسط، سود، بازپرداخت و جدول استهلاک ماه‌به‌ماه,IMPLEMENTED_QA,false,false
 SC-UTIL-053,محاسبه کمیسیون ملک سهم هر طرف، مالیات ارزش افزوده و مبلغ نهایی معامله,PENDING_IMPLEMENTATION,false,false
-SC-UTIL-054,تبدیل و محاسبه رهن و اجاره تبدیل رهن کامل یا قرارداد فعلی با ضریب انتخابی,PENDING_IMPLEMENTATION,false,false
-SC-UTIL-055,تبدیل دقیق ریال و تومان تبدیل دوطرفه با عدد به حروف و کپی مستقل هر خروجی,PENDING_IMPLEMENTATION,false,false
-SC-UTIL-056,تقسیم مبلغ بین چند نفر تقسیم مساوی یا وزنی با جمع دقیق سهم‌ها,PENDING_IMPLEMENTATION,false,false
-SC-UTIL-057,محاسبه کمیسیون و پورسانت کمیسیون درصدی، پاداش و کسورات,PENDING_IMPLEMENTATION,false,false
-SC-UTIL-058,حقوق ساعتی و اضافه‌کاری محاسبه ساعات عادی و اضافه‌کاری,PENDING_IMPLEMENTATION,false,false
-SC-UTIL-059,جریمه تأخیر قراردادی محاسبه سناریوی جریمه بر اساس نرخ و روز,PENDING_IMPLEMENTATION,false,false
-SC-UTIL-060,حاشیه سود و قیمت فروش سود، درصد افزایش قیمت و حاشیه سود واقعی,PENDING_IMPLEMENTATION,false,false
-SC-UTIL-061,محاسبه قیمت خدمات و سفارش‌ها محاسبه هزینه خدمات، سربار، تخفیف، سود و قیمت نهایی.,PENDING_IMPLEMENTATION,false,false
-SC-UTIL-062,بازگشت سرمایه ROI ROI، سود خالص و دوره بازگشت با فرض جریان نقدی ثابت.,PENDING_IMPLEMENTATION,false,false
-SC-UTIL-063,استهلاک تجهیزات برنامه استهلاک خط مستقیم با ارزش اسقاط و عمر مفید قابل تنظیم.,PENDING_IMPLEMENTATION,false,false
-SC-UTIL-064,پیش‌بینی جریان نقدی ورود جریانات ماهانه به‌صورت درآمد و هزینه برای هر ماه؛ گزارش کسری.,PENDING_IMPLEMENTATION,false,false
-SC-UTIL-065,تطبیق پرداخت‌ها و صورت‌حساب مقایسه فهرست دو منبع براساس شناسه و مبلغ؛ خروجی مغایرت‌ها.,PENDING_IMPLEMENTATION,false,false
+SC-UTIL-054,تبدیل و محاسبه رهن و اجاره تبدیل رهن کامل یا قرارداد فعلی با ضریب انتخابی,IMPLEMENTED_QA,false,false
+SC-UTIL-055,تبدیل دقیق ریال و تومان تبدیل دوطرفه با عدد به حروف و کپی مستقل هر خروجی,IMPLEMENTED_QA,false,false
+SC-UTIL-056,تقسیم مبلغ بین چند نفر تقسیم مساوی یا وزنی با جمع دقیق سهم‌ها,IMPLEMENTED_QA,false,false
+SC-UTIL-057,محاسبه کمیسیون و پورسانت کمیسیون درصدی، پاداش و کسورات,IMPLEMENTED_QA,false,false
+SC-UTIL-058,حقوق ساعتی و اضافه‌کاری محاسبه ساعات عادی و اضافه‌کاری,IMPLEMENTED_QA,false,false
+SC-UTIL-059,جریمه تأخیر قراردادی محاسبه سناریوی جریمه بر اساس نرخ و روز,IMPLEMENTED_QA,false,false
+SC-UTIL-060,حاشیه سود و قیمت فروش سود، درصد افزایش قیمت و حاشیه سود واقعی,IMPLEMENTED_QA,false,false
+SC-UTIL-061,محاسبه قیمت خدمات و سفارش‌ها محاسبه هزینه خدمات، سربار، تخفیف، سود و قیمت نهایی.,IMPLEMENTED_QA,false,false
+SC-UTIL-062,بازگشت سرمایه ROI ROI، سود خالص و دوره بازگشت با فرض جریان نقدی ثابت.,IMPLEMENTED_QA,false,false
+SC-UTIL-063,استهلاک تجهیزات برنامه استهلاک خط مستقیم با ارزش اسقاط و عمر مفید قابل تنظیم.,IMPLEMENTED_QA,false,false
+SC-UTIL-064,پیش‌بینی جریان نقدی ورود جریانات ماهانه به‌صورت درآمد و هزینه برای هر ماه؛ گزارش کسری.,IMPLEMENTED_QA,false,false
+SC-UTIL-065,تطبیق پرداخت‌ها و صورت‌حساب مقایسه فهرست دو منبع براساس شناسه و مبلغ؛ خروجی مغایرت‌ها.,IMPLEMENTED_QA,false,false
 SC-UTIL-066,X تبدیل Excel به PDF فایل XLSX، انتخاب شیت، صفحه‌بندی و خروجی PDF,PENDING_IMPLEMENTATION,false,false
 SC-UTIL-067,P تبدیل پاورپوینت به PDF PPTX به PDF با حفظ متن، تصاویر و ترتیب اسلایدها,PENDING_IMPLEMENTATION,false,false
 SC-UTIL-068,W تبدیل Word به PDF DOCX به PDF خوانا با متن، جدول و تصاویر,PENDING_IMPLEMENTATION,false,false
