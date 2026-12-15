@@ -122,11 +122,11 @@ SC-OSS-CAND-041,بوم مدل کسب‌وکار,PENDING_IMPLEMENTATION,false,fal
 SC-OSS-CAND-043,آزمون سرعت تایپ,IMPLEMENTED_QA,false,false
 SC-OSS-CAND-044,تولید استناد علمی APA، MLA و Chicago,PENDING_IMPLEMENTATION,false,false
 SC-OSS-CAND-045,محاسبات نمرات IELTS و TOEFL,IMPLEMENTED_QA,false,false
-SC-OSS-CAND-046,پردازش و مرتب‌سازی متن,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-046,پردازش و مرتب‌سازی متن,IMPLEMENTED_QA,false,false
 SC-OSS-CAND-048,حذف فاصله‌های اضافی,IMPLEMENTED_QA,false,false
 SC-OSS-CAND-049,تبدیل متن چندخطی به تک‌خطی,IMPLEMENTED_QA,false,false
-SC-OSS-CAND-050,تولید متن نمونه فارسی و لاتین,PENDING_IMPLEMENTATION,false,false
-SC-OSS-CAND-051,تبدیل Markdown به HTML,PENDING_IMPLEMENTATION,false,false
+SC-OSS-CAND-050,تولید متن نمونه فارسی و لاتین,IMPLEMENTED_QA,false,false
+SC-OSS-CAND-051,تبدیل Markdown به HTML,IMPLEMENTED_QA,false,false
 SC-OSS-CAND-053,تولید Slug,IMPLEMENTED_QA,false,false
 SC-OSS-CAND-056,تبدیل ارقام فارسی، عربی و انگلیسی,IMPLEMENTED_QA,false,false
 SC-OSS-CAND-057,تبدیل عدد به حروف و برعکس,PENDING_IMPLEMENTATION,false,false
