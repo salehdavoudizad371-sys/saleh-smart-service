@@ -53,7 +53,8 @@
       "fieldtype": "Select",
       "options": "documents_files\nimage_media\ntext_data_dev\ncalculators_productivity",
       "reqd": 1,
-      "in_list_view": 1
+      "in_list_view": 1,
+      "default": "documents_files"
     },
     {
       "fieldname": "engine_scope",
