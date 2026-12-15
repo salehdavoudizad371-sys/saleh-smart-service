@@ -1,0 +1,27 @@
+name: Utility engine QA
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "implementation/**"
+      - ".github/workflows/utility-engine.yml"
+  pull_request:
+    paths:
+      - "implementation/**"
+      - ".github/workflows/utility-engine.yml"
+
+jobs:
+  utility-engine:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Validate 211-row utility registry and coverage
+        run: python implementation/scripts/validate_utility_registry.py
+      - name: Run isolated utility engine tests
+        env:
+          PYTHONPATH: implementation/apps/saleh_platform_core
+        run: python -m unittest discover -s implementation/apps/saleh_platform_core/saleh_platform_core/tests -p "test_utility_engine.py" -v
