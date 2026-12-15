@@ -8,6 +8,7 @@ This public repository contains the current 211-row utility registry and a recov
 - `implementation/apps/saleh_tools/` — utility portal surface, Frappe app metadata, and seed integration.
 - `implementation/INSTALLATION.md` — local installation and seeding instructions.
 - `implementation/RECOVERED-PACKAGE-SCOPE.md` — exact recovery and verification boundaries.
+- `implementation/UTILITY-ENGINE-COVERAGE-211.csv` — per-tool implementation/QA coverage for all 211 requirements.
 
 ## Scope boundary
 - The separate 632 internet-service domain is excluded.
