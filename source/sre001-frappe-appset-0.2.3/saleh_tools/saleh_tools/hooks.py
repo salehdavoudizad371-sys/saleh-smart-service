@@ -1,0 +1,6 @@
+app_name = "saleh_tools"
+app_title = "SALEH Tools"
+app_publisher = "SALEH"
+app_description = "Utility tools portal"
+app_email = ""
+app_license = "MIT"
