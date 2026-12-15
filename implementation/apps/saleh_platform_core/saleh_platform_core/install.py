@@ -21,18 +21,23 @@ def read_utility_requirements():
     return rows
 
 
+def read_utility_qa_history():
+    with (DATA_DIR / "utility-qa-history-211.csv").open("r", encoding="utf-8-sig", newline="") as stream:
+        return {row["requirement_id"]: row["qa_implementation"] for row in csv.DictReader(stream)}
+
+
 def seed_utility_requirements():
     inserted = 0
     rows = read_utility_requirements()
+    qa_history = read_utility_qa_history()
+    if set(qa_history) != {row["requirement_id"] for row in rows}:
+        raise ValueError("QA history does not exactly match the 211-row registry")
     for engine_index, row in enumerate(rows, start=1):
         req_id = row["requirement_id"]
-        # Preserve the source's prior QA declaration as historical metadata only.
-        # It never enables execution or asserts current runtime acceptance.
-        prior_qa = (
-            "IMPLEMENTED_QA"
-            if row.get("baseline_status") == "engine_tested_qa_only"
-            else "PENDING_IMPLEMENTATION"
-        )
+        # Historical isolated-engine QA only; never runtime acceptance.
+        prior_qa = qa_history[req_id]
+        if prior_qa not in ("PENDING_IMPLEMENTATION", "PARTIAL_QA", "IMPLEMENTED_QA"):
+            raise ValueError(f"Invalid historical QA status for {req_id}")
         if frappe.db.exists("Utility Capability", {"requirement_id": req_id}):
             continue
         frappe.get_doc({
