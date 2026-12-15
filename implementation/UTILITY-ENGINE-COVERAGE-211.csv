@@ -122,11 +122,11 @@ SC-OSS-CAND-041,120,بوم مدل کسب‌وکار,pending,false,NOT_IMPLEMENTE
 SC-OSS-CAND-043,121,آزمون سرعت تایپ,pending,true,FULL_QA,false,false
 SC-OSS-CAND-044,122,تولید استناد علمی APA، MLA و Chicago,pending,false,NOT_IMPLEMENTED,false,false
 SC-OSS-CAND-045,123,محاسبات نمرات IELTS و TOEFL,pending,true,FULL_QA,false,false
-SC-OSS-CAND-046,124,پردازش و مرتب‌سازی متن,engine_tested_qa_only,false,NOT_IMPLEMENTED,false,false
+SC-OSS-CAND-046,124,پردازش و مرتب‌سازی متن,engine_tested_qa_only,true,FULL_QA,false,false
 SC-OSS-CAND-048,125,حذف فاصله‌های اضافی,engine_tested_qa_only,true,FULL_QA,false,false
 SC-OSS-CAND-049,126,تبدیل متن چندخطی به تک‌خطی,engine_tested_qa_only,true,FULL_QA,false,false
-SC-OSS-CAND-050,127,تولید متن نمونه فارسی و لاتین,engine_tested_qa_only,false,NOT_IMPLEMENTED,false,false
-SC-OSS-CAND-051,128,تبدیل Markdown به HTML,engine_tested_qa_only,false,NOT_IMPLEMENTED,false,false
+SC-OSS-CAND-050,127,تولید متن نمونه فارسی و لاتین,engine_tested_qa_only,true,FULL_QA,false,false
+SC-OSS-CAND-051,128,تبدیل Markdown به HTML,engine_tested_qa_only,true,FULL_QA,false,false
 SC-OSS-CAND-053,129,تولید Slug,engine_tested_qa_only,true,FULL_QA,false,false
 SC-OSS-CAND-056,130,تبدیل ارقام فارسی، عربی و انگلیسی,engine_tested_qa_only,true,FULL_QA,false,false
 SC-OSS-CAND-057,131,تبدیل عدد به حروف و برعکس,engine_tested_qa_only,false,NOT_IMPLEMENTED,false,false
