@@ -572,7 +572,71 @@ def css_radius(p):
         clean.append(v)
     return {'border_radius':' '.join(clean)}
 
-TOOLS={
+
+
+def text_process(p):
+    source=t(p,'text')
+    mode=p.get('mode','normalize_whitespace')
+    if mode=='trim':
+        result=source.strip()
+    elif mode=='normalize_whitespace':
+        result=' '.join(source.split())
+    elif mode=='sort_lines':
+        result='\\n'.join(sorted(source.splitlines(),key=lambda x:(x.casefold(),x)))
+    elif mode=='unique_lines':
+        seen=set(); lines=[]
+        for line in source.splitlines():
+            if line not in seen: seen.add(line); lines.append(line)
+        result='\\n'.join(lines)
+    elif mode=='reverse_lines':
+        result='\\n'.join(reversed(source.splitlines()))
+    else:
+        raise ValueError('حالت پردازش متن نامعتبر است')
+    return {'text':result,'characters':len(result),'lines':len(result.splitlines())}
+
+def sample_text(p):
+    language=p.get('language','fa')
+    count=integer(p.get('paragraphs',1),1,20)
+    if language=='fa':
+        paragraph='این یک متن نمونه برای آزمایش قالب‌بندی، فاصله‌گذاری و نمایش نوشته است. می‌توانید آن را برای بررسی ابزارهای پردازش متن استفاده کنید.'
+    elif language=='en':
+        paragraph='This is sample text for testing formatting, spacing, and text display. Use it to validate text-processing workflows.'
+    else:
+        raise ValueError('زبان فقط fa یا en است')
+    return {'text':'\\n\\n'.join([paragraph]*count),'language':language,'paragraphs':count}
+
+def markdown_html(p):
+    source=t(p,'text')
+    if len(source)>100000: raise ValueError('Markdown بیش از حد بزرگ است')
+    lines=source.splitlines(); out=[]; paragraph=[]
+    def inline(value):
+        value=html.escape(value,quote=True)
+        value=re.sub(r'`([^`\\n]+)`',r'<code>\\1</code>',value)
+        value=re.sub(r'\\*\\*([^*\\n]+)\\*\\*',r'<strong>\\1</strong>',value)
+        value=re.sub(r'(?<!\\*)\\*([^*\\n]+)\\*(?!\\*)',r'<em>\\1</em>',value)
+        return value
+    def flush():
+        if paragraph:
+            out.append('<p>'+inline(' '.join(paragraph))+'</p>'); paragraph.clear()
+    for line in lines:
+        if not line.strip():
+            flush(); continue
+        heading=re.match(r'^(#{1,6})\\s+(.+)$',line)
+        if heading:
+            flush(); level=len(heading.group(1)); out.append(f'<h{level}>'+inline(heading.group(2).strip())+f'</h{level}>')
+        elif re.match(r'^[-*+]\\s+',line):
+            flush()
+            if not out or not out[-1].startswith('<ul>'): out.append('<ul>')
+            out.append('<li>'+inline(re.sub(r'^[-*+]\\s+','',line))+'</li>')
+        elif line.startswith('  ') or line.startswith('\\t'):
+            flush(); out.append('<pre><code>'+html.escape(line.strip())+'</code></pre>')
+        else:
+            if out and out[-1]=='<ul>': out.append('</ul>')
+            paragraph.append(line.strip())
+    flush()
+    if out and out[-1]=='<ul>': out.append('</ul>')
+    return {'html':'\\n'.join(out),'note':'پشتیبانی محدود از تیتر، پاراگراف، فهرست، کد درون‌خطی، پررنگ و ایتالیک؛ HTML خام و لینک‌ها اجرا نمی‌شوند.'}
+\nTOOLS={\n 124:(text_process,{'text':'b\\na\\nb','mode':'unique_lines'},'IMPLEMENTED_QA'),\n 127:(sample_text,{'language':'fa','paragraphs':2},'IMPLEMENTED_QA'),\n 128:(markdown_html,{'text':'# Hello\\n\\n**Safe** text'},'IMPLEMENTED_QA'),
 96:(calculator,{'expression':'sqrt(81)+2**3'},'IMPLEMENTED_QA'),
 99:(unit_convert,{'category':'length','value':1,'from_unit':'km','to_unit':'m'},'IMPLEMENTED_QA'),
 100:(geometry,{'shape':'circle','radius':2},'IMPLEMENTED_QA'),
