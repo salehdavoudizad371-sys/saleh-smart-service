@@ -7,6 +7,8 @@ coverage = ROOT / "UTILITY-ENGINE-COVERAGE-211.csv"
 history = ROOT / "apps" / "saleh_platform_core" / "saleh_platform_core" / "data" / "utility-qa-history-211.csv"
 capability_schema = ROOT / "apps" / "saleh_platform_core" / "saleh_platform_core" / "doctype" / "utility_capability" / "utility_capability.json"
 audit_schema = ROOT / "apps" / "saleh_platform_core" / "saleh_platform_core" / "doctype" / "utility_run_audit" / "utility_run_audit.json"
+catalog_py = ROOT / "apps" / "saleh_tools" / "saleh_tools" / "www" / "tools.py"
+catalog_html = ROOT / "apps" / "saleh_tools" / "saleh_tools" / "www" / "tools.html"
 
 with registry.open(encoding="utf-8-sig", newline="") as stream:
     rows = list(csv.DictReader(stream))
@@ -49,4 +51,9 @@ with audit_schema.open(encoding="utf-8") as stream:
 assert "engine_index" in capability["field_order"]
 assert any(field["fieldname"] == "engine_index" for field in capability["fields"])
 assert any(field["fieldname"] == "tool_requirement" for field in audit["fields"])
+catalog_source = catalog_py.read_text(encoding="utf-8")
+catalog_template = catalog_html.read_text(encoding="utf-8")
+assert "limit_page_length=211" in catalog_source
+assert "filters=" not in catalog_source, "public catalog must not hide unaccepted requirements"
+assert "tool.runtime_verified" in catalog_template and "tool.enabled" in catalog_template
 print(f"PASS: {len(rows)} tool records; {mapped} mapped functions; exact 25/5/181 QA history; schemas valid; all disabled and not runtime-verified.")
